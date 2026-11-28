@@ -1,11 +1,11 @@
-/* Lexicon v73: versioned, offline-first shell; no external network responses cached. */
+/* Lexicon v272: versioned, offline-first shell; no external network responses cached. */
 'use strict';
-const CACHE='lexicon-offline-v73-20261120-a';
-const CORE=['./','./manifest.webmanifest','./css/tailwind.css','./js/app.js','./icons/lexicon.svg','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-192-maskable.png','./icons/icon-512-maskable.png','./data/words-v28.json.gz','./data/regional-differences-v28.json','./data/curated-bilingual-v73.json'];
+const CACHE='lexicon-offline-v272-20261127-a-expr-57cddf55fb08-q53-f648f8708e27';
+const CORE=['./','./manifest.webmanifest','./css/tailwind.css','./js/app.js','./icons/lexicon.svg','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-192-maskable.png','./icons/icon-512-maskable.png','./data/words-v28.json.gz','./data/regional-differences-v28.json','./data/curated-bilingual-v272.json'];
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
     const cache=await caches.open(CACHE);
-    await cache.addAll(CORE);
+    await cache.addAll(CORE.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})));
     if(!self.registration.active)await self.skipWaiting();
   })());
 });
@@ -23,7 +23,7 @@ self.addEventListener('fetch',event=>{
   if(!url.pathname.startsWith(new URL(self.registration.scope).pathname))return;
   if(request.mode==='navigate'){
     event.respondWith((async()=>{
-      const cached=await caches.match(new URL('./',self.registration.scope).href);
+      const cached=await (await caches.open(CACHE)).match(new URL('./',self.registration.scope).href);
       if(cached)return cached;
       try{return await fetch(request)}catch{return new Response('Lexicon 还未完成离线安装；请联网重新打开。',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})}
     })());return;
@@ -31,7 +31,7 @@ self.addEventListener('fetch',event=>{
   const coreURLs=new Set(CORE.map(p=>new URL(p,self.registration.scope).href));
   if(!coreURLs.has(url.href))return;
   event.respondWith((async()=>{
-    const cached=await caches.match(request,{ignoreSearch:true});
+    const cached=await (await caches.open(CACHE)).match(request,{ignoreSearch:true});
     if(cached)return cached;
     return fetch(request);
   })());
