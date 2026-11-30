@@ -253,23 +253,35 @@ body {
   padding: 0 clamp(16px, 3vw, 32px) 56px;
 }
 
-/* Strictly eliminate legacy negative horizontal margins / 100vw hacks so menu icon NEVER clips off-screen */
+/* Full-bleed sticky topbar (edge-to-edge across .content and 100% viewport on mobile) */
 header.top,
 .top {
   position: sticky;
   top: 0;
   z-index: var(--z-sticky);
-  width: auto;
-  max-width: 100%;
-  margin-left: 0;
-  margin-right: 0;
-  margin-inline: 0;
-  padding: 10px 0;
-  min-height: 52px;
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  min-height: 54px;
   background: var(--topbar-surface);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--lx-rule);
+  box-shadow: 0 1px 0 rgba(27, 34, 42, 0.02);
+  box-sizing: border-box;
+}
+
+.top-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 10px clamp(16px, 3vw, 32px);
+  min-height: 54px;
   box-sizing: border-box;
 }
 
@@ -281,8 +293,15 @@ header.top,
 }
 
 .crumb {
+  display: inline-flex;
+  align-items: center;
+  height: var(--h-ctrl-sm);
+  min-height: var(--h-ctrl-sm);
+  margin: 0;
+  padding: 0;
   font-family: var(--lx-font-sans);
   font-size: var(--fs-sm);
+  line-height: 1;
   letter-spacing: 0;
   text-transform: none;
   color: var(--muted);
@@ -303,9 +322,14 @@ header.top,
 
 .mobile-brand {
   display: none;
+  align-items: center;
+  margin: 0;
+  padding: 0;
   font-family: var(--lx-font-sans);
+  font-style: normal;
   font-size: 16px;
   font-weight: 650;
+  line-height: 1;
   letter-spacing: -0.02em;
   color: var(--ink);
 }
@@ -322,11 +346,13 @@ header.top,
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  height: 32px;
+  height: var(--h-ctrl-sm);
+  min-height: var(--h-ctrl-sm);
   padding: 0 10px;
   border-radius: var(--r-control);
   border: 1px solid var(--lx-control-border);
-  background: var(--card);
+  background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
   color: var(--lx-sub);
   font-size: var(--fs-xs);
   font-weight: 500;
@@ -377,7 +403,8 @@ header.top,
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  height: 32px;
+  height: var(--h-ctrl-sm);
+  min-height: var(--h-ctrl-sm);
   padding: 0 10px;
   border-radius: var(--r-control);
   border: 1px solid var(--lx-rule);
@@ -403,14 +430,20 @@ header.top,
 }
 
 .pwa-install {
-  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--h-ctrl-sm);
+  min-height: var(--h-ctrl-sm);
   padding: 0 10px;
   border-radius: var(--r-control);
-  border: 1px solid var(--lx-rule);
-  background: var(--card);
+  border: 1px solid var(--lx-control-border);
+  background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
   color: var(--lx-sub);
   font-size: var(--fs-xs);
   font-weight: 500;
+  box-sizing: border-box;
   cursor: pointer;
 }
 
@@ -481,7 +514,7 @@ header.top,
 
 /* ── Unified Page Header Architecture Across ALL 16 Pages (.hero === .main-title) ── */
 
-.wrap > section:not(#library),
+.wrap > section:not(#library):not(.hero),
 #lex-sections-mount > section {
   padding-top: 0;
 }
@@ -495,8 +528,8 @@ header.top,
   align-items: flex-end;
   justify-content: space-between;
   gap: var(--sp-3) var(--sp-4);
-  padding: var(--sp-5) 0 14px;
-  margin: 0 0 18px;
+  padding: 26px 0 16px;
+  margin: 0 0 20px;
   border-bottom: 1px solid var(--lx-rule);
 }
 
@@ -694,7 +727,14 @@ body:has(#library.hidden) .hero {
   }
 
   .mobile-brand {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    height: var(--h-ctrl-sm);
+    font-family: var(--lx-font-sans);
+    font-style: normal;
+    font-size: 16px;
+    font-weight: 650;
+    line-height: 1;
   }
 
   .lex-mobile-menu-trigger {
@@ -702,21 +742,25 @@ body:has(#library.hidden) .hero {
     align-items: center;
     justify-content: center;
     gap: 6px;
-    height: 32px;
+    height: var(--h-ctrl-sm);
+    min-height: var(--h-ctrl-sm);
     padding: 0 10px;
     border-radius: var(--r-control);
     border: 1px solid var(--lx-control-border);
-    background: var(--card);
+    background: var(--z2-bg);
+    box-shadow: var(--z-ctrl-shadow);
     color: var(--ink);
+    font-family: var(--lx-font-sans);
     font-size: var(--fs-sm);
     font-weight: 500;
+    line-height: 1;
     flex-shrink: 0;
     cursor: pointer;
   }
 
   .lex-mobile-menu-trigger svg {
-    width: 16px;
-    height: 16px;
+    width: 15px;
+    height: 15px;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.9;

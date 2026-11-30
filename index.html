@@ -126,8 +126,8 @@
     </aside>
 
     <main id="lex-main" tabindex="-1" class="content min-w-0 bg-canvas text-ink">
-      <div class="wrap mx-auto min-w-0 px-4 sm:px-6 lg:px-9">
-        <header data-surface="chrome" class="top flex items-center justify-between gap-3 border-b border-rule bg-canvas">
+      <header data-surface="chrome" class="top border-b border-rule">
+        <div class="top-inner">
           <div class="top-left flex items-center gap-3 min-w-0">
             <button type="button" class="lex-mobile-menu-trigger items-center justify-center gap-2 rounded-md" id="lex-mobile-menu-trigger" aria-controls="lex-navigation-drawer" aria-expanded="false" aria-label="打开页面导航菜单">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -170,8 +170,10 @@
               </button>
             </div>
           </div>
-        </header>
+        </div>
+      </header>
 
+      <div class="wrap mx-auto min-w-0 px-4 sm:px-6 lg:px-9">
         <section class="hero relative min-w-0 border-b border-rule">
           <div class="hero-inner">
             <div class="v47-edition" hidden></div>

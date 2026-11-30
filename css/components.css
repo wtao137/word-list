@@ -119,14 +119,14 @@ select:not(.lex-native-select) {
   font-size: var(--fs-base);
 }
 
-/* ── Search & Filter Studio ─────────────────────────────────────────────── */
+/* ── Search & Filter Utility Trays (Z0 Recessed Tray → Z2 Crisp Inputs) ─── */
 
 .filter,
 .lex-query-tools {
-  background: var(--surface-raised);
-  border: 1px solid var(--lx-rule);
+  background: var(--z0-tray-bg);
+  border: 1px solid var(--z0-border);
   border-radius: var(--r-panel);
-  box-shadow: var(--elevation-panel);
+  box-shadow: var(--z0-shadow);
 }
 
 .filter {
@@ -150,8 +150,9 @@ select:not(.lex-native-select) {
 
 .lex-search-row #filters-button {
   flex: 0 0 auto;
-  height: 40px;
-  padding: 0 12px;
+  height: var(--h-input);
+  min-height: var(--h-input);
+  padding: 0 14px;
   border-radius: var(--r-control);
   font-size: var(--fs-sm);
 }
@@ -168,12 +169,13 @@ select:not(.lex-native-select) {
 
 .lex-search-field,
 .lex-search-field.find-line {
-  min-height: 40px;
-  height: 40px;
-  padding: 0 11px;
+  min-height: var(--h-input);
+  height: var(--h-input);
+  padding: 0 12px;
   border: 1px solid var(--lx-control-border);
   border-radius: var(--r-control);
-  background: var(--lx-field);
+  background: var(--z2-bg);
+  box-shadow: 0 1px 2px rgba(27, 34, 42, 0.04);
   transition: border-color var(--lx-motion-fast) var(--lx-motion-ease),
     box-shadow var(--lx-motion-fast) var(--lx-motion-ease);
 }
@@ -243,15 +245,16 @@ select:not(.lex-native-select) {
   color: var(--lx-sub);
 }
 
-/* ── Unified Themed Custom Dropdowns ────────────────────────────────────── */
+/* ── Unified Themed Custom Dropdowns (Z2 Raised Triggers inside Z0 Trays) ─ */
 
 .lex-select-trigger {
-  min-height: 36px;
-  height: 36px;
-  padding: 0 10px;
+  min-height: var(--h-input);
+  height: var(--h-input);
+  padding: 0 11px;
   border-radius: var(--r-control);
   border: 1px solid var(--lx-control-border);
-  background: var(--lx-field);
+  background: var(--z2-bg);
+  box-shadow: 0 1px 2px rgba(27, 34, 42, 0.04);
   color: var(--ink);
   font-family: var(--lx-font-sans);
   font-size: var(--fs-sm);
@@ -1173,11 +1176,12 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   }
 }
 
-/* ── Expanded Entry Detail Panel ────────────────────────────────────────── */
+/* ── Expanded Entry Detail Panel (Z3 Entry → Z0 Recessed Well → Z2 Inner Cards) */
 
 .more-detail {
   padding: 16px 20px 20px;
-  background: var(--detail-surface);
+  background: var(--z0-bg);
+  box-shadow: var(--z0-shadow);
   border-top: 1px solid var(--lx-rule);
 }
 
@@ -1212,7 +1216,8 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   padding: 4px 10px;
   border-radius: var(--r-control);
   border: 1px solid var(--lx-control-border);
-  background: var(--card);
+  background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
   color: var(--ink);
   font-size: var(--fs-xs);
   font-weight: 500;
@@ -1226,8 +1231,8 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 
 .details-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 232px;
-  gap: 16px;
+  grid-template-columns: minmax(0, 1fr) 236px;
+  gap: 14px;
   align-items: start;
 }
 
@@ -1246,9 +1251,9 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 .lex-meaning-pair {
   border-radius: var(--r-panel);
   border: 1px solid var(--lx-nav-active-outline);
-  background: var(--card);
+  background: var(--z2-bg);
   padding: var(--sp-4);
-  box-shadow: var(--elevation-panel);
+  box-shadow: var(--z-inner-raise);
 }
 
 .lex-meaning-en {
@@ -1306,8 +1311,9 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 .synonyms-panel,
 .etym-panel {
   border-radius: var(--r-panel);
-  border: 1px solid var(--lx-rule);
-  background: var(--card);
+  border: 1px solid var(--z2-border);
+  background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
   padding: 14px 16px;
 }
 
@@ -1315,6 +1321,7 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   border-radius: var(--r-panel);
   border: 1px solid var(--book-border);
   background: var(--book-surface);
+  box-shadow: var(--z-ctrl-shadow);
   color: var(--book-ink);
   padding: 14px 16px;
 }
@@ -1334,8 +1341,9 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   gap: 10px;
   padding: 14px;
   border-radius: var(--r-panel);
-  border: 1px solid var(--lx-rule);
-  background: var(--card);
+  border: 1px solid var(--z2-border);
+  background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
 }
 
 /* ── Pagination ─────────────────────────────────────────────────────────── */
@@ -1355,7 +1363,8 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   padding: 0 10px;
   border-radius: var(--r-control);
   border: 1px solid var(--lx-rule);
-  background: var(--card);
+  background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
   color: var(--ink);
   font-size: var(--fs-sm);
   font-weight: 500;
@@ -1384,7 +1393,7 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   color: var(--muted);
 }
 
-/* ── Flashcard Study Deck ───────────────────────────────────────────────── */
+/* ── Flashcard Study Deck (Z3 Focal Surface) ────────────────────────────── */
 
 .flash,
 #practice .flash {
@@ -1392,9 +1401,9 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   overflow: hidden;
   padding: 40px 32px;
   border-radius: var(--r-panel);
-  border: 1px solid var(--lx-rule-strong);
-  background: var(--card);
-  box-shadow: var(--elevation-raised);
+  border: 1px solid var(--z3-border);
+  background: var(--z3-bg);
+  box-shadow: var(--z3-shadow);
   transition: border-color var(--lx-motion-fast) var(--lx-motion-ease),
     box-shadow var(--lx-motion-fast) var(--lx-motion-ease);
 }
@@ -1406,8 +1415,8 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 
 [data-theme="dark"] .flash,
 [data-theme="dark"] #practice .flash {
-  background: var(--card);
-  border-color: var(--lx-rule-strong);
+  background: var(--z3-bg);
+  border-color: var(--z3-border);
 }
 
 .flash:hover,
@@ -1439,10 +1448,10 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 }
 
 .flash .example {
-  font-family: var(--lx-font-serif);
-  font-style: italic;
+  font-family: var(--lx-font-serif), var(--lx-font-sans);
+  font-style: normal;
   font-size: 15px;
-  line-height: 1.65;
+  line-height: 1.7;
   color: var(--lx-sub);
   white-space: pre-line;
 }
@@ -1452,6 +1461,7 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   border-radius: var(--r-control);
   border: 1px solid var(--lx-control-border);
   background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
   color: var(--ink);
   font-family: var(--lx-font-sans);
   font-size: var(--fs-sm);
@@ -1463,6 +1473,7 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 .grades .grade:hover:not(:disabled) {
   border-color: var(--accent);
   background: var(--accent-light);
+  box-shadow: var(--z2-shadow);
   color: var(--accent-strong);
 }
 
@@ -1483,7 +1494,7 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   color: var(--muted);
 }
 
-/* ── Universal 3-Variant Button System (Identical Height, Font & Radius App-Wide) ── */
+/* ── Universal 3-Variant Button System (Identical Height, Font, Radius & Tactile Lift) ── */
 
 .action,
 .lex-return-action,
@@ -1519,7 +1530,8 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   margin: 0;
   border-radius: var(--r-control);
   border: 1px solid var(--lx-control-border);
-  background: var(--control-bg);
+  background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
   color: var(--ink);
   font-family: var(--lx-font-sans);
   font-style: normal;

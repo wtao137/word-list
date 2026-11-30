@@ -653,9 +653,10 @@ function atlasWordCard(word){let w=lookup.get(word);if(!w)return '';
  let english=(w.definition||((w.glosses||[]).find(x=>typeof x==='string'))||'').replace(/\s+/g,' ').slice(0,135);
  return `<button type="button" class="atlas-word" data-related-word="${escapeHTML(word)}"><span class="aw-top"><span class="aw-name">${escapeHTML(word)}</span><span class="aw-level">D${w.level} · F${w.freqLevel||'?'}</span></span><span class="aw-zh">${atlasText(w)}</span><span class="aw-en">${escapeHTML(english)}</span></button>`;
 }
+const ROOT_ICON_LEFT='<svg class="lex-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg>';
 function atlasLesson(t){
  const n=ATLAS_TOPIC_LESSONS[t.id];if(!n)return '';
- return `<section class="atlas-lesson"><span class="atlas-lesson-kicker">CONCEPT IN CONTEXT · 词义辨析</span><p class="atlas-lesson-core">${escapeHTML(n.core)}</p><p class="atlas-lesson-nuance">${escapeHTML(n.nuance)}</p><blockquote lang="en">${escapeHTML(n.example)}</blockquote></section>`;
+ return `<section class="atlas-lesson"><span class="atlas-lesson-kicker">词义辨析</span><p class="atlas-lesson-core">${escapeHTML(n.core)}</p><p class="atlas-lesson-nuance">${escapeHTML(n.nuance)}</p><blockquote lang="en">${escapeHTML(n.example)}</blockquote></section>`;
 }
 function atlasRender(){
  const q=$('atlas-search').value.trim().toLowerCase();

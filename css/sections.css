@@ -297,7 +297,6 @@
 .analysis-panel h3,
 .analysis-scale-heading,
 .analysis-frequency-heading,
-:is(#reading-page, #sense-page, #review-page, #practice, #analytics, #report) .main-title h2,
 :is(#practice, #analytics, #report) :is(.card-panel, .analysis-panel) h3,
 #roots-page .root-head-count {
   font-family: var(--lx-font-sans);
@@ -305,11 +304,6 @@
   font-weight: 600;
   letter-spacing: -0.015em;
   color: var(--ink);
-}
-
-:is(#reading-page, #sense-page, #review-page, #practice, #analytics, #report) .main-title h2 {
-  font-size: var(--fs-xl);
-  line-height: 1.25;
 }
 
 .collection-tile h4 {
@@ -1375,8 +1369,11 @@ blockquote[lang="en"] {
   border-radius: var(--r-control);
 }
 
-/* Let inner Z2 precision cards sit directly on the Z1 archival canvas (no double card-in-card frame) */
-#learner-page .precision-wrap {
+/* ── Natural Z-Height Emphasis: Z0 Utility Trays → Z2 Content → Z3 Focal Cards ── */
+
+/* Let practice/precision wrappers sit directly on Z1 canvas (never double card-in-card) */
+#learner-page .precision-wrap,
+#learner-practice-pane.learner-practice {
   background: transparent;
   border: 0;
   box-shadow: none;
@@ -1386,15 +1383,165 @@ blockquote[lang="en"] {
   gap: var(--sp-3);
 }
 
-.precision-quizbar {
-  background: var(--z2-bg);
-  border: 1px solid var(--z2-border);
-  box-shadow: var(--z2-shadow);
+/* Z0 recessed session & quiz control strips — left-grouped controls, right-aligned stats */
+#learner-practice-pane > .learner-tools,
+.precision-quizbar,
+.v21-recall-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--sp-2);
+  padding: 10px 12px;
+  margin: 0;
   border-radius: var(--r-panel);
-  padding: 12px 14px;
+  border: 1px solid var(--z0-border);
+  background: var(--z0-tray-bg);
+  box-shadow: var(--z0-shadow);
 }
 
-/* Clean vertical breathing room inside preposition detail card */
+#learner-practice-pane > .learner-tools .lex-select-wrap,
+.precision-quizbar .lex-select-wrap,
+.v21-recall-toolbar .lex-select-wrap {
+  width: auto;
+  min-width: 132px;
+  flex: 0 1 auto;
+}
+
+#learner-practice-pane > .learner-tools .lex-select-trigger,
+#learner-practice-pane > .learner-tools button,
+.precision-quizbar .lex-select-trigger,
+.precision-quizbar button,
+.v21-recall-toolbar .lex-select-trigger,
+.v21-recall-toolbar button {
+  height: var(--h-ctrl-md);
+  min-height: var(--h-ctrl-md);
+}
+
+#learner-practice-pane > .learner-tools .learner-quiz-score {
+  margin-left: auto;
+  font-family: var(--lx-font-sans);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+#learner-practice-pane > .sense-round-progress {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#learner-practice-pane > .sense-round-progress p {
+  margin: 0;
+}
+
+/* Z3 Raised Focal Cards — Active Practice, Quiz, Flashcard & Recall Shells */
+.learner-practice-main,
+.precision-quizcard,
+.v21-recall-card,
+.lex-quiz-shell {
+  border-radius: var(--r-panel);
+  border: 1px solid var(--z3-border);
+  background: var(--z3-bg);
+  box-shadow: var(--z3-shadow);
+  padding: var(--sp-5) var(--sp-6);
+}
+
+@media (max-width: 680px) {
+  .learner-practice-main,
+  .precision-quizcard,
+  .v21-recall-card,
+  .lex-quiz-shell {
+    padding: var(--sp-4);
+  }
+}
+
+/* ── Vertically Balanced Single-Row Filter & Search Toolbars Across All Pages ── */
+
+.root-filterbar,
+.atlas-toolbar,
+#learner-list-pane .learner-tools,
+.prep-tools,
+.dialect-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px 12px;
+  margin: 0;
+}
+
+.root-filterbar .root-find,
+.atlas-toolbar .atlas-find,
+#learner-list-pane .learner-tools .lex-search-field,
+.prep-tools .prep-search,
+.dialect-tools .lex-search-field {
+  flex: 1 1 280px;
+  min-width: 0;
+  margin: 0;
+}
+
+/* Align dropdown captions horizontally inline on the exact same vertical center as search input */
+.root-filterbar .root-lang.lex-stacked-select {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--sp-2);
+  flex: 0 0 auto;
+  width: auto;
+  margin: 0;
+}
+
+.root-filterbar .root-lang.lex-stacked-select .lex-field-caption {
+  margin: 0;
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.root-filterbar .root-lang.lex-stacked-select .lex-select-wrap {
+  width: auto;
+  min-width: 124px;
+}
+
+#learner-list-pane .learner-tools .lex-select-wrap {
+  width: auto;
+  min-width: 128px;
+  flex: 0 0 auto;
+}
+
+#learner-list-pane .learner-tools .learner-count {
+  margin-left: auto;
+  font-size: var(--fs-xs);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.atlas-toolbar .atlas-toggle {
+  height: var(--h-input);
+  min-height: var(--h-input);
+  background: var(--z2-bg);
+  box-shadow: 0 1px 2px rgba(27, 34, 42, 0.04);
+}
+
+@media (max-width: 680px) {
+  .root-filterbar .root-lang.lex-stacked-select {
+    flex: 1 1 100%;
+  }
+
+  .root-filterbar .root-lang.lex-stacked-select .lex-select-wrap {
+    flex: 1 1 auto;
+  }
+}
+
+/* ── Preposition Detail Breathing Room ──────────────────────────────────── */
+
 .prep-detail {
   display: flex;
   flex-direction: column;
@@ -1412,12 +1559,247 @@ blockquote[lang="en"] {
   border-top: 1px solid var(--lx-subtle-divider);
 }
 
+/* ── Semantic Atlas Topic Detail (Z2 Card + Upright Sans Chinese Headings) ─ */
+
+.atlas-topic-detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding: var(--sp-5) var(--sp-6);
+  margin: 0 0 var(--sp-4);
+  border-radius: var(--r-panel);
+  border: 1px solid var(--z2-border);
+  background: var(--z2-bg);
+  box-shadow: var(--z2-shadow);
+}
+
+.atlas-topic-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+.atlas-topic-heading h3 {
+  margin: 0;
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+  font-size: 20px;
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.atlas-topic-heading em {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+  font-size: var(--fs-xs);
+  color: var(--muted);
+}
+
+.atlas-lesson {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--r-control);
+  border: 1px solid var(--z0-border);
+  background: var(--z0-bg);
+  box-shadow: var(--z0-shadow);
+}
+
+.atlas-lesson-kicker {
+  font-family: var(--lx-font-sans);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+.atlas-lesson blockquote[lang="en"] {
+  margin: 0;
+  font-family: var(--lx-font-serif);
+  font-style: normal;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.atlas-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+/* ── Universal Empty-Container Guard (No Blank Styled Boxes Anywhere) ───── */
+
 .root-trail {
   margin-bottom: var(--sp-3);
 }
 
-.root-trail:empty {
+:is(
+  .atlas-topic-detail,
+  .root-detail,
+  .lex-query-summary,
+  .root-trail,
+  .atlas-trail,
+  #learner-intent-scope,
+  #academic-intent-scope,
+  #learner-intent-panel
+):empty {
   display: none;
 }
+
+/* ── Unified Nested Inner-Box Relative Z-Depth Across ALL 16 Pages ──────── */
+/* Principle: Within any Z2/Z3 container, primary highlighted boxes LIFT (+1),
+   clickable sub-tiles & controls carry tactile lift (--z-ctrl-shadow),
+   and passive/secondary/comparison wells RECEDE (-1 to Z0). */
+
+/* 1. Highlighted Primary Inner Boxes (+1 Raised Focus Inside Parent Card) */
+#review-quick > .bg-wash,
+.learner-compare > .learner-good {
+  border-radius: var(--r-control);
+  border: 1px solid var(--lx-nav-active-outline);
+  background: var(--z-inner-accent-bg);
+  box-shadow: var(--z-inner-raise);
+  padding: var(--sp-4);
+}
+
+.learner-compare > .learner-good small {
+  color: var(--accent-strong);
+  font-weight: 600;
+}
+
+/* 2. Recessed Secondary, Context & Comparison Inner Wells (-1 Z0 Inside Parent Card) */
+#review-quick > .grid:not(.bg-wash) > div,
+#review-plan-rows > *,
+#review-page .reading-panel .bg-wash:not(#review-quick > .bg-wash),
+#reading-effort-control,
+.learner-compare > div:not(.learner-good),
+.dialect-half,
+.precision-lesson-columns > div,
+.root-detail .root-lesson-card {
+  border-radius: var(--r-control);
+  border: 1px solid var(--z0-border);
+  background: var(--z0-bg);
+  box-shadow: var(--z0-shadow);
+  padding: 13px 15px;
+  margin: 0;
+}
+
+.learner-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-3);
+}
+
+@media (max-width: 680px) {
+  .learner-compare {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.learner-compare > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.learner-compare small {
+  font-family: var(--lx-font-sans);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.learner-compare p {
+  margin: 0;
+  font-family: var(--lx-font-serif);
+  font-style: normal;
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+#review-quick > .grid {
+  gap: var(--sp-3);
+  margin-top: 0;
+}
+
+#reading-effort-control {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+#reading-effort-control > p {
+  margin: 0;
+}
+
+/* 3. Interactive Clickable Sub-Tiles Inside Containers (Tactile Lift → Hover Z2) */
+.atlas-word,
+.root-member,
+.reading-lesson,
+.reading-academic-shortcut,
+.precision-option,
+.prep-answer,
+.etym-panel .related-words button,
+.precision-wordlinks button {
+  border-radius: var(--r-control);
+  border: 1px solid var(--lx-control-border);
+  background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
+  transition: border-color var(--lx-motion-fast) var(--lx-motion-ease),
+    background var(--lx-motion-fast) var(--lx-motion-ease),
+    box-shadow var(--lx-motion-fast) var(--lx-motion-ease);
+}
+
+.atlas-word:hover,
+.root-member:hover,
+.reading-lesson:hover,
+.reading-academic-shortcut:hover,
+.precision-option:hover:not(:disabled),
+.prep-answer:hover:not(:disabled),
+.etym-panel .related-words button:hover,
+.precision-wordlinks button:hover {
+  border-color: var(--accent);
+  box-shadow: var(--z2-shadow);
+}
+
+/* 4. Nested Disclosures Inside Z2 Cards (Quiet Z0 Closed → Crisp Z2 Open) */
+.reading-article .lex-original-meaning,
+.reading-panel .lex-original-meaning,
+.more-detail .lex-original-meaning {
+  border-radius: var(--r-control);
+  border: 1px solid var(--z0-border);
+  background: var(--z0-bg);
+  box-shadow: var(--z0-shadow);
+}
+
+.reading-article .lex-original-meaning[open],
+.reading-panel .lex-original-meaning[open],
+.more-detail .lex-original-meaning[open] {
+  border-color: var(--z2-border);
+  background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
+}
+
+/* 5. Consistent Active Segmented Thumbs Inside Z0 Tracks */
+.theme-toggle button[aria-pressed="true"],
+.switch button[aria-pressed="true"],
+.dialect-tabs button.selected,
+.prep-tabs button.selected,
+.learner-tabs button.active,
+.precision-view-tabs button.active,
+.collection-mode button[aria-pressed="true"] {
+  box-shadow: var(--z-thumb-shadow);
+}
+
+
 
 
