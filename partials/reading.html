@@ -1,11 +1,14 @@
 <section class="hidden" id="reading-page" aria-label="渐进式阅读">
-  <div class="reading-actions mb-4"><button type="button" class="lex-return-action" data-review-home>学习中心 ↗</button></div>
-  <div class="main-title flex flex-wrap items-end justify-between gap-3 border-b border-rule">
-    <div>
+  <div class="main-title">
+    <div class="lex-page-head-main">
       <h2>渐进阅读</h2>
       <p>每篇首学课包含少量目标词；复现课不引入新词。先理解语境，再进行主动提取与间隔复习。</p>
     </div>
-    <span id="reading-course-progress" class="text-sub text-sm" role="status"></span></div>
+    <div class="lex-page-head-actions">
+      <span id="reading-course-progress" class="lex-head-stat" role="status"></span>
+      <button type="button" class="lex-return-action" data-review-home>学习中心 ↗</button>
+    </div>
+  </div>
   <section id="delayed-panel" class="reading-panel rounded-xl border border-rule bg-panel hidden" data-surface="panel" aria-labelledby="delayed-heading">
     <div class="reading-meta">
       <h3 id="delayed-heading" tabindex="-1">延迟表达巩固</h3>

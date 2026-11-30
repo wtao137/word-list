@@ -1,15 +1,23 @@
 <section class="hidden" id="report">
-  <div class="main-title flex flex-wrap items-end justify-between gap-3 border-b border-rule">
-    <div>
+  <div class="main-title">
+    <div class="lex-page-head-main">
       <h2>学习报告</h2>
       <p>分开看难度与频率，全面掌握词汇进度与分布。</p>
     </div>
+    <div class="lex-page-head-actions">
+      <button type="button" class="lex-return-action" data-review-home>学习中心 ↗</button>
+    </div>
   </div>
   <section class="card-panel rounded-xl border border-rule bg-panel p-5 md:p-6" data-surface="panel">
-    <h3>多义词练习概况</h3>
-    <button type="button" class="lex-return-action" id="report-review-link">查看全部到期任务 ↗</button>
+    <div class="reading-meta">
+      <h3>多义词练习概况</h3>
+      <div class="reading-actions">
+        <button type="button" class="lex-return-action" id="report-review-link">查看全部到期任务 ↗</button>
+        <button type="button" class="lex-return-action" data-sense-open="">查看多义词学习 ↗</button>
+      </div>
+    </div>
     <p id="sense-report-summary" class="text-sub text-sm"></p>
-    <button type="button" class="lex-return-action" data-sense-open="">查看多义词学习 ↗</button></section>
+  </section>
   <div class="charts grid grid-cols-1 md:grid-cols-2 gap-4">
     <div data-surface="panel" class="card-panel min-w-0 rounded-xl border border-rule bg-panel p-5 md:p-6">
       <h3>难度分布（D1–D10）</h3>

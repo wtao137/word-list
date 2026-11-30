@@ -426,8 +426,9 @@ header.top,
   height: var(--h-ctrl-sm);
   padding: 3px;
   border-radius: var(--r-control);
-  border: 1px solid var(--lx-control-border);
-  background: var(--lx-soft);
+  border: 1px solid var(--z0-border);
+  background: var(--z0-bg);
+  box-shadow: var(--z0-shadow);
   gap: 2px;
 }
 
@@ -465,29 +466,48 @@ header.top,
 }
 
 .theme-toggle button[aria-pressed="true"] {
-  background: var(--card);
+  background: var(--z3-bg);
   color: var(--ink);
   border-color: transparent;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 1px 2px rgba(27, 34, 42, 0.10);
   font-weight: 600;
 }
 
 [data-theme="dark"] .theme-toggle button[aria-pressed="true"] {
-  background: var(--lx-elevated);
+  background: var(--z3-bg);
   color: var(--ink);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
 }
 
-/* ── Streamlined Page Header & Uniform Top Breathing Room ───────────────── */
+/* ── Unified Page Header Architecture Across ALL 16 Pages (.hero === .main-title) ── */
 
 .wrap > section:not(#library),
 #lex-sections-mount > section {
-  padding-top: var(--sp-5);
+  padding-top: 0;
 }
 
-.hero {
-  padding: var(--sp-5) 0 var(--sp-3);
-  margin-bottom: var(--sp-4);
+.hero,
+.main-title,
+:is(#reading-page, #sense-page, #review-page, #practice, #analytics, #report, #collections-page, #roots-page, #semantics-page, #dialect-page, #prepositions-page, #learner-page) .main-title {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-3) var(--sp-4);
+  padding: var(--sp-5) 0 14px;
+  margin: 0 0 18px;
   border-bottom: 1px solid var(--lx-rule);
+}
+
+body:has(#library.hidden) .hero {
+  display: none;
+}
+
+.hero-inner,
+.lex-page-head-main {
+  min-width: 0;
+  flex: 1 1 260px;
 }
 
 .v47-edition,
@@ -496,9 +516,12 @@ header.top,
   display: none;
 }
 
-.hero h1 {
+.hero h1,
+.main-title h2,
+:is(#reading-page, #sense-page, #review-page, #practice, #analytics, #report, #collections-page, #roots-page, #semantics-page, #dialect-page, #prepositions-page, #learner-page) .main-title h2 {
   margin: 0;
   font-family: var(--lx-font-sans);
+  font-style: normal;
   font-size: var(--fs-xl);
   font-weight: 650;
   line-height: 1.25;
@@ -511,12 +534,77 @@ header.top,
   color: var(--accent);
 }
 
-.hero p {
+.hero p,
+.main-title p,
+:is(#reading-page, #sense-page, #review-page, #practice, #analytics, #report, #collections-page, #roots-page, #semantics-page, #dialect-page, #prepositions-page, #learner-page) .main-title p {
   margin: 4px 0 0;
-  max-width: 68ch;
+  max-width: 66ch;
+  font-family: var(--lx-font-sans);
+  font-style: normal;
   font-size: var(--fs-sm);
   line-height: 1.55;
   color: var(--lx-sub);
+}
+
+.main-title p strong {
+  color: var(--ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.lex-page-head-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+  flex-shrink: 0;
+}
+
+.lex-head-stat {
+  font-family: var(--lx-font-sans);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.lex-page-head-actions.analytics-scope {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.lex-page-head-actions.analytics-scope label {
+  margin: 0;
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.lex-page-head-actions.analytics-scope .lex-select-trigger {
+  min-height: var(--h-ctrl-sm);
+  height: var(--h-ctrl-sm);
+  font-size: var(--fs-xs);
+}
+
+/* Popover disclosure inside page header actions: floats at Z4 without pushing header height */
+.lex-page-head-actions .lex-info-disclosure {
+  position: relative;
+}
+
+.lex-page-head-actions .lex-info-disclosure[open] > .lex-info-body {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: var(--z-dropdown);
+  width: min(400px, calc(100vw - 36px));
+  margin-top: 0;
+  background: var(--z4-bg);
+  border: 1px solid var(--z4-border);
+  box-shadow: var(--z4-shadow);
 }
 
 /* ── Footer & License ───────────────────────────────────────────────────── */
@@ -730,12 +818,32 @@ header.top,
     justify-content: center;
   }
 
-  .hero {
-    padding: 12px 0 10px;
-    margin-bottom: 12px;
+  .hero,
+  .main-title,
+  :is(#reading-page, #sense-page, #review-page, #practice, #analytics, #report, #collections-page, #roots-page, #semantics-page, #dialect-page, #prepositions-page, #learner-page) .main-title {
+    padding: 18px 0 12px;
+    margin-bottom: 14px;
+    gap: var(--sp-2) var(--sp-3);
+    align-items: flex-start;
   }
 
-  .hero h1 {
+  .hero-inner,
+  .lex-page-head-main {
+    flex: 1 1 100%;
+  }
+
+  .hero h1,
+  .main-title h2,
+  :is(#reading-page, #sense-page, #review-page, #practice, #analytics, #report, #collections-page, #roots-page, #semantics-page, #dialect-page, #prepositions-page, #learner-page) .main-title h2 {
     font-size: 21px;
+  }
+
+  .lex-page-head-actions {
+    justify-content: flex-start;
+  }
+
+  .lex-page-head-actions .lex-info-disclosure[open] > .lex-info-body {
+    right: auto;
+    left: 0;
   }
 }

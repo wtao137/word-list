@@ -795,15 +795,16 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   color: var(--accent-strong);
 }
 
-/* Segmented List/Grid Switch — exact 32px height matching all sibling controls */
+/* Segmented List/Grid Switch — Z0 recessed track with Z3 active thumb */
 .switch {
   display: inline-flex;
   align-items: center;
   height: var(--h-ctrl-sm);
   padding: 3px;
   border-radius: var(--r-control);
-  border: 1px solid var(--lx-control-border);
-  background: var(--lx-soft);
+  border: 1px solid var(--z0-border);
+  background: var(--z0-bg);
+  box-shadow: var(--z0-shadow);
   gap: 2px;
 }
 
@@ -837,12 +838,13 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 }
 
 .switch button[aria-pressed="true"] {
-  background: var(--card);
+  background: var(--z3-bg);
   color: var(--ink);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 1px 2px rgba(27, 34, 42, 0.10);
+  font-weight: 600;
 }
 
-/* ── Word Entries (List & Grid Views) ───────────────────────────────────── */
+/* ── Word Entries (List & Grid Views · Z2 Primary Surface → Z3 Raised) ──── */
 
 .entries {
   display: grid;
@@ -851,26 +853,27 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 
 .entry {
   border-radius: var(--r-panel);
-  border: 1px solid var(--lx-rule);
-  background: var(--card);
+  border: 1px solid var(--z2-border);
+  background: var(--z2-bg);
+  box-shadow: var(--z2-shadow);
   overflow: hidden;
   transition: border-color var(--lx-motion-fast) var(--lx-motion-ease),
     box-shadow var(--lx-motion-fast) var(--lx-motion-ease);
 }
 
 [data-theme="dark"] .entry {
-  background: var(--card);
-  border-color: var(--lx-rule);
+  background: var(--z2-bg);
+  border-color: var(--z2-border);
 }
 
 .entry:hover {
-  border-color: var(--lx-rule-strong);
-  box-shadow: var(--lx-card-shadow);
+  border-color: var(--z3-border);
+  box-shadow: var(--z3-shadow);
 }
 
 .entry.expanded {
   border-color: var(--accent);
-  box-shadow: var(--elevation-raised);
+  box-shadow: var(--z3-shadow);
 }
 
 .entry-head {
@@ -1421,12 +1424,15 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 }
 
 .flash .answer {
+  font-family: var(--lx-font-sans);
+  font-style: normal;
   font-size: 15.5px;
   line-height: 1.65;
   color: var(--body);
 }
 
 .flash .study-zh {
+  font-family: var(--lx-font-sans);
   font-size: 15px;
   color: var(--accent-strong);
   font-weight: 500;
@@ -1434,6 +1440,7 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 
 .flash .example {
   font-family: var(--lx-font-serif);
+  font-style: italic;
   font-size: 15px;
   line-height: 1.65;
   color: var(--lx-sub);
@@ -1441,15 +1448,16 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 }
 
 .grades .grade {
-  min-height: 42px;
+  min-height: 40px;
   border-radius: var(--r-control);
   border: 1px solid var(--lx-control-border);
-  background: var(--card);
+  background: var(--z2-bg);
   color: var(--ink);
+  font-family: var(--lx-font-sans);
   font-size: var(--fs-sm);
   font-weight: 500;
   cursor: pointer;
-  transition: border-color 140ms ease, background 140ms ease;
+  transition: border-color 140ms ease, background 140ms ease, box-shadow 140ms ease;
 }
 
 .grades .grade:hover:not(:disabled) {
@@ -1464,70 +1472,142 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   color: var(--learn-danger-ink);
 }
 
-.practice-actions .action {
-  display: inline-flex;
+.practice-actions {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: var(--sp-2);
 }
 
 .practice-key-hints {
   color: var(--muted);
 }
 
-/* ── Shared Action Buttons & Panels ─────────────────────────────────────── */
+/* ── Universal 3-Variant Button System (Identical Height, Font & Radius App-Wide) ── */
 
 .action,
 .lex-return-action,
-.quiet-btn {
+.quiet-btn,
+.root-primary-action,
+.root-secondary-action,
+.learner-primary,
+.learner-secondary,
+.precision-action,
+.precision-outline,
+.prep-q-next,
+.prep-quiet,
+.prep-word-link,
+.lex43-empty-reset,
+.lex46-copy-meaning,
+.lex44-reading-actions button,
+.atlas-back,
+.detail-btn,
+.collection-quick,
+.contrast-more,
+.learner-grades button,
+.v21-recall-grades button,
+.semantic-preview-actions button,
+.root-companions button,
+.v21-track-chips button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: var(--h-ctrl-md);
+  height: auto;
+  padding: 6px 14px;
+  margin: 0;
   border-radius: var(--r-control);
   border: 1px solid var(--lx-control-border);
   background: var(--control-bg);
   color: var(--ink);
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+  font-size: var(--fs-sm);
   font-weight: 500;
+  line-height: 1.25;
+  text-decoration: none;
   cursor: pointer;
   transition: background var(--lx-motion-fast) var(--lx-motion-ease),
     border-color var(--lx-motion-fast) var(--lx-motion-ease),
-    color var(--lx-motion-fast) var(--lx-motion-ease);
+    color var(--lx-motion-fast) var(--lx-motion-ease),
+    box-shadow var(--lx-motion-fast) var(--lx-motion-ease);
 }
 
 .action:hover:not(:disabled),
 .lex-return-action:hover:not(:disabled),
-.quiet-btn:hover:not(:disabled) {
+.quiet-btn:hover:not(:disabled),
+.root-secondary-action:hover:not(:disabled),
+.learner-secondary:hover:not(:disabled),
+.precision-outline:hover:not(:disabled),
+.prep-quiet:hover:not(:disabled),
+.prep-word-link:hover:not(:disabled),
+.lex43-empty-reset:hover:not(:disabled),
+.lex46-copy-meaning:hover:not(:disabled),
+.lex44-reading-actions button:hover:not(:disabled),
+.atlas-back:hover:not(:disabled),
+.detail-btn:hover:not(:disabled),
+.collection-quick:hover:not(:disabled),
+.contrast-more:hover:not(:disabled),
+.learner-grades button:hover:not(:disabled),
+.v21-recall-grades button:hover:not(:disabled),
+.semantic-preview-actions button:hover:not(:disabled),
+.root-companions button:hover:not(:disabled),
+.v21-track-chips button:hover:not(:disabled) {
   border-color: var(--accent);
   background: var(--control-hover);
   color: var(--accent-strong);
 }
 
-.action.primary {
+/* Primary Filled Variant (Z3 CTA Emphasis) */
+.action.primary,
+.reading-dir-primary,
+.root-primary-action,
+.learner-primary,
+.precision-action,
+.prep-q-next {
   background: var(--accent);
   border-color: var(--accent);
-  color: #ffffff;
+  color: var(--lx-blue-ink);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(27, 34, 42, 0.10);
 }
 
-[data-theme="dark"] .action.primary {
-  color: #0b1929;
-}
-
-.action.primary:hover:not(:disabled) {
+.action.primary:hover:not(:disabled),
+.reading-dir-primary:hover:not(:disabled),
+.root-primary-action:hover:not(:disabled),
+.learner-primary:hover:not(:disabled),
+.precision-action:hover:not(:disabled),
+.prep-q-next:hover:not(:disabled) {
   background: var(--accent-strong);
   border-color: var(--accent-strong);
-  color: #ffffff;
+  color: var(--lx-blue-ink);
+  box-shadow: 0 2px 6px rgba(27, 34, 42, 0.14);
 }
 
-[data-theme="dark"] .action.primary:hover:not(:disabled) {
-  color: #0b1929;
+.action:disabled,
+.lex-return-action:disabled,
+.learner-primary:disabled,
+.learner-secondary:disabled,
+.learner-grades button:disabled,
+.precision-action:disabled,
+.precision-outline:disabled,
+.prep-q-next:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+  box-shadow: none;
 }
 
 .card-panel {
   border-radius: var(--r-panel);
-  border: 1px solid var(--lx-rule);
-  background: var(--card);
-  box-shadow: var(--elevation-panel);
+  border: 1px solid var(--z2-border);
+  background: var(--z2-bg);
+  box-shadow: var(--z2-shadow);
 }
 
 [data-theme="dark"] .card-panel {
-  background: var(--card);
-  border-color: var(--lx-rule);
+  background: var(--z2-bg);
+  border-color: var(--z2-border);
 }
 
 /* ── Quick-Jump Command Palette Dialog ──────────────────────────────────── */
@@ -2088,9 +2168,10 @@ html[data-theme] .lex-query-tools .lex-query-count.active {
   gap: var(--sp-3);
   padding: var(--sp-4);
   margin: 0;
-  border-radius: var(--r-panel);
-  border: 1px solid var(--lx-rule);
-  background: var(--lx-quiet);
+  border-radius: var(--r-control);
+  border: 1px solid var(--z0-border);
+  background: var(--z0-bg);
+  box-shadow: var(--z0-shadow);
 }
 
 .reading-word-detail:not(details) > p,
@@ -2108,7 +2189,20 @@ html[data-theme] .lex-query-tools .lex-query-count.active {
   margin: 0;
 }
 
-.reading-actions {
+.reading-actions,
+.learner-practice-actions,
+.learner-grades,
+.precision-actions,
+.precision-wordlinks,
+.v21-recall-grades,
+.v21-track-chips,
+.v21-recall-foot,
+.prep-link-row,
+.prep-q-footer,
+.root-detail-actions,
+.root-companions,
+.collection-tile-bottom,
+.semantic-preview-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -2123,10 +2217,111 @@ html[data-theme] .lex-query-tools .lex-query-count.active {
   margin-top: 0;
 }
 
-/* Flat unrounded left border on inline blockquotes only (never pinched on rounded cards) */
-.learner-example,
+/* ── Unified Form Inputs & Textareas (Z0 Recessed → Z2 Focused, Upright Sans) ── */
+
+.learner-practice textarea,
+.reading-exercise textarea,
+.reading-exercise input[type="text"],
+#sense-page textarea,
+#sense-page input[type="text"] {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 11px 14px;
+  border-radius: var(--r-control);
+  border: 1px solid var(--lx-control-border);
+  background: var(--z0-bg);
+  box-shadow: var(--z0-shadow);
+  color: var(--ink);
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  transition: background var(--lx-motion-fast) var(--lx-motion-ease),
+    border-color var(--lx-motion-fast) var(--lx-motion-ease),
+    box-shadow var(--lx-motion-fast) var(--lx-motion-ease);
+}
+
+.learner-practice textarea::placeholder,
+.reading-exercise textarea::placeholder,
+.reading-exercise input[type="text"]::placeholder,
+#sense-page textarea::placeholder,
+#sense-page input[type="text"]::placeholder {
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+  color: var(--muted);
+}
+
+.learner-practice textarea:focus,
+.reading-exercise textarea:focus,
+.reading-exercise input[type="text"]:focus,
+#sense-page textarea:focus,
+#sense-page input[type="text"]:focus {
+  background: var(--z2-bg);
+  border-color: var(--focus);
+  box-shadow: var(--lx-outline);
+  outline: none;
+}
+
+/* ── Unified Z0 Inset Wells Inside Z2 Cards (Clear Depth Hierarchy) ─────── */
+
+.learner-prompt-example,
+.learner-feedback,
+.precision-explanation,
+.v21-recall-coach,
+.reading-submitted-answer,
+.prep-deep-card {
+  border-radius: var(--r-control);
+  border: 1px solid var(--z0-border);
+  background: var(--z0-bg);
+  box-shadow: var(--z0-shadow);
+  padding: var(--sp-3) var(--sp-4);
+  margin: 0;
+}
+
+.learner-prompt-example {
+  border-left: 1px solid var(--z0-border);
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.learner-feedback,
+.precision-explanation {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.learner-feedback > p,
+.learner-feedback > .learner-grade-note,
+.precision-explanation > p {
+  margin: 0;
+  font-family: var(--lx-font-sans);
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+}
+
+.learner-feedback .learner-example[lang="en"],
+.precision-explanation p[lang="en"] {
+  border-radius: var(--r-chip);
+  border: 1px solid var(--z2-border);
+  border-left: 1px solid var(--z2-border);
+  background: var(--z2-bg);
+  padding: 10px 13px;
+  font-family: var(--lx-font-serif);
+  font-style: normal;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
 .quote-ex {
   border-radius: 0;
 }
+
 
 

@@ -499,20 +499,22 @@ blockquote[lang="en"] {
   color: var(--lx-sub);
 }
 
-/* ── Unified Tabs, Buttons & Segmented Pills Across Specialty Sections ──── */
+/* ── Unified Segmented Tab Tracks (Z0 Recessed Track → Z3 Active Pill) ──── */
 
 .dialect-tabs,
 .prep-tabs,
 .learner-tabs,
-.collection-mode {
+.collection-mode,
+.precision-view-tabs {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 3px;
   padding: 3px;
-  border-radius: var(--r-panel);
-  border: 1px solid var(--lx-rule);
-  background: var(--lx-soft);
+  border-radius: var(--r-control);
+  border: 1px solid var(--z0-border);
+  background: var(--z0-bg);
+  box-shadow: var(--z0-shadow);
   margin: 0;
 }
 
@@ -520,9 +522,7 @@ blockquote[lang="en"] {
 .prep-tabs button,
 .learner-tabs button,
 .precision-view-tabs button,
-.collection-mode button,
-.root-quiz-toggle,
-.lex-info-disclosure > summary {
+.collection-mode button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -530,9 +530,86 @@ blockquote[lang="en"] {
   height: var(--h-ctrl-sm);
   min-height: var(--h-ctrl-sm);
   padding: 0 12px;
-  border-radius: var(--r-control);
+  border: 0;
+  border-radius: var(--r-chip);
+  background: transparent;
+  color: var(--lx-sub);
   font-family: var(--lx-font-sans);
   font-size: var(--fs-xs);
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background var(--lx-motion-fast) var(--lx-motion-ease),
+    color var(--lx-motion-fast) var(--lx-motion-ease),
+    box-shadow var(--lx-motion-fast) var(--lx-motion-ease);
+}
+
+.dialect-tabs button:hover,
+.prep-tabs button:hover,
+.learner-tabs button:hover,
+.precision-view-tabs button:hover,
+.collection-mode button:hover {
+  color: var(--ink);
+  background: rgba(27, 34, 42, 0.045);
+}
+
+[data-theme="dark"] .dialect-tabs button:hover,
+[data-theme="dark"] .prep-tabs button:hover,
+[data-theme="dark"] .learner-tabs button:hover,
+[data-theme="dark"] .precision-view-tabs button:hover,
+[data-theme="dark"] .collection-mode button:hover {
+  background: rgba(236, 233, 225, 0.06);
+}
+
+.dialect-tabs button.selected,
+.prep-tabs button.selected,
+.learner-tabs button.active,
+.precision-view-tabs button.active,
+.collection-mode button[aria-pressed="true"] {
+  background: var(--z3-bg);
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(27, 34, 42, 0.10);
+}
+
+[data-theme="dark"] .dialect-tabs button.selected,
+[data-theme="dark"] .prep-tabs button.selected,
+[data-theme="dark"] .learner-tabs button.active,
+[data-theme="dark"] .precision-view-tabs button.active,
+[data-theme="dark"] .collection-mode button[aria-pressed="true"] {
+  background: var(--z3-bg);
+  color: var(--ink);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.36);
+}
+
+.dialect-tabs button.lex-tab-accent:not(.selected),
+.prep-tabs button.lex-tab-accent:not(.selected) {
+  background: transparent;
+  border-color: transparent;
+  color: var(--accent-strong);
+  font-weight: 600;
+}
+
+.dialect-tabs button.lex-tab-accent.selected,
+.prep-tabs button.lex-tab-accent.selected {
+  background: var(--accent);
+  color: var(--lx-blue-ink);
+  box-shadow: 0 1px 2px rgba(27, 34, 42, 0.12);
+}
+
+.root-quiz-toggle,
+.lex-info-disclosure > summary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: var(--h-ctrl-md);
+  min-height: var(--h-ctrl-md);
+  padding: 0 12px;
+  border-radius: var(--r-control);
+  font-family: var(--lx-font-sans);
+  font-size: var(--fs-sm);
   font-weight: 500;
   line-height: 1;
   white-space: nowrap;
@@ -542,33 +619,11 @@ blockquote[lang="en"] {
     border-color var(--lx-motion-fast) var(--lx-motion-ease);
 }
 
-.lex-return-action,
-.root-primary-action,
-.root-secondary-action,
-.prep-quiet,
-.prep-word-link,
-.action {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  min-height: var(--h-ctrl-sm);
-  padding: 0 12px;
-  border-radius: var(--r-control);
-  font-family: var(--lx-font-sans);
-  font-size: var(--fs-xs);
-  font-weight: 500;
-  line-height: 1.2;
-  transition: background var(--lx-motion-fast) var(--lx-motion-ease),
-    border-color var(--lx-motion-fast) var(--lx-motion-ease),
-    color var(--lx-motion-fast) var(--lx-motion-ease);
-}
-
 .learner-tabs {
   margin-bottom: var(--sp-4);
 }
 
-/* ── Unified Panel Radii & Spacing Across All Specialty Cards ───────────── */
+/* ── Unified Z2 Primary Surfaces & Z3 Hover Lift Across All Sections ────── */
 
 .dialect-tile,
 .prep-compare,
@@ -576,8 +631,18 @@ blockquote[lang="en"] {
 .prep-detail,
 .prep-index,
 .learner-card,
+.learner-practice,
+.precision-intro,
+.precision-lesson,
+.precision-quizcard,
+.precision-topic,
+.v21-guide,
+.v21-track,
+.v21-recall-card,
+.root-type-card,
 .root-tile,
 .root-detail,
+.root-lesson-card,
 .collection-tile,
 .sense-card,
 .atlas-card,
@@ -592,21 +657,69 @@ blockquote[lang="en"] {
 .analysis-summary .card-panel,
 .analysis-metric {
   border-radius: var(--r-panel);
-  border: 1px solid var(--lx-rule);
-  background: var(--card);
+  border: 1px solid var(--z2-border);
+  background: var(--z2-bg);
+  box-shadow: var(--z2-shadow);
   transition: border-color var(--lx-motion-fast) var(--lx-motion-ease),
     box-shadow var(--lx-motion-fast) var(--lx-motion-ease);
 }
 
 .dialect-tile:hover,
 .learner-card:hover,
+.precision-topic:hover,
+.v21-track:hover,
 .root-type-card:hover,
 .root-tile:hover,
 .collection-tile:hover,
 .atlas-card:hover,
-.atlas-domain:hover {
-  border-color: var(--lx-rule-strong);
-  box-shadow: var(--lx-card-shadow);
+.atlas-domain:hover,
+.atlas-topic:hover {
+  border-color: var(--z3-border);
+  box-shadow: var(--z3-shadow);
+}
+
+/* Unified Vertical Flex Rhythm for Practice, Quiz & Lesson Cards (Zero 0px Collisions) */
+.learner-practice {
+  padding: var(--sp-5) var(--sp-6);
+}
+
+.learner-practice-main,
+.precision-lesson,
+.precision-quizcard,
+.v21-guide,
+.v21-track,
+.v21-recall-card,
+.reading-exercise {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.learner-practice-main > *,
+.precision-lesson > *,
+.precision-quizcard > *,
+.v21-guide > *,
+.v21-recall-card > * {
+  margin: 0;
+}
+
+.precision-lesson,
+.precision-quizcard,
+.v21-guide,
+.v21-track,
+.v21-recall-card {
+  padding: var(--sp-5) var(--sp-6);
+}
+
+@media (max-width: 680px) {
+  .learner-practice,
+  .precision-lesson,
+  .precision-quizcard,
+  .v21-guide,
+  .v21-track,
+  .v21-recall-card {
+    padding: var(--sp-4);
+  }
 }
 
 /* Unified chip radii across section badges/tags */
@@ -1005,4 +1118,306 @@ blockquote[lang="en"] {
     grid-column: 1 / -1;
   }
 }
+
+/* ── Global Sans vs. Serif & Font-Size Coherence Matrix (All 16 Pages) ──── */
+/* Rule 1: Upright Sans for ALL Chinese text, UI headings, kickers, prompts, options, and KPIs */
+
+.learner-tasktype,
+.learner-eyebrow,
+.learner-card-kicker,
+.precision-lesson-label,
+.eyeline,
+.group-head,
+.list-header span {
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--accent);
+}
+
+.group-head,
+.list-header span {
+  color: var(--muted);
+}
+
+.learner-prompt,
+.learner-card h3,
+.precision-lesson h3,
+.precision-quizcard h3,
+.v21-guide h3,
+.v21-recall-card h3,
+.v21-track h3,
+.prep-quiz-head h3,
+.prep-compare h3,
+.prep-collocation h3,
+.sem-head h2,
+.sem-tile-title,
+.atlas-comp-header h3,
+.native-steps h4,
+.charts .card-panel h3,
+.lex-query-heading strong {
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin: 0;
+}
+
+.reading-detail-head strong {
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+  font-size: 16.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.reading-detail-head strong[lang="en"] {
+  font-family: var(--lx-font-serif);
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.precision-lesson h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 20px;
+}
+
+.precision-lesson h3 span {
+  font-family: var(--lx-font-serif);
+  font-style: normal;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted);
+  margin: 0;
+}
+
+.reading-exercise label:not(.reading-semantic-option) span,
+.reading-prompt span,
+.reading-semantic-legend,
+.reading-semantic-option span,
+.sense-list li,
+.detail-text:not([lang="en"]),
+.learner-compare p:not([lang="en"]),
+.precision-option,
+.prep-answer {
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+  font-size: 14.5px;
+  font-weight: 450;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.reading-semantic-legend,
+.reading-exercise label:not(.reading-semantic-option) span,
+.reading-prompt span {
+  font-size: 15px;
+  font-weight: 550;
+}
+
+.precision-option {
+  background: var(--z2-bg);
+  border: 1px solid var(--lx-control-border);
+  border-radius: var(--r-control);
+  padding: 11px 14px;
+  transition: border-color var(--lx-motion-fast) var(--lx-motion-ease),
+    background var(--lx-motion-fast) var(--lx-motion-ease);
+}
+
+.precision-option:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--accent-light);
+}
+
+/* All numerical stats & KPIs strictly upright Sans tabular-nums */
+.prep-stat strong,
+.learner-session-figure,
+.learner-track strong,
+.precision-stat strong,
+.milestone-card strong {
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.precision-topic span,
+.v21-track-en,
+.sem-tile-en,
+.sem-detail-en,
+.pos-badge,
+.dialect-principles em,
+.entry-zh.waiting {
+  font-family: var(--lx-font-sans);
+  font-style: normal;
+}
+
+.precision-topic span,
+.v21-track-en,
+.sem-tile-en,
+.sem-detail-en {
+  font-size: var(--fs-xs);
+  color: var(--muted);
+}
+
+.pos-badge {
+  font-family: var(--lx-font-mono);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* Rule 2: Editorial Serif strictly for English dictionary headwords, reading passages & English specimens */
+.prep-detail h3 {
+  font-family: var(--lx-font-serif);
+  font-style: normal;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--accent-strong);
+  margin: 0;
+}
+
+.prep-word strong {
+  font-family: var(--lx-font-serif);
+  font-style: normal;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.dialect-half strong {
+  font-family: var(--lx-font-serif);
+  font-style: normal;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.sem-word-en {
+  font-family: var(--lx-font-serif);
+  font-style: normal;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.learner-phrase,
+.learner-answer-large {
+  font-family: var(--lx-font-serif);
+  font-style: normal;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+  margin: 0;
+}
+
+.precision-stem,
+.prep-q-text {
+  font-family: var(--lx-font-serif);
+  font-style: normal;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.65;
+  color: var(--ink);
+  margin: 0;
+}
+
+.precision-wordlinks button {
+  min-height: var(--h-ctrl-sm);
+  padding: 4px 10px;
+  border-radius: var(--r-control);
+  border: 1px solid var(--lx-control-border);
+  background: var(--z0-bg);
+  color: var(--accent-strong);
+  font-family: var(--lx-font-serif);
+  font-style: normal;
+  font-size: 14.5px;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.precision-wordlinks button:hover {
+  border-color: var(--accent);
+  background: var(--accent-light);
+}
+
+.precision-model,
+.prep-usage q,
+.prep-compare blockquote,
+.prep-collocation .prep-coll-example,
+.dialect-half blockquote,
+.root-lesson-card .root-quote,
+.sense-focus-example,
+.detail-text[lang="en"],
+.learner-compare p[lang="en"] {
+  font-family: var(--lx-font-serif);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+/* Z0 recessed polish for nested summary boxes inside Z2 panels */
+.reading-dir-status,
+#review-quick .bg-wash {
+  background: var(--z0-bg);
+  border: 1px solid var(--z0-border);
+  box-shadow: var(--z0-shadow);
+  border-radius: var(--r-control);
+}
+
+/* Let inner Z2 precision cards sit directly on the Z1 archival canvas (no double card-in-card frame) */
+#learner-page .precision-wrap {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.precision-quizbar {
+  background: var(--z2-bg);
+  border: 1px solid var(--z2-border);
+  box-shadow: var(--z2-shadow);
+  border-radius: var(--r-panel);
+  padding: 12px 14px;
+}
+
+/* Clean vertical breathing room inside preposition detail card */
+.prep-detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.prep-detail > p,
+.prep-detail > .prep-usage,
+.prep-detail > .prep-deep-section {
+  margin: 0;
+}
+
+.prep-detail .prep-link-row {
+  padding-top: var(--sp-2);
+  border-top: 1px solid var(--lx-subtle-divider);
+}
+
+.root-trail {
+  margin-bottom: var(--sp-3);
+}
+
+.root-trail:empty {
+  display: none;
+}
+
 

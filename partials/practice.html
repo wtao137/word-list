@@ -1,11 +1,14 @@
 <section class="hidden" id="practice">
-  <div class="main-title flex flex-wrap items-end justify-between gap-3 border-b border-rule">
-    <div>
+  <div class="main-title">
+    <div class="lex-page-head-main">
       <h2>记忆练习</h2>
       <p>先主动回忆，再翻开答案。切换页面后可继续本轮；选择新一轮才会重新出题。</p>
     </div>
-    <button class="action primary" id="newdeck" type="button">开始新一轮</button></div>
-  <div class="reading-actions mb-4"><button class="lex-return-action" type="button" data-review-home>返回学习中心 · 全部到期任务</button></div>
+    <div class="lex-page-head-actions">
+      <button class="lex-return-action" type="button" data-review-home>学习中心 ↗</button>
+      <button class="action primary" id="newdeck" type="button">开始新一轮</button>
+    </div>
+  </div>
   <div class="atlas-scope-bar hidden" id="atlas-study-banner"><span id="atlas-study-label"></span><button id="atlas-study-clear" type="button" class="lex-return-action">返回常规复习</button><button id="reading-study-return" class="lex-return-action hidden" type="button">返回阅读课程</button></div>
   <div class="study-layout grid min-w-0 gap-5 lg:gap-6">
     <div class="min-w-0">
