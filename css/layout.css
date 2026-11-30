@@ -180,9 +180,9 @@ body {
 .nav button.active {
   background: var(--card);
   color: var(--accent-strong);
-  border-color: var(--lx-rule);
+  border-color: var(--lx-nav-active-outline);
   font-weight: 600;
-  box-shadow: 0 1px 2px rgba(22, 30, 41, 0.04);
+  box-shadow: 0 1px 2px rgba(27, 34, 42, 0.05);
 }
 
 [data-theme="dark"] .nav button.active {
@@ -193,14 +193,8 @@ body {
 }
 
 .nav button.active::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 7px;
-  bottom: 7px;
-  width: 2.5px;
-  border-radius: 0 2px 2px 0;
-  background: var(--accent);
+  content: none;
+  display: none;
 }
 
 .nav button.active svg {

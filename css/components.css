@@ -1242,10 +1242,10 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 
 .lex-meaning-pair {
   border-radius: var(--r-panel);
-  border: 1px solid var(--lex-meaning-border);
-  border-left: 3px solid var(--accent);
+  border: 1px solid var(--lx-nav-active-outline);
   background: var(--card);
-  padding: 14px 16px;
+  padding: var(--sp-4);
+  box-shadow: var(--elevation-panel);
 }
 
 .lex-meaning-en {
@@ -1387,24 +1387,23 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
 #practice .flash {
   position: relative;
   overflow: hidden;
-  padding: 36px 28px;
+  padding: 40px 32px;
   border-radius: var(--r-panel);
   border: 1px solid var(--lx-rule-strong);
-  background: linear-gradient(165deg, var(--card) 0%, var(--card-soft) 100%);
+  background: var(--card);
   box-shadow: var(--elevation-raised);
   transition: border-color var(--lx-motion-fast) var(--lx-motion-ease),
     box-shadow var(--lx-motion-fast) var(--lx-motion-ease);
 }
 
 #practice .flash::before {
-  height: 3px;
-  opacity: 0.85;
-  border-radius: 0;
+  content: none;
+  display: none;
 }
 
 [data-theme="dark"] .flash,
 [data-theme="dark"] #practice .flash {
-  background: linear-gradient(155deg, #1b2433 0%, #131a25 100%);
+  background: var(--card);
   border-color: var(--lx-rule-strong);
 }
 
@@ -1985,4 +1984,149 @@ details.reading-word-detail[open] > :not(summary) {
   font-size: 11.5px;
   color: var(--lx-sub);
 }
+
+/* ── Sleek Compact Search Clear Button & Silent Search Indicator ────────── */
+
+.lex-search-field .lex45-query-clear,
+.lex45-query-clear {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-chip);
+  background: transparent;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background var(--lx-motion-fast) var(--lx-motion-ease),
+    color var(--lx-motion-fast) var(--lx-motion-ease);
+}
+
+.lex-search-field .lex45-query-clear svg,
+.lex45-query-clear svg {
+  width: 13px;
+  height: 13px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: round;
+}
+
+.lex-search-field .lex45-query-clear:hover,
+.lex45-query-clear:hover {
+  background: var(--lx-soft);
+  color: var(--ink);
+  border: 0;
+}
+
+/* Keep screen-reader status accessible without visual badge clutter above search boxes */
+html[data-theme] .lex-query-tools .lex-query-count,
+html[data-theme] .lex-query-tools .lex-query-count.active {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@keyframes lex-search-pulse {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 1; }
+}
+
+.lex-search-field.is-searching .lex-search-icon {
+  color: var(--accent);
+  animation: lex-search-pulse 900ms ease-in-out infinite;
+}
+
+/* ── Global Uniform Vertical Spacing Rhythm Across All Containers ───────── */
+
+#filters.fields {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  margin-top: var(--sp-3);
+  padding-top: var(--sp-3);
+}
+
+.lex-query-tools {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.lex-query-tools .lex-query-summary {
+  margin-top: 0;
+}
+
+.reading-article {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding: var(--sp-5);
+}
+
+.reading-article > p,
+.reading-article > .reading-actions,
+.reading-article > details {
+  margin: 0;
+}
+
+.reading-word-detail:not(details) {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding: var(--sp-4);
+  margin: 0;
+  border-radius: var(--r-panel);
+  border: 1px solid var(--lx-rule);
+  background: var(--lx-quiet);
+}
+
+.reading-word-detail:not(details) > p,
+.reading-word-detail:not(details) > .minor-title {
+  margin: 0;
+}
+
+[data-word-path-content] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+[data-word-path-content] > p {
+  margin: 0;
+}
+
+.reading-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--sp-2);
+  margin: 0;
+}
+
+.reading-word-detail .lex-original-meaning + .lex-original-meaning,
+.reading-article .lex-original-meaning + .lex-original-meaning,
+.reading-article details.reading-word-detail + details.reading-word-detail {
+  margin-top: 0;
+}
+
+/* Flat unrounded left border on inline blockquotes only (never pinched on rounded cards) */
+.learner-example,
+.quote-ex {
+  border-radius: 0;
+}
+
 

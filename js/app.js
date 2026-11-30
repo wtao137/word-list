@@ -476,15 +476,20 @@ function wordBand(w){return w.freqLevel?'F'+w.freqLevel:'F?'}
 function scopeOK(w){return section==='group-words'?groupMember(w,activeCollectionId):section==='saved'?!!getP(w.word).star:section==='core'?w.core:section==='va'?!!w.va:true}
 function bestScore(w){return (w.level||10)*1e8+(w.core?0:w.va?1:2)*1e6+(w.va||0)*10000+(w.freqPages||100000)/40}
 const matchingWords = q => searchEngine.matchingWords(q);
-let searchGeneration=0,searchPending=false,searchFailed=false;
+let searchGeneration=0,searchPending=false,searchFailed=false,searchIndicatorTimer=0;
 function searchBusyUI(busy,message='',failed=false){
- const entries=$('entries'),pager=$('pagination');
- searchFailed=failed;entries.inert=busy||failed;pager.inert=busy||failed;
+ const entries=$('entries'),pager=$('pagination'),field=$('search')?.closest('.lex-search-field');
+ clearTimeout(searchIndicatorTimer);
+ searchFailed=failed;entries.inert=failed;pager.inert=failed;
  for(const el of [entries,pager]){
   if(busy)el.setAttribute('aria-busy','true');else el.removeAttribute('aria-busy');
   el.classList.toggle('lex-search-stale',failed);
  }
- $('search-work-status').textContent=message;
+ if(field){
+  if(busy){searchIndicatorTimer=setTimeout(()=>field.classList.add('is-searching'),160);}
+  else field.classList.remove('is-searching');
+ }
+ $('search-work-status').textContent=failed?message:'';
  $('search-retry').hidden=!failed;
 }
 function cancelPendingSearch(){searchGeneration++;searchPending=false;searchBusyUI(false)}
@@ -498,7 +503,7 @@ async function searchFromInput(generation,reset=true){
  const query=normalizeQuery($('search').value);
  const valid=()=>generation===searchGeneration&&!focusedWord&&!$('library').classList.contains('hidden')&&normalizeQuery($('search').value)===query;
  if(!query||focusedWord||searchEngine.hasCachedSearch(query)){render(reset);return}
- searchPending=true;searchBusyUI(true,'正在搜索…上一组结果暂不可操作。');
+ searchPending=true;searchBusyUI(true);
  try{const result=await collectSearch(query,valid);if(result!==null&&valid())render(reset)}
  catch(err){if(valid())searchBusyUI(false,'搜索未完成；下方为上次结果，暂不可操作。请重试或修改关键词。',true);console.error('Lexicon search',err)}
  finally{if(generation===searchGeneration){searchPending=false;if(!searchFailed)searchBusyUI(false);prepareSearchInIdle()}}
@@ -750,11 +755,13 @@ function semanticPreview(word,skipHistory=false){
  if(!skipHistory&&semanticPreviewCurrent&&semanticPreviewCurrent!==word)semanticPreviewHistory.push(semanticPreviewCurrent);
  semanticPreviewCurrent=word;
  const root=$('semantic-preview'),hadFocus=root.contains(document.activeElement);root.classList.remove('hidden');document.body.classList.add('semantic-preview-active');
- $('semantic-preview-path').textContent=(section==='roots'&&rootsSection?.getActiveRoot()?`${rootsSection.rootPretty(ROOT_GROUPS.find(r=>r.id===rootsSection.getActiveRoot()))} / `:(atlasTopic?`${atlasTopics.get(atlasTopic)?.name||'语义主题'} / `:''))+word;
+ const secNames={all:'词汇探索',core:'托福精选',va:'Verbal Advantage',saved:'我的收藏','group-words':'词汇组',roots:'词根与词缀',semantics:'语义分类',dialect:'英美差异',prepositions:'介词与搭配',learner:'英语活用',reading:'渐进阅读',senses:'多义词学习',study:'记忆练习',review:'学习中心',analysis:'词汇分析',insights:'学习报告'};
+ const secLabel=secNames[section]||'词典';
  const fromComparison=!!semanticPreviewLastFocus?.closest('.atlas-pair[data-comparison-key]');
- if(fromComparison)$('semantic-preview-path').textContent='易混词辨析 / '+word;
- $('semantic-preview-close').querySelector('span').textContent=section==='roots'?'返回词根词族':fromComparison?'返回辨析目录':'返回主题';
- document.querySelector('.semantic-preview-kicker').textContent=section==='roots'?'正在词根与词缀中探索':fromComparison?'正在易混词辨析中探索':'正在语义分类中探索';
+ const prefix=section==='roots'&&rootsSection?.getActiveRoot()?`${rootsSection.rootPretty(ROOT_GROUPS.find(r=>r.id===rootsSection.getActiveRoot()))} / `:fromComparison?'易混词辨析 / ':(section==='semantics'&&atlasTopic?`${atlasTopics.get(atlasTopic)?.name||'语义主题'} / `:`${secLabel} / `);
+ $('semantic-preview-path').textContent=prefix+word;
+ $('semantic-preview-close').querySelector('span').textContent=section==='roots'?'返回词根词族':fromComparison?'返回辨析目录':section==='semantics'?'返回主题':'关闭';
+ document.querySelector('.semantic-preview-kicker').textContent=fromComparison?'正在易混词辨析中查看':`词条详情 · 来自${secLabel}`;
  semanticUpdateNav();
  const old=expanded;expanded=word;$('semantic-preview-content').innerHTML=entryHTML(w);expanded=old;
  $('semantic-preview-content').scrollTop=0;
@@ -814,7 +821,7 @@ function installSemanticPreview(){
     semanticReturnContext={domain:atlasDomain,topic:atlasTopic,legacy:semanticActive,root:section==='roots'?(rootsSection?.getActiveRoot()||''):'',title:section==='roots'?('词根 '+(rootsSection?.getActiveRoot()||'')):atlasTopic?(atlasTopics.get(atlasTopic)?.name||'语义主题'):semanticActive?(SEMANTIC_BY_ID.get(semanticActive)?.name||'精选语义关系'):'语义分类'};
     const comparison=semanticPreviewLastFocus?.closest('.atlas-pair[data-comparison-key]');
     if(comparison){Object.assign(semanticReturnContext,{title:'易混词辨析',comparison:{query:$('contrast-search').value,headwords:comparisonHeadwordsOnly(),practice:comparisonPracticeOnly(),missed:comparisonMissedOnly(),page:contrastPage,key:comparison.dataset.comparisonKey,word:semanticPreviewLastFocus.dataset.relatedWord}});}
-    semanticPreviewClose();openLinkedWord(w);semanticShowReturn();
+    semanticPreviewClose();openLinkedWordInLibrary(w);semanticShowReturn();
   });
   $('semantic-explore-back').addEventListener('click',semanticRestoreContext);
   $('semantic-explore-dismiss').addEventListener('click',()=>{semanticReturnContext=null;semanticShowReturn()});
@@ -1143,13 +1150,18 @@ function renderRootDetail() { return rootsSection?.renderRootDetail(); }
 function renderRootMembers() { return rootsSection?.renderRootMembers(); }
 function openRoot(id) { return rootsSection?.openRoot(id); }
 function etymologyPanel(w) { return rootsSection ? rootsSection.etymologyPanel(w) : ''; }
-function openLinkedWord(word,scrollToTitle=true){
+function openLinkedWordInLibrary(word,scrollToTitle=true){
  const w=lookup.get(word);if(!w)return;
  atlasBrowseSet=null;$('atlas-scope-bar').classList.add('hidden');
  ['origin','difficulty','frequency','verbal','pos','state','dialect-filter','study-focus','group-filter'].forEach(k=>rootSyncSelect(k,'all'));
- activeCollectionId='';$('search').value=word;focusedWord=word;
+ activeCollectionId='';$('search').value='';focusedWord=word;
  navigate('all',false,word);
  if(scrollToTitle)$('library-title').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+}
+function openLinkedWord(word,scrollToTitle=true){
+ const w=lookup.get(word);if(!w)return;
+ if($('semantic-preview')){semanticOpenInline(word,document.activeElement);return;}
+ openLinkedWordInLibrary(word,scrollToTitle);
 }
 
 
@@ -2121,7 +2133,7 @@ function openWordRelation(word,kind,id){
 }
 function wordPathPanel(word,surface){
  const html=wordPathContent(word,surface),relations=wordRelationMarkup(word),senseLinks=surface==='sense'?'':senseRelationWordMarkup(word);if(!html&&!relations&&!senseLinks)return '';
- return `<section class="reading-word-detail" data-surface="inset" aria-label="关联学习" data-word-path-panel="${escapeHTML(word)}" data-path-surface="${surface}"><div class="minor-title">关联学习 · Study paths</div><div data-word-path-content>${html}</div>${senseLinks}${relations}</section>`;
+ return `<section class="reading-word-detail" data-surface="inset" aria-label="关联学习" data-word-path-panel="${escapeHTML(word)}" data-path-surface="${surface}"><div class="minor-title">关联学习</div><div data-word-path-content>${html}</div>${senseLinks}${relations}</section>`;
 }
 function refreshWordPath(host){if(!host)return;const panel=host.querySelector('[data-word-path-panel]');if(!panel)return;const content=panel.querySelector('[data-word-path-content]'),html=wordPathContent(panel.dataset.wordPathPanel,panel.dataset.pathSurface);if(content.innerHTML!==html){if(readingDetailSnapshot?.host===host)readingDetailSnapshot.html=null;const focused=document.activeElement?.dataset.wordPath;content.innerHTML=html;if(focused)content.querySelector(`[data-word-path="${CSS.escape(focused)}"]`)?.focus({preventScroll:true});}}
 function installWordPaths(){document.addEventListener('click',e=>{
@@ -3977,9 +3989,9 @@ function installLibrarySearch(){
   focusedWord=null;clearTimeout(handle);cancelPendingSearch();const generation=searchGeneration;
   scheduledQuery=query;scheduledGeneration=generation;
   if(immediate){searchFromInput(generation);return}
-  searchPending=true;searchBusyUI(true,'正在更新搜索结果…');handle=setTimeout(()=>searchFromInput(generation),110);
+  searchPending=true;searchBusyUI(true);handle=setTimeout(()=>searchFromInput(generation),90);
  };
- input.addEventListener('compositionstart',()=>{composing=true;clearTimeout(handle);cancelPendingSearch();searchPending=true;searchBusyUI(true,'正在输入关键词…')});
+ input.addEventListener('compositionstart',()=>{composing=true;clearTimeout(handle);cancelPendingSearch();searchPending=true});
  input.addEventListener('compositionend',()=>{composing=false;schedule()});
  input.addEventListener('input',e=>{if(!composing&&!e.isComposing)schedule()});
  input.addEventListener('keydown',e=>{

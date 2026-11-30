@@ -173,7 +173,7 @@ export function createPrepositionsSection({ data, $, lookup, normalizeQuery, esc
           p =>
             `<article class="prep-collocation"><div class="prep-kicker">${escapeHTML(
               p.cat
-            )} · COLLOCATION</div><h3>${escapeHTML(p.pattern)}</h3><p class="prep-coll-example">${escapeHTML(
+            )} · 固定搭配</div><h3>${escapeHTML(p.pattern)}</h3><p class="prep-coll-example">${escapeHTML(
               p.example
             )}</p><p>${escapeHTML(p.translation)}</p><div class="prep-coll-note">${escapeHTML(p.note)}</div></article>`
         )

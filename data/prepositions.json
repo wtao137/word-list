@@ -649,6 +649,139 @@
       "example": "They objected to changing the schedule. / They intend to change the schedule.",
       "translation": "他们反对改变日程／他们打算改变日程。",
       "pitfall": "object to doing；intend to do。intend doing 在一些语境中也可用。"
+    },
+    {
+      "label": "about / on / regarding · 主题深浅",
+      "principle": "about 泛指一般谈论的主题；on 多用于较正式、系统的专题论述；regarding 偏书面，意为“关于某具体事项”。",
+      "example": "A book about birds. / A lecture on avian migration. / An email regarding the invoice.",
+      "translation": "一本关于鸟类的书／一场关于鸟类迁徙的专题讲座／一封关于发票的邮件。",
+      "pitfall": "discuss 本身是及物动词，直接说 discuss the plan，不要加 about。"
+    },
+    {
+      "label": "behind / after · 空间与时间先后",
+      "principle": "behind 表空间位于后方、进度落后或背后支撑；after 表时间先后顺序或追随其后。",
+      "example": "The garden is behind the house. / The project is behind schedule. / We met after the meeting.",
+      "translation": "花园在房子后面／项目落后于进度／我们散会后见的面。",
+      "pitfall": "表达“午饭后、会议后”等时间先后要用 after，不要用 behind。"
+    },
+    {
+      "label": "beside / besides / near · 空间邻近与补充",
+      "principle": "beside 指紧挨在旁边；near 指距离靠近但不一定相邻；besides 表示“除……之外还有”。",
+      "example": "Sit beside me. / She lives near the station. / Besides English, he speaks French.",
+      "translation": "坐我旁边／她住在车站附近／除了英语，他还会说法语。",
+      "pitfall": "beside 与 besides 仅差一个 s 但词义完全不同；near 后通常不加 to，而 next to 必须加 to。"
+    },
+    {
+      "label": "around / throughout · 局部环绕与遍及全部",
+      "principle": "around 表围绕四周、在各处或大致范围；throughout 强调从头到尾贯穿整个时段或全面覆盖整个区域。",
+      "example": "There are cafes around the square. / The policy applies throughout the country.",
+      "translation": "广场周围有不少咖啡馆／这项政策在全国范围内适用。",
+      "pitfall": "表示“贯穿全年”用 throughout the year，不要误写成 around the year。"
+    },
+    {
+      "label": "off / out of · 脱离表面与内部",
+      "principle": "off 表示从表面或依托处脱离（与 on 相对）；out of 表示从封闭空间内部向外移出（与 into 相对），也可表“出于某种动机”。",
+      "example": "Take the cup off the desk. / Take the letter out of the envelope.",
+      "translation": "把杯子从桌上拿开／把信从信封里拿出来。",
+      "pitfall": "下公交车、火车用 get off，下小轿车或出租车通常用 get out of。"
+    },
+    {
+      "label": "against / for · 反对倚靠与支持",
+      "principle": "against 表反对、逆向、紧靠支撑或对比基准；for 表支持、赞成或为了某一方。",
+      "example": "They voted against the proposal. / Lean the ladder against the wall. / Most members voted for it.",
+      "translation": "他们投票反对该提案／把梯子靠在墙上／大多数成员投票赞成。",
+      "pitfall": "“靠墙站”应说 stand against the wall，不要按中文直译成 on the wall。"
+    },
+    {
+      "label": "without / except · 缺乏与排除",
+      "principle": "without 表示“没有、不伴随、未做某事”；except 表示从整体中排除特定部分。",
+      "example": "He left without saying goodbye. / Everyone came except Tom.",
+      "translation": "他没道别就走了／除了汤姆，大家都来了。",
+      "pitfall": "without 后接动词时必须用 -ing 形式（如 without stopping），不可直接接动词原形。"
+    },
+    {
+      "label": "before / by / until · 先后与截止",
+      "principle": "before 指早于某时点（不含该点）；by 指最迟不超过某截止点（含该点）；until 指动作或状态持续到该时点为止。",
+      "example": "Arrive before 9 a.m. / Submit the form by Friday. / Wait here until Friday.",
+      "translation": "上午九点前到达／最迟周五前提交表格／在这里一直等到周五。",
+      "pitfall": "以现在为基准说“三天前”用 three days ago，以过去某时为基准才用 three days before。"
+    },
+    {
+      "label": "beyond / over · 超出界限与越过",
+      "principle": "beyond 强调越过边界、超出能力或认知限度；over 侧重空间上方跨越、覆盖或数值超过。",
+      "example": "The repair is beyond our budget. / The bridge goes over the river.",
+      "translation": "维修费用超出了我们的预算／这座桥横跨河流。",
+      "pitfall": "表达“毫无疑问、无法修复”等抽象超限时惯用 beyond（beyond doubt / beyond repair），不用 over。"
+    },
+    {
+      "label": "to / towards · 终点抵达与方向朝向",
+      "principle": "to 指向并强调抵达终点；towards（美式亦作 toward）只强调移动方向或发展趋势，不表明是否到达。",
+      "example": "She walked to the station. / She walked towards the station.",
+      "translation": "她走到了车站／她朝车站方向走去。",
+      "pitfall": "表达“对某事的态度”常用 attitude towards/toward，也可用 attitude to。"
+    },
+    {
+      "label": "via / by / through · 途经渠道与方式",
+      "principle": "via 指路线途经某地或借助某种媒介渠道；by 偏重交通方式、手段或执行者；through 侧重穿过内部空间或经历过程。",
+      "example": "We flew to Rome via Paris. / They traveled by train. / The path runs through the forest.",
+      "translation": "我们经巴黎飞往罗马／他们乘火车出行／小路穿过森林。",
+      "pitfall": "via 后通常接地点、渠道或平台名词，不直接接动名词（不说 via working hard，应用 by working hard）。"
+    },
+    {
+      "label": "per / a / each · 比率与单位",
+      "principle": "per 多用于正式、书面或统计数据中的“每单位”；口语中更常用不定冠词 a/an；each 强调逐一单个个体。",
+      "example": "The limit is 60 km per hour. / I exercise three times a week. / Each ticket costs ten dollars.",
+      "translation": "限速每小时 60 公里／我每周锻炼三次／每张票十美元。",
+      "pitfall": "per 后直接接单数名词且不加冠词（per person，不说 per a person）。"
+    },
+    {
+      "label": "as / like · 身份角色与相似类比",
+      "principle": "as 表示真实的身份、角色或功能（“作为”）；like 表示外貌、特征或行为上的相似（“像……一样”）。",
+      "example": "She works as a doctor. / He talks like a doctor.",
+      "translation": "她的职业是医生／他说话像个医生。",
+      "pitfall": "正式书面语中，as 可引导方式从句（do as I say），like 传统上作介词后接名词短语。"
+    },
+    {
+      "label": "according to / in terms of · 依据来源与衡量维度",
+      "principle": "according to 引出信息来源、规则或他人观点（“根据”）；in terms of 限定讨论、评价或比较的具体维度（“就……而言”）。",
+      "example": "According to the report, sales grew. / In terms of cost, this option is better.",
+      "translation": "根据报告，销量增长了／就成本而言，这个方案更好。",
+      "pitfall": "英语中通常不说 according to me，表达个人看法应使用 in my opinion。"
+    },
+    {
+      "label": "despite / in spite of · 让步关系",
+      "principle": "despite 与 in spite of 同义且均为介词表达，后接名词短语或 -ing；despite 更精炼，in spite of 语气稍强。",
+      "example": "We went out despite the rain. / We went out in spite of the rain.",
+      "translation": "尽管下雨，我们还是出门了／不顾下雨，我们还是出门了。",
+      "pitfall": "切勿混写成 despite of，也不要在两者后直接接完整从句（需接从句时用 although 或 in spite of the fact that）。"
+    },
+    {
+      "label": "because of / due to / owing to · 原因归属",
+      "principle": "三者后均接名词短语表原因；because of 通用作状语，due to 传统上多在 be 动词后修饰名词，owing to 语气偏书面。",
+      "example": "We stayed indoors because of the storm. / The flight was delayed due to fog. / Owing to heavy traffic, the bus arrived late.",
+      "translation": "由于暴风雨我们待在室内／航班因大雾延误／由于交通拥堵，公交车晚点了。",
+      "pitfall": "正式写作中若置于句首表原因，优先用 because of 或 owing to，be 动词后用 due to 最稳妥。"
+    },
+    {
+      "label": "instead of / rather than · 替代取舍",
+      "principle": "instead of 是介词短语，后接名词、代词或 -ing 表直接替代；rather than 更偏连词，侧重权衡取舍，后可接多种平行成分。",
+      "example": "Drink water instead of soda. / I prefer to walk rather than drive.",
+      "translation": "喝水而不喝汽水／我宁愿走路也不愿开车。",
+      "pitfall": "instead 可单独作副词置于句首或句末（We stayed home instead），但要接替代对象时必须加 of。"
+    },
+    {
+      "label": "on behalf of / for · 正式代表与一般代劳",
+      "principle": "on behalf of 强调受委托作为正式代表发言、领奖或履职；for 适用面更广，可指替某人做事或为了某人利益。",
+      "example": "She accepted the award on behalf of the team. / Can you sign for this parcel?",
+      "translation": "她代表团队领了奖／你能帮我签收这个包裹吗？",
+      "pitfall": "日常帮朋友顺手代劳（如代买咖啡）通常用 for，不必用偏正式的 on behalf of。"
+    },
+    {
+      "label": "in addition to / besides / apart from · 补充叠加与排除",
+      "principle": "in addition to 偏正式，明确表示“除……之外还”；besides 同样表叠加；apart from 依语境既可表“除……外还有”，也可表“除……外不含”。",
+      "example": "In addition to the fee, you pay tax. / Besides salary, they offer health insurance. / Apart from one typo, the draft is solid.",
+      "translation": "除费用外，你还需缴税／除薪资外，他们还提供医疗保险／除了一处拼写错误，这份草稿很扎实。",
+      "pitfall": "in addition 可单独作连接副词（In addition, ...），后面要接名词或 -ing 时必须加上 to。"
     }
   ],
   "collocations": [
@@ -1078,6 +1211,538 @@
       "example": "The schedule changed in response to new information.",
       "translation": "日程根据新信息作出了调整。",
       "note": "表示对事件或信息作出反应"
+    },
+    {
+      "cat": "名词",
+      "pattern": "doubt about",
+      "example": "There is little doubt about the reliability of the data.",
+      "translation": "数据的可靠性几乎毋庸置疑。",
+      "note": "doubt about + 名词／-ing，表示“对……的怀疑”"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "concerned about",
+      "example": "Many residents are concerned about air quality near the highway.",
+      "translation": "许多居民担心高速公路附近的空气质量。",
+      "note": "concerned about + 名词／-ing，表示“担心、关注”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "go over",
+      "example": "Let's go over the main figures before the meeting.",
+      "translation": "开会前我们先过一遍主要数据。",
+      "note": "go over + 文件／内容，表示“仔细检查、复习”"
+    },
+    {
+      "cat": "名词",
+      "pattern": "control over",
+      "example": "The operator lost control over the chamber temperature.",
+      "translation": "操作员失去了对舱室温度的控制。",
+      "note": "control over + 名词，表示“对……的控制权或掌控”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "rise above",
+      "example": "Try to rise above personal criticism during the review.",
+      "translation": "评审时尽量超越针对个人的批评。",
+      "note": "rise above + 困难／情绪，表示“不受……影响、超越”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "above all",
+      "example": "Above all, make sure the backup has been verified.",
+      "translation": "最重要的是，务必确认备份已经过验证。",
+      "note": "常用作句首状语，强调“最重要的是、首要的是”"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "available under",
+      "example": "The dataset is available under an open license.",
+      "translation": "该数据集可在开放许可协议下获取。",
+      "note": "available under + 协议／条款，表示“依据某协议或条件可获得”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "under pressure",
+      "example": "She stays calm even under heavy pressure.",
+      "translation": "即使在巨大压力下，她依然保持冷静。",
+      "note": "under pressure (to do sth)，表示“处于压力之下”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "fall below",
+      "example": "Attendance fell below expectations this quarter.",
+      "translation": "本季度出勤率低于预期。",
+      "note": "fall below + 标准／预期，表示“降至……以下、未达到”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "below freezing",
+      "example": "Temperatures dropped below freezing overnight.",
+      "translation": "夜间气温降到了冰点以下。",
+      "note": "below + 数值或基准（zero/freezing/average），表示“低于某刻度”"
+    },
+    {
+      "cat": "名词",
+      "pattern": "reason behind",
+      "example": "The report examines the reason behind the sudden drop in demand.",
+      "translation": "报告分析了需求突然下降背后的原因。",
+      "note": "reason behind + 事件／现象，侧重“表象背后深层原因”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "behind schedule",
+      "example": "The renovation is two weeks behind schedule.",
+      "translation": "翻新工程比原计划晚了两周。",
+      "note": "behind schedule 表示“落后于计划”，反义为 ahead of schedule"
+    },
+    {
+      "cat": "动词",
+      "pattern": "sit beside",
+      "example": "A translator sat beside the speaker throughout the session.",
+      "translation": "整场会议中都有一位译员坐在发言人旁边。",
+      "note": "beside 强调紧邻在侧，注意勿与表“此外”的 besides 混淆"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "beside the point",
+      "example": "How much it originally cost is beside the point.",
+      "translation": "它原本花多少钱并不切题。",
+      "note": "固定表达，表示“离题、与当前重点无关”"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "located near",
+      "example": "The clinic is located near the main bus terminal.",
+      "translation": "诊所位于主公交总站附近。",
+      "note": "located near + 地点，表示“坐落在……附近”，near 后不加 to"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "near the end",
+      "example": "Audience attention faded near the end of the talk.",
+      "translation": "讲座临近尾声时，观众的注意力下降了。",
+      "note": "near the end (of sth) 表示时间或顺序上的“接近尾声”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "distinguish between",
+      "example": "The test helps distinguish between correlation and causation.",
+      "translation": "这项检验有助于区分相关关系与因果关系。",
+      "note": "distinguish between A and B，与 distinguish A from B 语义相近"
+    },
+    {
+      "cat": "名词",
+      "pattern": "difference between",
+      "example": "Can you explain the difference between these two models?",
+      "translation": "你能解释这两个模型之间的区别吗？",
+      "note": "difference between A and B，表示“A 与 B 之间的差异”"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "popular among",
+      "example": "Podcasts have become increasingly popular among commuters.",
+      "translation": "播客在通勤人群中越来越受欢迎。",
+      "note": "popular among/with + 群体，表示“在……群体中受欢迎”"
+    },
+    {
+      "cat": "名词",
+      "pattern": "consensus among",
+      "example": "There is broad consensus among economists on this point.",
+      "translation": "经济学家在这一点上存在广泛共识。",
+      "note": "consensus among + 群体，表示“在某群体内部达成的共识”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "go through",
+      "example": "Let's go through the checklist before deployment.",
+      "translation": "部署前我们先逐项检查一遍清单。",
+      "note": "go through + 文件／过程，表示“逐项检查”或“经历”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "halfway through",
+      "example": "We spotted a bug halfway through the demonstration.",
+      "translation": "演示进行到一半时我们发现了一个漏洞。",
+      "note": "halfway through + 活动／时段，表示“在……进行到一半时”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "come across",
+      "example": "I came across an old draft while cleaning the archive.",
+      "translation": "整理档案时我偶然发现了一份旧草稿。",
+      "note": "come across + 人／物，表示“偶然遇见、无意发现”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "across the board",
+      "example": "Operating costs rose across the board last year.",
+      "translation": "去年运营成本全面上涨。",
+      "note": "固定表达，表示“全面地、无一例外地”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "run along",
+      "example": "A dedicated bike lane runs along the canal.",
+      "translation": "一条专用自行车道沿着运河延伸。",
+      "note": "run along + 线状地理对象，表示“沿着……延伸”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "along the way",
+      "example": "We picked up several practical tips along the way.",
+      "translation": "一路上我们学到了不少实用技巧。",
+      "note": "可指旅途中，也常引申为“在过程中、一路走来”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "center around",
+      "example": "The discussion centered around data privacy.",
+      "translation": "讨论围绕数据隐私展开。",
+      "note": "center around/on + 主题，表示“以……为中心、围绕……”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "around the clock",
+      "example": "Engineers worked around the clock to restore service.",
+      "translation": "工程师们昼夜不停地工作以恢复服务。",
+      "note": "固定表达，表示“全天候、日以继夜地”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "look into",
+      "example": "The committee promised to look into the complaint.",
+      "translation": "委员会承诺调查这项投诉。",
+      "note": "look into + 问题／事件，表示“调查、深入研究”"
+    },
+    {
+      "cat": "名词",
+      "pattern": "insight into",
+      "example": "The interviews offered valuable insight into user habits.",
+      "translation": "访谈为理解用户习惯提供了宝贵洞察。",
+      "note": "insight into + 主题，表示“对……的深刻理解或洞察”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "hold onto",
+      "example": "Hold onto your receipt in case you need a refund.",
+      "translation": "保管好收据，以防需要退款。",
+      "note": "hold onto + 物品／机会，表示“抓紧、妥善保留”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "load ... onto",
+      "example": "Workers loaded the measuring instruments onto the truck.",
+      "translation": "工人们把测量仪器装上了卡车。",
+      "note": "load A onto B，强调将物品搬运至载体表面"
+    },
+    {
+      "cat": "动词",
+      "pattern": "keep off",
+      "example": "Please keep off the newly seeded grass.",
+      "translation": "请勿践踏刚播种的草坪。",
+      "note": "keep off + 地点／话题，表示“远离、不要踏上或触碰”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "off the record",
+      "example": "He made that remark strictly off the record.",
+      "translation": "他那句话明确是不公开的私下表态。",
+      "note": "固定表达，表示“非正式的、不予公开记录的”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "run out of",
+      "example": "We ran out of time before reaching the final item.",
+      "translation": "还没讲到最后一项，时间就用完了。",
+      "note": "run out of + 物品／时间，表示“用完、耗尽”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "out of stock",
+      "example": "That spare battery is currently out of stock.",
+      "translation": "那款备用电池目前缺货。",
+      "note": "out of + 名词（stock/date/order/control），表示“缺乏或脱离某状态”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "protect ... against",
+      "example": "Regular backups protect your files against accidental loss.",
+      "translation": "定期备份可以保护文件免于意外丢失。",
+      "note": "protect A against/from B，表示“保护 A 免受 B 侵害”"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "biased against",
+      "example": "The hiring process must not be biased against older applicants.",
+      "translation": "招聘流程不能对年长求职者抱有偏见。",
+      "note": "biased against + 对象，表示“对……存有偏见”；反义常用 biased towards"
+    },
+    {
+      "cat": "动词",
+      "pattern": "stay within",
+      "example": "The project managed to stay within the approved budget.",
+      "translation": "该项目成功将开支控制在批准预算之内。",
+      "note": "stay/keep within + 限度，表示“保持在……范围内”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "within reason",
+      "example": "We are happy to adjust the schedule within reason.",
+      "translation": "在合理范围内，我们很乐意调整日程。",
+      "note": "固定表达，表示“在合理限度内、合情合理地”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "do without",
+      "example": "We can do without extra slides and keep the talk focused.",
+      "translation": "我们可以省去多余的幻灯片，让演讲更聚焦。",
+      "note": "do without + 名词，表示“没有……也行、省去”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "without hesitation",
+      "example": "She accepted the fellowship offer without hesitation.",
+      "translation": "她毫不犹豫地接受了这份奖学金录用。",
+      "note": "without + 抽象名词（hesitation/doubt/exception），作方式状语"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "ever since",
+      "example": "She has kept a daily journal ever since college.",
+      "translation": "她从大学起就一直坚持每天写日记。",
+      "note": "ever since + 时间点／事件，强调“自那时起一直持续到现在”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "since then",
+      "example": "The system was upgraded in May and has run smoothly since then.",
+      "translation": "系统在五月完成升级，此后一直运行顺畅。",
+      "note": "since then 回指前文提到的时间点，常与现在完成时连用"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "during business hours",
+      "example": "Customer support responds quickly during business hours.",
+      "translation": "客服在营业时间内回复很快。",
+      "note": "during + 时段名词，强调“在某规定或特定时间段内”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "during the course of",
+      "example": "Several assumptions changed during the course of the study.",
+      "translation": "在研究过程中，有几项假设发生了变化。",
+      "note": "偏正式表达，表示“在……的整个过程当中”"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "valid until",
+      "example": "Your parking permit remains valid until the end of June.",
+      "translation": "您的停车许可证有效期至六月底。",
+      "note": "valid until + 日期／时间点，表示“有效期持续到……”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "until further notice",
+      "example": "The north entrance is closed until further notice.",
+      "translation": "北门关闭，直至另行通知。",
+      "note": "公告与通知常用语，表示“直至另行通知”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "put ... before",
+      "example": "Good managers put team safety before short-term targets.",
+      "translation": "优秀的管理者会把团队安全置于短期目标之前。",
+      "note": "put A before B，表示“把 A 看得比 B 更重要、优先考虑 A”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "before long",
+      "example": "Before long, the new workflow became second nature.",
+      "translation": "没过多久，大家就对新工作流程习以为常了。",
+      "note": "固定表达，表示“不久之后、很快”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "spread throughout",
+      "example": "News of the breakthrough spread throughout the department.",
+      "translation": "突破的消息传遍了整个部门。",
+      "note": "spread throughout + 区域／群体，表示“传遍、扩散至整个范围”"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "common throughout",
+      "example": "This architectural style is common throughout northern Europe.",
+      "translation": "这种建筑风格在整个北欧都很常见。",
+      "note": "common throughout + 区域／时期，表示“遍及……都很常见”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "despite the fact that",
+      "example": "Despite the fact that funding was tight, the lab delivered on time.",
+      "translation": "尽管资金紧张，实验室还是按时交付了成果。",
+      "note": "despite 不能直接接从句，接从句时常用 despite the fact that"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "despite the odds",
+      "example": "The small clinic kept running despite the odds.",
+      "translation": "这家小诊所顶住重重困难维持着运转。",
+      "note": "固定表达，表示“尽管困难重重、逆境之中”，切勿误加 of"
+    },
+    {
+      "cat": "动词",
+      "pattern": "go beyond",
+      "example": "Her contributions went far beyond her formal job description.",
+      "translation": "她的贡献远远超出了正式岗位职责。",
+      "note": "go beyond + 限度／预期，表示“超出、不止于”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "beyond one's control",
+      "example": "The shipment was delayed by circumstances beyond our control.",
+      "translation": "货运因超出我们控制的情况而延误。",
+      "note": "beyond + 所有格 + control，表示“超出某人控制范围”"
+    },
+    {
+      "cat": "名词",
+      "pattern": "attitude towards",
+      "example": "Public attitude towards remote work has shifted noticeably.",
+      "translation": "公众对远程办公的态度发生了明显转变。",
+      "note": "attitude towards/to + 对象，表示“对……的态度”"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "sympathetic towards",
+      "example": "The panel was sympathetic towards small business owners.",
+      "translation": "评审小组对小企业主抱有同情和理解。",
+      "note": "sympathetic towards/to + 对象，表示“对……表示同情或支持”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "travel via",
+      "example": "The overnight train travels via Cologne on its way to Basel.",
+      "translation": "这趟夜班列车开往巴塞尔途中经停科隆。",
+      "note": "via + 途经地，表示“经由、途经某地”"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "accessible via",
+      "example": "All lecture slides are accessible via the course portal.",
+      "translation": "所有课程幻灯片均可通过课程平台获取。",
+      "note": "accessible via + 平台／渠道，表示“可通过……访问或获取”"
+    },
+    {
+      "cat": "名词",
+      "pattern": "cost per unit",
+      "example": "Expanding production lowered the cost per unit significantly.",
+      "translation": "扩大生产显著降低了单位成本。",
+      "note": "cost/price per + 计量单位，表示“每单位成本或价格”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "as per",
+      "example": "The shipment was packed as per the client's instructions.",
+      "translation": "货物已按照客户指示完成包装。",
+      "note": "商务与正式文件常用语，表示“按照、依照”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "serve as",
+      "example": "This prototype serves as a proof of concept.",
+      "translation": "这个原型用于概念验证。",
+      "note": "serve as + 身份／功能，表示“充当、起……作用”"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "known as",
+      "example": "The area is widely known as a hub for marine research.",
+      "translation": "该地区以海洋研究中心而闻名。",
+      "note": "known as + 名称／头衔，表示“被称为、以……著称”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "feel like",
+      "example": "It feels like a completely different neighborhood now.",
+      "translation": "这片街区现在感觉完全变了样。",
+      "note": "feel like + 名词（感觉像……）；feel like + -ing（想要做……）"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "nothing like",
+      "example": "The final product looked nothing like the original sketch.",
+      "translation": "最终成品看起来与最初的草图大相径庭。",
+      "note": "nothing like + 名词，表示“完全不像、根本比不上”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "vary according to",
+      "example": "Ticket prices vary according to the season and seat class.",
+      "translation": "票价会随季节和座位等级而变化。",
+      "note": "vary according to + 因素，表示“根据……而变化”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "according to plan",
+      "example": "Everything went according to plan during the migration.",
+      "translation": "迁移过程中一切都按计划进行。",
+      "note": "go/proceed according to plan，表示“按计划进行”，plan 前通常不加 the"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "largely because of",
+      "example": "Sales grew largely because of strong word of mouth.",
+      "translation": "销量增长很大程度上得益于良好口碑。",
+      "note": "largely/partly because of + 名词短语，用于限定原因的主次"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "just because of",
+      "example": "Don't reject the proposal just because of one typo.",
+      "translation": "不要仅仅因为一个拼写错误就否决整个提案。",
+      "note": "just/simply because of + 名词短语，后不接完整主谓从句"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "in spite of oneself",
+      "example": "She smiled in spite of herself at the unexpected remark.",
+      "translation": "听到那句出人意料的话，她不由自主地笑了。",
+      "note": "固定表达，表示“情不自禁地、不由自主地”"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "in spite of everything",
+      "example": "In spite of everything, the partnership stayed strong.",
+      "translation": "尽管历经波折，双方的合作依然稳固。",
+      "note": "in spite of 后接名词、代词或 -ing，不可直接接主谓从句"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "primarily due to",
+      "example": "The outage was primarily due to a misconfigured router.",
+      "translation": "这次中断主要是由路由器配置错误引起的。",
+      "note": "primarily/largely due to + 名词短语，正式写作中常作表语说明主因"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "due to a lack of",
+      "example": "The bottleneck was due to a lack of trained staff.",
+      "translation": "这一瓶颈源于缺乏受过培训的人员。",
+      "note": "due to a lack of + 名词，表示“由于缺乏……”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "choose ... instead of",
+      "example": "Many commuters now choose cycling instead of driving.",
+      "translation": "许多通勤者如今选择骑车而不是开车。",
+      "note": "instead of 后可接名词或 -ing，注意与前项保持形式平行"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "instead of the usual",
+      "example": "They held a brief stand-up instead of the usual weekly meeting.",
+      "translation": "他们开了个简短站会，取代了惯常的周会。",
+      "note": "instead of + 名词短语，表示“取代惯常做法或原定选项”"
     }
   ],
   "questions": [
