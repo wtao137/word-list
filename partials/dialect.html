@@ -1,0 +1,61 @@
+<section aria-label="英美英语拼写词义与用法差异" class="hidden dialect-page" id="dialect-page">
+  <div class="lex-section-bar">
+    <div aria-label="英美差异类别与练习" class="dialect-tabs" id="dialect-tabs" role="group">
+      <button aria-pressed="true" class="selected" data-dialect-type="all" type="button">全部</button>
+      <button aria-pressed="false" data-dialect-type="spelling" type="button">拼写差异</button>
+      <button aria-pressed="false" data-dialect-type="vocabulary" type="button">不同用词</button>
+      <button aria-pressed="false" data-dialect-type="meaning" type="button">同词异义</button>
+      <button aria-pressed="false" data-dialect-type="usage" type="button">用法与语法</button>
+      <button aria-pressed="false" data-dialect-type="quiz" type="button" class="lex-tab-accent">英美速测</button>
+    </div>
+    <details class="lex-info-disclosure">
+      <summary>使用说明</summary>
+      <div class="lex-info-body">
+        <p><strong>先看词义是否改变：</strong><em>pants</em>、<em>public school</em> 等同词异义比 <em>colour/color</em> 更值得留意。</p>
+        <p><strong>偏好不等于禁用：</strong><em>organize</em>、<em>film / movie</em> 两地均常见，正式写作保持通篇一致即可。</p>
+        <p>参考 <a href="https://dictionary.cambridge.org/uk/grammar/british-grammar/british-and-american-english" rel="noopener noreferrer" target="_blank">Cambridge Grammar</a>、<a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/british-english-american-english" rel="noopener noreferrer" target="_blank">British Council</a>。</p>
+      </div>
+    </details>
+  </div>
+
+  <div id="dialect-browse-pane">
+    <div data-surface="panel" class="lex-query-tools" data-lex-search="dialect">
+      <span class="lex-query-count sr-only" id="lex-count-dialect">未设置条件</span>
+      <div class="dialect-tools">
+        <label class="lex-search-field lex-search-single">
+          <svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.25"></circle>
+            <path d="m15 15 5.2 5.2"></path>
+          </svg>
+          <input aria-label="搜索英美英语对比" class="dialect-search" id="dialect-search" aria-controls="dialect-grid" placeholder="搜索 colour、pants、医院、餐饮、学术写作…" type="search"/>
+        </label>
+        <span aria-live="polite" class="dialect-result" id="dialect-results"></span>
+      </div>
+      <div aria-label="当前搜索条件" class="lex-query-summary" id="lex-search-summary-dialect"></div>
+    </div>
+
+    <div class="dialect-grid" id="dialect-grid"></div>
+    <button class="dialect-more hidden" id="dialect-more" aria-controls="dialect-grid" type="button">显示更多</button>
+  </div>
+
+  <div id="dialect-quiz-pane" class="hidden">
+    <div class="lex-quiz-shell">
+      <div class="lex-quiz-head">
+        <div>
+          <h3>英美差异速测</h3>
+          <p class="lex-quiz-sub">随机抽取 10 题，覆盖 422 条英美对照。按键 <kbd>1</kbd>–<kbd>4</kbd> 作答，<kbd>Enter</kbd> 下一题。</p>
+        </div>
+        <div class="lex-quiz-controls">
+          <select id="dialect-quiz-scope" aria-label="速测题型范围">
+            <option value="all">全部题型</option>
+            <option value="vocabulary">不同用词</option>
+            <option value="meaning">同词异义</option>
+            <option value="spelling">拼写对照</option>
+          </select>
+          <button type="button" class="prep-quiet" id="dialect-quiz-restart">新一组题</button>
+        </div>
+      </div>
+      <div id="dialect-quiz-body" class="lex-quiz-body"></div>
+    </div>
+  </div>
+</section>

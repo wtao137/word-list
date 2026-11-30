@@ -1,0 +1,50 @@
+<section class="hidden" id="practice">
+  <div class="main-title flex flex-wrap items-end justify-between gap-3 border-b border-rule">
+    <div>
+      <h2>记忆练习</h2>
+      <p>先主动回忆，再翻开答案。切换页面后可继续本轮；选择新一轮才会重新出题。</p>
+    </div>
+    <button class="action primary" id="newdeck" type="button">开始新一轮</button></div>
+  <div class="reading-actions mb-4"><button class="lex-return-action" type="button" data-review-home>返回学习中心 · 全部到期任务</button></div>
+  <div class="atlas-scope-bar hidden" id="atlas-study-banner"><span id="atlas-study-label"></span><button id="atlas-study-clear" type="button" class="lex-return-action">返回常规复习</button><button id="reading-study-return" class="lex-return-action hidden" type="button">返回阅读课程</button></div>
+  <div class="study-layout grid min-w-0 gap-5 lg:gap-6">
+    <div class="min-w-0">
+      <div class="sense-round-progress mb-3">
+        <div class="flex items-center justify-between gap-2 text-sm"><span class="text-sub">本轮已完成</span><span id="session" class="text-ink font-semibold tabular-nums" aria-live="polite">0 / 0</span></div>
+        <progress id="study-round-progress" value="0" max="1" aria-label="本轮闪卡已保存评分进度" hidden></progress></div>
+      <div class="flash relative min-w-0 rounded-xl border border-rule bg-panel text-ink" id="flash" role="button" tabindex="0" aria-labelledby="card-word card-pos" aria-describedby="card-tip" aria-controls="card-def card-zh card-example card-dialect">
+        <div class="sup" id="card-count">FLASH CARD</div>
+        <div class="large" id="card-word">Ready?</div>
+        <div class="small" id="card-pos"></div>
+        <div class="answer hidden" id="card-def"></div>
+        <div class="study-zh hidden" id="card-zh"></div>
+        <div class="example hidden" id="card-example"></div>
+        <div class="study-dialect hidden" id="card-dialect" aria-label="英美拼写提示"></div>
+        <div class="tip" id="card-tip"></div>
+      </div>
+      <p id="study-save-status" class="reading-feedback text-sm" role="status" aria-live="polite" hidden></p>
+      <div class="grades grid grid-cols-2 md:grid-cols-4 gap-2" id="gradebar" aria-label="记忆程度评分"><button class="grade red" data-grade="0">1 · 忘记了</button><button class="grade" data-grade="1">2 · 较困难</button><button class="grade" data-grade="2">3 · 记得</button><button class="grade" data-grade="3">4 · 很熟悉</button></div>
+      <div class="practice-actions flex flex-wrap items-center gap-2 mt-3"><button class="action" id="practice-speak" type="button">美音朗读 <kbd class="lex-kbd-mini">S</kbd></button><button class="action" id="practice-speak-uk" type="button">英音朗读</button><button class="action hidden" id="practice-open-entry" type="button">查看完整词条 ↗</button></div>
+      <p class="practice-key-hints text-sub text-xs mt-2">快捷键：<kbd class="lex-kbd-mini">Space</kbd> 翻面 · <kbd class="lex-kbd-mini">1</kbd>–<kbd class="lex-kbd-mini">4</kbd> 评分 · <kbd class="lex-kbd-mini">S</kbd> 发音</p>
+    </div>
+    <div data-surface="panel" class="card-panel study-aside rounded-xl border border-rule bg-panel p-5 md:p-6">
+      <h3>本轮学习计划</h3>
+      <div class="grid gap-3 mt-4">
+        <div class="field"><label for="practice-scope">学习范围</label><select id="practice-scope"><option value="default">托福精选 + Verbal Advantage</option><option value="core">托福精选</option><option value="va">Verbal Advantage</option><option value="saved">收藏词汇</option><option value="all">完整词库</option><option value="context" disabled>当前专题</option></select></div>
+        <div class="field"><label for="practice-direction">回忆方式</label><select id="practice-direction"><option value="recognition">英 → 释义</option><option value="production">中 → 英（主动回忆）</option></select></div>
+        <div class="field"><label for="practice-task-filter">选题方式</label><select id="practice-task-filter"><option value="normal">到期优先 + 新词</option><option value="due">仅到期</option><option value="new">仅未学</option></select></div>
+        <div class="field"><label for="practice-new-limit">每轮新词上限</label><select id="practice-new-limit"><option value="0">0 · 只复习到期词</option><option value="5">5 · 循序渐进</option><option value="10">10</option><option value="20">20</option></select></div>
+      </div>
+      <div class="grid grid-cols-2 gap-2 mt-4">
+        <div class="rounded-lg bg-wash p-3"><span class="text-sub text-sm">当前到期</span>
+          <div class="text-ink text-xl font-semibold tabular-nums" id="practice-due">0</div>
+        </div>
+        <div class="rounded-lg bg-wash p-3"><span class="text-sub text-sm">尚未学习</span>
+          <div class="text-ink text-xl font-semibold tabular-nums" id="practice-unseen">0</div>
+        </div>
+      </div>
+      <p id="practice-summary" class="mt-3 text-sm text-sub" role="status" aria-live="polite"></p>
+      <p class="text-sub text-sm mt-3">每轮最多 20 个初始词。忘记的词本轮最多追加一次；未到期词不自动提前复习。两个方向分别安排到期时间；旧版混合记录保留为英 → 释义的历史基线。学习记录保存在本地浏览器。</p>
+    </div>
+  </div>
+</section>

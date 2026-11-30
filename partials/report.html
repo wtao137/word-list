@@ -1,0 +1,84 @@
+<section class="hidden" id="report">
+  <div class="main-title flex flex-wrap items-end justify-between gap-3 border-b border-rule">
+    <div>
+      <h2>学习报告</h2>
+      <p>分开看难度与频率，全面掌握词汇进度与分布。</p>
+    </div>
+  </div>
+  <section class="card-panel rounded-xl border border-rule bg-panel p-5 md:p-6" data-surface="panel">
+    <h3>多义词练习概况</h3>
+    <button type="button" class="lex-return-action" id="report-review-link">查看全部到期任务 ↗</button>
+    <p id="sense-report-summary" class="text-sub text-sm"></p>
+    <button type="button" class="lex-return-action" data-sense-open="">查看多义词学习 ↗</button></section>
+  <div class="charts grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div data-surface="panel" class="card-panel min-w-0 rounded-xl border border-rule bg-panel p-5 md:p-6">
+      <h3>难度分布（D1–D10）</h3>
+      <p>D1–D10 是学习用途的十级估算。Verbal Advantage 原书 Level 1–10 为另一套标签，未被直接当作词频等级。</p>
+      <div class="row-bars" id="difficulty-bars"></div>
+    </div>
+    <div data-surface="panel" class="card-panel min-w-0 rounded-xl border border-rule bg-panel p-5 md:p-6">
+      <h3>词频分布（F1–F10）</h3>
+      <p>F1 较常见，F10 较罕见。分级表示语料中的相对频率，不代表托福考题频率。</p>
+      <div class="row-bars" id="frequency-bars"></div>
+    </div>
+    <div data-surface="panel" class="card-panel min-w-0 rounded-xl border border-rule bg-panel p-5 md:p-6">
+      <h3>Learning progress</h3>
+      <p id="progress-story">记忆记录保存在当前浏览器，不发送到服务器。</p>
+      <div id="progress-stats"></div>
+      <div class="actions"><button class="action primary" id="export-progress">导出学习记录</button><button class="action" id="import-progress">导入学习记录</button></div>
+    </div>
+  </div>
+  <section id="progress-archive" class="card-panel min-w-0 rounded-xl border border-rule bg-panel p-5 md:p-6 mt-4" data-surface="panel" aria-labelledby="archive-title">
+    <h3 id="archive-title" tabindex="-1">本机备份归档 · Local backups</h3>
+    <p class="text-sub text-sm">将已保存的学习数据复制到独立的本机数据库。最多保留 8 份、合计 32 MiB；达到上限后需手动删除旧归档。归档不会自动恢复、不会上传，也不能替代外部备份。</p>
+    <details class="mt-3" id="archive-details">
+      <summary class="text-ink text-sm font-semibold">管理备份归档</summary>
+      <div class="actions mt-3"><button type="button" class="action primary" id="archive-create">保存当前快照</button><button type="button" class="action" id="archive-refresh">刷新列表</button></div>
+      <p id="archive-status" class="text-sub text-sm mt-2" role="status" aria-live="polite">展开后读取归档。</p>
+      <div id="archive-list" class="grid gap-2 mt-3"></div>
+      <p class="text-sub text-sm mt-3">恢复方法：下载某份归档，再使用上方「导入学习记录」。清除浏览器站点数据可能同时删除归档。</p>
+    </details>
+  </section>
+  <section id="progress-ledger" class="card-panel min-w-0 rounded-xl border border-rule bg-panel p-5 md:p-6 mt-4" data-surface="panel" aria-labelledby="ledger-title">
+    <h3 id="ledger-title" tabindex="-1">长期事件库 · Event ledger</h3>
+    <p class="text-sub text-sm">可选的独立事件副本：启用后补录现存历史，并增量保存新作答。最多 50,000 条，不自动淘汰。原有评分、复习计划和滚动历史不变。</p>
+    <details class="mt-3" id="ledger-details">
+      <summary class="text-ink text-sm font-semibold">管理长期事件库</summary>
+      <div class="actions mt-3"><button type="button" class="action primary" id="ledger-sync">启用／补录现存历史</button><button type="button" class="action" id="ledger-refresh">刷新状态</button><button type="button" class="action" id="ledger-verify">核对现存历史</button><button type="button" class="action" id="ledger-disable">暂停增量保存</button><button type="button" class="action" id="ledger-export">导出事件 JSON</button><button type="button" class="action" id="ledger-import">导入／合并事件 JSON</button><input id="ledger-file" type="file" accept=".json,application/json" hidden><button type="button" class="action" id="ledger-clear">清空并停用</button></div>
+      <p id="ledger-status" class="text-sub text-sm mt-2" role="status" aria-live="polite">展开后读取事件库。</p>
+      <p class="text-sub text-sm mt-3">独立事件 JSON 可以合并回此库，但不是学习进度备份。清空滚动历史或导入进度不会删除此库。写入失败时可补录仍保留的历史；请定期导出。</p>
+      <div class="mt-3 rounded-lg border border-rule bg-wash p-3 min-w-0">
+        <h4 class="text-ink text-sm font-semibold">长期事件查询 · History</h4>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-3"><label class="text-sub text-sm">单词（精确匹配）<span class="lex-search-field mt-1"><svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25"></circle><path d="m15 15 5.2 5.2"></path></svg><input id="ledger-word" type="search" class="w-full" placeholder="全部单词"></span></label><label class="text-sub text-sm">来源<select id="ledger-source" class="w-full"><option value="all">全部来源</option><option value="context">阅读填空</option><option value="study">专项活动</option></select></label><label class="text-sub text-sm">时段<select id="ledger-days" class="w-full"><option value="0">全部历史</option><option value="7">近 7 天</option><option value="30">近 30 天</option><option value="90">近 90 天</option></select></label></div>
+        <div class="actions mt-3"><button type="button" class="action primary" id="ledger-browse">查询</button><button type="button" class="action" id="ledger-prev" disabled>上一页</button><button type="button" class="action" id="ledger-next" disabled>下一页</button></div>
+        <p id="ledger-page" class="text-sub text-sm mt-2" role="status"></p>
+        <div id="ledger-rows" class="grid gap-2 mt-3"></div>
+        <p class="text-sub text-sm mt-2">按时间倒序显示，每页最多 12 条。分页期间若有新事件写入，请重新查询。</p>
+      </div>
+    </details>
+  </section>
+  <div data-surface="panel" class="card-panel scale-guide" id="scale-guide-panel">
+    <h3 class="analysis-scale-heading">How the scales work · 十级分级解读</h3>
+    <p class="scale-intro">D 表示估算难度，F 表示阅读频率；数字越大，分别代表越难与越罕见。两种指标有关联，但并不等价。</p>
+    <div class="scale-columns grid grid-cols-1 md:grid-cols-2 gap-5">
+      <section>
+        <h4 class="scale-head">D1–D10 · Learning difficulty</h4>
+        <p class="scale-intro">综合阅读出现频率与书写长度的简化指标。原书 Level 不参与计算，不能视作 CEFR、ETS 或实测熟悉度。</p>
+        <div class="scale-list" id="difficulty-guide"></div>
+      </section>
+      <section>
+        <h4 class="scale-head">F1–F10 · Reading frequency</h4>
+        <p class="scale-intro">以每 N 页出现一次为频率参考：F1 最常见，F10 最罕见。</p>
+        <div class="scale-list" id="frequency-guide"></div>
+      </section>
+    </div>
+    <div class="scale-note"><strong>计算细节：</strong>D 的基础级别根据 N≈词典每次出现的间隔页数划分：≤15→1、≤55→2、≤150→3、≤450→4、≤1200→5、≤3200→6、≤8500→7、≤25000→8，其余→9；词长 ≤5 个字符减一级，≥11 个字符加一级，≥16 个字符再加一级，最终限制在 D1–D10。缺少频率的数据按极低频处理，仅用于粗略排序。由于 D 的输入本身包含频率，D 和 F 的相关性是算法预期，不能把它当作独立的心理语言学测量。原书 VA Level 1–10 是另一个独立标签。</div>
+  </div>
+  <div data-surface="panel" class="card-panel min-w-0 rounded-xl border border-rule bg-panel p-5 md:p-6 detail-section-spacing">
+    <h3 class="analysis-frequency-heading">Frequency bands · 频率分级</h3>
+    <p class="analysis-frequency-explanation">按词典的 “once / N pages” 统计标注。数值越小，意味着在词典使用的语料中越常见。对应关系固定，不随筛选范围改变。</p>
+    <div class="legend" id="freq-legend"></div>
+    <div class="actions"><button class="action" id="export-csv">导出当前词表 CSV</button><button class="action" id="export-all">导出完整词库 JSON</button><button class="action" id="clear-filters">恢复全部词汇筛选</button></div>
+    <div class="data-privacy">学习进度保存在当前浏览器。更换设备或清理浏览器数据前，建议导出学习记录。真人发音需联网。</div>
+  </div>
+</section>

@@ -1,0 +1,45 @@
+<section class="hidden" id="analytics">
+  <div class="main-title flex flex-wrap items-end justify-between gap-3 border-b border-rule">
+    <div>
+      <h2>词汇分析</h2>
+      <p>研究词汇难度、使用频率与不同考试词表的交集。</p>
+    </div>
+    <div class="analytics-scope"><label for="analysis-scope">分析范围</label><select id="analysis-scope"><option value="all">完整词库</option><option value="core">托福精选</option><option value="va">Verbal Advantage</option><option value="reading">阅读拓展</option></select></div>
+  </div>
+  <div class="analysis-summary grid grid-cols-2 lg:grid-cols-4 gap-3" id="analysis-metrics"></div>
+  <div class="analysis-grid grid grid-cols-1 lg:grid-cols-2 gap-4">
+    <article data-surface="panel" class="card-panel analysis-panel min-w-0 rounded-xl border border-rule bg-panel p-5 analysis-wide">
+      <div class="panel-top">
+        <div>
+          <h3>难度 × 词频分布</h3>
+          <p>热力图 · 横轴为 F 频率（数字越大，越罕见）；纵轴为 D 难度（数字越大，越难）。点击格子可直接筛选对应词汇。</p>
+        </div>
+        <div class="scale-key-inline"><span>少</span><span class="ramp"></span><span>多</span></div>
+      </div>
+      <div class="heatmap-wrap" id="correlation-heatmap"></div>
+      <p class="chart-note" id="heatmap-note"></p>
+    </article>
+    <article data-surface="panel" class="card-panel analysis-panel min-w-0 rounded-xl border border-rule bg-panel p-5">
+      <h3>Continuous reading frequency</h3>
+      <p>散点图 · 横轴为 log₁₀(平均间隔页数)，纵轴为 D 难度。散点为词条，较密集的地方会形成颜色聚集。</p>
+      <div class="scatter-wrap"><canvas aria-label="学习难度对阅读出现间隔页数的散点图" id="correlation-scatter" role="img"></canvas></div>
+      <div class="scatter-axis"><span>更常见 · 约 1 页</span><span>更罕见 · 10⁶ 页</span></div>
+      <p class="chart-note" id="scatter-note"></p>
+    </article>
+    <article data-surface="panel" class="card-panel analysis-panel min-w-0 rounded-xl border border-rule bg-panel p-5">
+      <h3>Average difficulty by frequency</h3>
+      <p>每个 F 档的平均 D 等级，查看它们是否随词频降低而系统性增加。</p>
+      <div id="average-difficulty"></div>
+      <p class="chart-note">注意：D 的估算公式包含词频，趋势部分由算法结构决定。</p>
+    </article>
+    <article data-surface="panel" class="card-panel analysis-panel min-w-0 rounded-xl border border-rule bg-panel p-5">
+      <h3>Vocabulary groups</h3>
+      <p>按词汇来源比较数量、平均难度和平均频率。各组互斥：优先归入托福精选，再归入 Verbal Advantage。</p>
+      <div id="group-comparison"></div>
+    </article>
+    <article data-surface="panel" class="card-panel analysis-panel min-w-0 rounded-xl border border-rule bg-panel p-5">
+      <h3>What correlation means here</h3>
+      <div class="analysis-prose" id="correlation-interpretation"></div>
+    </article>
+  </div>
+</section>

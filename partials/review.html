@@ -1,0 +1,188 @@
+<section class="hidden" id="review-page">
+  <div class="main-title flex flex-wrap items-end justify-between gap-3 border-b border-rule">
+    <div>
+      <h2>学习中心</h2>
+      <p>先完成适量到期任务，再选择新内容；各项能力独立记录。</p>
+    </div>
+  </div>
+  <section id="review-quick" class="reading-panel rounded-xl border border-rule bg-panel min-w-0 mb-4" data-surface="panel" aria-labelledby="review-quick-title">
+    <div class="reading-meta">
+      <h3 id="review-quick-title">下一步建议</h3>
+      <span id="review-quick-budget" class="text-sub text-sm tabular-nums"></span></div>
+    <div class="rounded-lg border border-rule bg-wash p-3 grid gap-2 min-w-0"><strong id="review-quick-label" class="text-ink"></strong>
+      <p id="review-quick-note" class="text-sub text-sm" role="status"></p>
+      <div class="reading-actions"><button id="review-quick-start" class="root-primary-action" type="button">开始</button><button id="review-quick-plan" class="lex-return-action" type="button">查看完整计划</button></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-2 mt-3">
+      <div class="rounded-lg border border-rule p-3 grid gap-2 min-w-0"><strong class="text-ink">上次打开的课程</strong>
+        <p id="review-quick-reading" class="text-sub text-sm"></p>
+        <div class="reading-actions"><button id="review-quick-read" class="lex-return-action" type="button">打开上次阅读</button></div>
+      </div>
+      <div class="rounded-lg border border-rule p-3 grid gap-2 min-w-0"><strong class="text-ink">多义词辅助训练 · 可选</strong>
+        <p id="review-quick-aux-note" class="text-sub text-sm"></p>
+        <div class="reading-actions"><button id="review-quick-aux" class="lex-return-action" type="button">开始辅助练习</button><button id="review-quick-senses" class="lex-return-action" type="button">浏览义项</button></div>
+      </div>
+    </div>
+    <p id="review-quick-status" class="text-sub text-sm mt-2" role="status" aria-live="polite"></p>
+  </section>
+  <section id="review-daily-plan" class="reading-panel rounded-xl border border-rule bg-panel min-w-0 mb-4" data-surface="panel" aria-labelledby="review-plan-title">
+    <div class="reading-meta">
+      <h3 id="review-plan-title">学习建议 · Daily plan</h3>
+      <div class="theme-toggle" role="group" aria-label="学习时间预算"><button type="button" data-plan-budget="15" aria-pressed="false">15 分钟</button><button type="button" data-plan-budget="30" aria-pressed="true">30 分钟</button><button type="button" data-plan-budget="45" aria-pressed="false">45 分钟</button></div>
+    </div>
+    <p class="text-sub text-sm">常规到期任务优先，兼顾近 7 日投入、题型平衡及困难程度。核对后，剩余预算依次安排延迟语境复测、可选个性化阅读及新内容。题量为初始上限，错题复练可能增加耗时。</p>
+    <p id="review-plan-note" class="text-sub text-sm mt-3" role="status"></p>
+    <div id="review-plan-rows" class="grid grid-cols-1 md:grid-cols-2 gap-2 mt-3"></div>
+    <details id="review-plan-options" class="mt-3 border-t border-rule pt-2">
+      <summary class="text-ink text-sm font-semibold">计划选项 · 延迟复测、个性化阅读与关系复习</summary>
+      <div class="flex flex-wrap items-center gap-2 mt-3"><button id="plan-transfer-scan" type="button" class="lex-return-action">核对延迟语境复测</button><span id="plan-transfer-status" class="text-sub text-sm" role="status">未核对；暂按常规计划安排。</span></div>
+      <div class="flex flex-wrap items-center gap-2 mt-3"><span id="plan-transfer-timing" class="text-sub text-sm"></span><button id="plan-transfer-reset-timing" type="button" class="lex-return-action">重置计时估计</button></div>
+      <p class="text-sub text-sm">只统计完整的针对性旧词语境练习（含反馈阅读），排除中断、跳过及查看答案；计时样本保存在本机，并随 Q42 起的学习备份导出，不影响正式成绩。</p>
+      <div class="rounded-lg border border-rule bg-panel p-3 mt-3 grid gap-2"><strong class="text-ink">个性化阅读 · 可选</strong>
+        <p class="text-sub text-sm">沿用阅读页的负担与篇幅设置；常规到期与已核对复测全部纳入预算后，才安排一篇选读。仅估计阅读正文时间，不包含练习。</p>
+        <div class="reading-actions"><button type="button" class="lex-return-action" id="plan-reading-scan">核对个性化阅读</button><button type="button" class="lex-return-action" id="plan-reading-settings">调整选读条件</button><button type="button" class="lex-return-action hidden" id="plan-reading-clear">移除选读</button></div>
+        <p id="plan-reading-status" class="text-sub text-sm" role="status">未核对；暂按原有计划安排。</p>
+      </div>
+    </details>
+  </section>
+  <section id="review-overview" class="reading-panel rounded-xl border border-rule bg-panel min-w-0 mb-4" data-surface="panel" aria-labelledby="review-overview-title">
+    <div class="reading-meta">
+      <h3 id="review-overview-title">今日任务 · Review center</h3>
+      <span id="review-overview-total" class="text-ink text-sm font-semibold tabular-nums" role="status"></span></div>
+    <p class="text-sub text-sm">到期含已逾期任务。单词的未学数仅统计 TOEFL 精选与 Verbal Advantage（去重）；其他类别按各自题库计数。已练不等于掌握。</p>
+    <p id="review-overview-note" class="text-sub text-sm mt-3" role="status"></p>
+    <div class="flex flex-wrap items-center justify-between gap-2 mt-3">
+      <div class="theme-toggle" role="group" aria-label="任务清单筛选"><button type="button" data-review-overview-filter="all" aria-pressed="true">全部任务</button><button type="button" data-review-overview-filter="due" aria-pressed="false">仅到期</button><button type="button" data-review-overview-filter="new" aria-pressed="false">仅未学</button></div>
+      <span class="text-sub text-sm" id="review-overview-filter-count" role="status"></span></div>
+    <div id="review-overview-actions" class="grid gap-4 mt-4" aria-label="筛选后的任务清单"></div>
+  </section>
+  <section id="review-boost" class="reading-panel rounded-xl border border-rule bg-panel min-w-0 mb-4" data-surface="panel" aria-labelledby="review-boost-title">
+    <div class="reading-meta">
+      <h3 id="review-boost-title" tabindex="-1">针对性补强 · Targeted practice</h3>
+    </div>
+    <p class="text-sub text-sm">依据具体单词的已有记录，区分最近困难与尚缺练习证据。每词仅推荐当前优先的一项；跨时段语境是可选的新题，不改变复习间隔。未到期的定时练习不会提前加入。此区域是可选补充，不替代上方到期计划；练习结果仍由原模块独立记录。</p>
+    <div class="theme-toggle mt-3" role="group" aria-label="补强建议筛选"><button type="button" data-boost-filter="all" aria-pressed="true">全部</button><button type="button" data-boost-filter="weak" aria-pressed="false">已有困难</button><button type="button" data-boost-filter="gap" aria-pressed="false">证据不足</button><button type="button" data-boost-filter="spaced" aria-pressed="false">跨时段语境</button></div>
+    <p id="review-boost-summary" class="text-sub text-sm mt-3" role="status"></p>
+    <div class="rounded-lg border border-rule bg-wash p-3 grid gap-2 mt-3"><strong class="text-ink">连续补强 · Practice round</strong>
+      <p class="text-sub text-sm">从当前筛选中按优先级选最多六道未完成的语境、辨析或英文短语。旧词填空先仅显示语境，再按需增加线索；首学原题及其他题型保留原题线索。已看答案的题、闪卡及定时练习仍需逐项处理。</p>
+      <p id="review-boost-round-preview" class="text-sub text-sm" role="status"></p>
+      <div><button type="button" class="root-primary-action" id="review-boost-round-start" disabled>开始连续补强</button></div>
+      <div id="review-boost-pause-row" class="grid gap-2 border-t border-rule pt-3" hidden>
+        <p id="review-boost-pause-note" class="text-sub text-sm" role="status"></p>
+        <div class="flex flex-wrap gap-2"><button type="button" id="review-boost-resume" class="root-primary-action">继续暂存轮次</button><button type="button" id="review-boost-discard" class="lex-return-action">放弃暂存</button></div>
+        <p class="text-sub text-sm">只保存在本机；相关课程记录变更后暂存失效。</p>
+      </div>
+      <div id="review-boost-round-result" hidden class="grid gap-1 border-t border-rule pt-3 text-sub text-sm" role="status" tabindex="-1"></div>
+    </div>
+    <div id="review-boost-rows" class="grid grid-cols-1 md:grid-cols-2 items-start gap-2 mt-3"></div>
+    <nav class="flex flex-wrap items-center justify-between gap-2 mt-3" aria-label="补强建议分页"><button type="button" class="lex-return-action" id="review-boost-prev" disabled>上一页</button><span id="review-boost-page" class="text-sub text-sm" role="status"></span><button type="button" class="lex-return-action" id="review-boost-next" disabled>下一页</button></nav>
+  </section>
+  <section id="review-history" class="reading-panel rounded-xl border border-rule bg-panel min-w-0 mb-4" data-surface="panel" aria-labelledby="review-history-title">
+    <div class="reading-meta">
+      <h3 id="review-history-title">学习历史 · Activity</h3>
+    </div>
+    <p class="text-sub text-sm" id="review-history-summary" role="status"></p>
+    <p class="text-sub text-sm mt-2" id="review-history-retention" role="status"></p>
+    <details class="mt-3">
+      <summary class="text-ink text-sm font-semibold">最近七日与时间估计</summary>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+        <div class="rounded-lg border border-rule bg-wash p-3 min-w-0">
+          <h4 class="text-ink text-sm font-semibold">每日作答记录</h4>
+          <div id="review-history-rows" class="grid gap-2 mt-3"></div>
+        </div>
+        <div class="rounded-lg border border-rule bg-wash p-3 min-w-0">
+          <h4 class="text-ink text-sm font-semibold">每题预计时间</h4>
+          <div id="review-history-costs" class="grid gap-2 mt-3"></div>
+        </div>
+      </div>
+    </details>
+    <p class="text-sub text-sm mt-3">记录专项练习历史，不记录输入内容。阅读辨析与短语证据独立保留，不挤占计时历史。时间为未中断的题目停留估计；每类近 30 日至少 5 个有效样本后调整计划。旧记录不追溯。</p>
+    <button type="button" class="lex-return-action mt-2" id="review-archive-link">管理本机备份归档 ↗</button> <button type="button" class="lex-return-action mt-2" id="review-ledger-link">管理长期事件库 ↗</button></section>
+  <section id="review-profile" class="reading-panel rounded-xl border border-rule bg-panel min-w-0 mb-4" data-surface="panel" aria-labelledby="review-profile-title">
+    <div class="reading-meta">
+      <h3 id="review-profile-title">个人词汇证据 · Word profile</h3>
+    </div>
+    <p class="text-sub text-sm">按词汇查看学习事件，各题型独立统计，不生成综合掌握率。无法关联具体词汇的任务单独列出。</p>
+    <details class="mt-3" id="review-profile-details">
+      <summary class="text-ink text-sm font-semibold">查看个人学习证据</summary>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-3"><label class="text-sm text-sub min-w-0">单词 <select id="review-profile-word" class="w-full"><option value="">全部记录</option></select></label><label class="text-sm text-sub">练习 <select id="review-profile-kind" class="w-full"><option value="">全部练习</option></select></label><label class="text-sm text-sub">时段 <select id="review-profile-period" class="w-full"><option value="all">全部</option><option value="7">近 7 天</option><option value="30">近 30 天</option></select></label></div>
+      <p id="review-profile-summary" class="text-sub text-sm mt-3" role="status"></p>
+      <div id="review-profile-groups" class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3"></div>
+      <div id="review-profile-rows" class="grid gap-2 mt-3"></div>
+      <div class="flex flex-wrap items-center justify-between gap-2 mt-3"><button id="review-profile-prev" type="button" class="lex-return-action">上一页</button><span id="review-profile-page" class="text-sub text-sm" role="status"></span><button id="review-profile-next" type="button" class="lex-return-action">下一页</button></div>
+      <p class="text-sub text-sm mt-3">来源：最多 2,000 条专项学习历史、2,000 条阅读辨析与短语事件及 4,000 条阅读填空事件，各自滚动保留；不保证覆盖全部历史。不保存新增的答案文本。自评不是客观测验，语境匹配也不代表自由表达能力。</p>
+    </details>
+    <details id="transfer-batch-details" class="mt-3">
+      <summary class="text-ink text-sm font-semibold">跨日复测轮次 · Delayed context transfer</summary>
+      <div class="rounded-lg border border-rule bg-wash p-3 mt-3 grid gap-2"><span class="text-sub text-sm">从最近一次明确的仅语境匹配距今至少 7 天的词中选取尚未见于保留记录的不同语境。优先较长间隔，每轮最多六个词，不提前展示目标词。仅使用语境事件；历史不完整时不保证题目从未见过。</span>
+        <div class="flex flex-wrap gap-2"><button id="transfer-batch-scan" type="button" class="lex-return-action">检查复测机会</button><button id="transfer-batch-start" type="button" class="lex-return-action" disabled>开始复测轮次</button></div>
+        <span id="transfer-batch-note" class="text-sub text-sm" role="status">先检查当前与长期事件库中的记录。</span></div>
+    </details>
+    <details id="long-profile-details" class="mt-3">
+      <summary class="text-ink text-sm font-semibold">长期词汇证据 · 合并当前与归档历史</summary>
+      <p class="text-sub text-sm mt-3">输入一个精确词条，按事件 ID 合并当前及独立事件库。仅用于查询，不改变成绩、计划或归档启用状态。结果是查询时的快照；清空当前历史不代表清空归档。</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3"><label class="text-sm text-sub">单词（精确匹配）<span class="lex-search-field mt-1"><svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25"></circle><path d="m15 15 5.2 5.2"></path></svg><input id="long-profile-word" class="w-full" type="search" placeholder="corroborate" autocomplete="off" maxlength="120"></span></label><label class="text-sm text-sub">时段<select id="long-profile-period" class="w-full"><option value="0">全部历史</option><option value="7">近 7 天</option><option value="30">近 30 天</option><option value="90">近 90 天</option></select></label></div>
+      <div class="actions mt-3"><button id="long-profile-load" class="action primary" type="button">查询 / 刷新</button></div>
+      <p id="long-profile-status" class="text-sub text-sm mt-3" role="status"></p>
+      <div class="rounded-lg border border-rule bg-wash p-3 mt-3 grid gap-2"><strong class="text-ink text-sm">延迟语境复测 · 7 / 14 / 30 天</strong>
+        <p id="long-profile-transfer-note" class="text-sub text-sm" role="status">查询全部历史后检查延迟复测条件。</p>
+        <div><button id="long-profile-transfer" class="lex-return-action" type="button" disabled>开始新语境复测</button></div>
+        <p class="text-sub text-sm">基于保留的语境事件，不保证从未见过题目；间隔是观察阈值，不是固定预约。其他学习活动不计入该间隔。</p>
+      </div>
+      <div id="long-profile-evidence" class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3"></div>
+      <div id="long-profile-rows" class="grid gap-2 mt-3"></div>
+      <div class="flex flex-wrap items-center justify-between gap-2 mt-3"><button id="long-profile-prev" type="button" class="lex-return-action" disabled>上一页</button><span id="long-profile-page" class="text-sub text-sm" role="status"></span><button id="long-profile-next" type="button" class="lex-return-action" disabled>下一页</button></div>
+      <p class="text-sub text-sm mt-3">两个 30 天窗口仅展示实际观察次数，不是掌握率；跨日证据排除同一语境，失败或揭晓中断基线。旧式重复事件的身份受原有序号规则限制。冲突核对与统计限于所选词条及时间范围。</p>
+    </details>
+  </section>
+  <section id="review-events" class="reading-panel rounded-xl border border-rule bg-panel min-w-0 mb-4" data-surface="panel" aria-labelledby="review-events-title">
+    <div class="reading-meta">
+      <h3 id="review-events-title">语境作答历史 · Context journal</h3>
+    </div>
+    <p class="text-sub text-sm">记录实际阅读填空作答及查看答案的事件，最多保留最近 4,000 条，不保存输入文本。未记录的历史不补造，不影响复习到期日。</p>
+    <details class="mt-3" id="review-events-details">
+      <summary class="text-ink text-sm font-semibold">查看学习事件与跨日迁移记录</summary>
+      <div class="flex flex-wrap items-end justify-between gap-3 mt-3"><label class="text-sm text-sub min-w-0 flex-1">筛选单词 <select id="review-events-word" class="w-full"><option value="">全部单词</option></select></label><button id="review-events-clear" type="button" class="lex-return-action">清空事件历史</button></div>
+      <p id="review-events-summary" class="text-sub text-sm mt-3" role="status"></p>
+      <p id="review-events-totals" class="text-ink text-sm mt-2"></p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3" id="review-events-intervals"></div>
+      <p class="text-sub text-sm mt-3">间隔从最近匹配目标词的事件到另一题干的后续事件；错误、查看答案及揭晓后的练习中断基线。同日重复不计跨日。仅为已观察事件，不是记忆保持率。</p>
+      <div id="review-events-rows" class="grid gap-2 mt-3"></div>
+      <div class="flex flex-wrap items-center justify-between gap-2 mt-3"><button id="review-events-prev" type="button" class="lex-return-action">上一页</button><span id="review-events-page" class="text-sub text-sm" role="status"></span><button id="review-events-next" type="button" class="lex-return-action">下一页</button></div>
+      <p class="text-sub text-sm mt-3">随学习记录导出及恢复。旧备份无此历史时将清空事件；清空本面板不影响原有课程成绩。</p>
+    </details>
+  </section>
+  <section id="review-interval" class="reading-panel rounded-xl border border-rule bg-panel min-w-0 mb-4" data-surface="panel" aria-labelledby="review-interval-title">
+    <div class="reading-meta">
+      <h3 id="review-interval-title">跨日语境证据 · Recall across days</h3>
+    </div>
+    <p class="text-sub text-sm">根据不同语境最近保留的有效日期，观察上一次成功语境与下一语境之间的间隔。不是完整的答题历史，也不是记忆保持率。</p>
+    <details class="mt-3" id="review-interval-details">
+      <summary class="text-ink text-sm font-semibold">查看 1–30 天以上的间隔记录</summary>
+      <p class="text-sub text-sm mt-3" id="review-interval-summary" role="status"></p>
+      <div id="review-interval-rows" class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3"></div>
+      <p class="text-sub text-sm mt-3">相同题干去重，同一时刻不产生间隔；错误或查看答案会中断成功基线。仅统计有有效日期的最近结果，不推断提示依赖的历史趋势。</p>
+    </details>
+  </section>
+  <section id="review-evidence" class="reading-panel rounded-xl border border-rule bg-panel min-w-0 mb-4" data-surface="panel" aria-labelledby="review-evidence-title">
+    <div class="reading-meta">
+      <h3 id="review-evidence-title">学习信号 · Recent evidence</h3>
+    </div>
+    <p class="text-sub text-sm">仅使用已有记录的最近一次结果。自评困难、未匹配目标表达与客观选择题答错分别统计；没有最近结果的记录不计为薄弱项。</p>
+    <div id="review-evidence-summary" class="grid grid-cols-2 gap-2 mt-3"></div>
+    <details class="mt-3">
+      <summary class="text-ink text-sm font-semibold">分方向查看记录</summary>
+      <div id="review-evidence-rows" class="grid gap-2 mt-3"></div>
+    </details>
+    <p class="text-sub text-sm mt-3">近 7 日为每项最新作答时间，不是完整历史、实际学习时长或掌握率。旧版缺少时间或结果时不作推断。</p>
+  </section>
+  <section class="reading-panel rounded-xl border border-rule bg-panel min-w-0" data-surface="panel">
+    <div class="reading-meta">
+      <h3>渐进阅读 · Course path</h3>
+      <span id="review-reading-progress" class="text-sub text-sm tabular-nums"></span></div>
+    <p id="review-reading-next" class="text-ink text-sm"></p>
+    <p class="text-sub text-sm">课程完成指必做填空或综合回练已有完成记录，不代表全部词汇已掌握；课程本身没有固定到期日期。</p>
+    <div class="reading-actions mt-3"><button type="button" id="review-reading-start" class="lex-return-action">继续下一篇未完成课程</button><button type="button" id="review-reading-open" class="lex-return-action">打开上次阅读</button></div>
+  </section>
+  <p class="learner-small mt-3">语境选择与主动回忆分别统计。篇章与词族与句式改写为自主评价；仅会话内评分的表达辨析不计入到期任务。延迟表达须先完成或查看阅读中的表达题。</p>
+</section>

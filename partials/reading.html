@@ -1,0 +1,342 @@
+<section class="hidden" id="reading-page" aria-label="渐进式阅读">
+  <div class="reading-actions mb-4"><button type="button" class="lex-return-action" data-review-home>学习中心 ↗</button></div>
+  <div class="main-title flex flex-wrap items-end justify-between gap-3 border-b border-rule">
+    <div>
+      <h2>渐进阅读</h2>
+      <p>每篇首学课包含少量目标词；复现课不引入新词。先理解语境，再进行主动提取与间隔复习。</p>
+    </div>
+    <span id="reading-course-progress" class="text-sub text-sm" role="status"></span></div>
+  <section id="delayed-panel" class="reading-panel rounded-xl border border-rule bg-panel hidden" data-surface="panel" aria-labelledby="delayed-heading">
+    <div class="reading-meta">
+      <h3 id="delayed-heading" tabindex="-1">延迟表达巩固</h3>
+      <span id="delayed-position" class="text-sub text-sm tabular-nums" role="status"></span></div>
+    <p class="text-sub text-sm">只练到期题目，不显示目标词或课程标题；每个短语轮换已配置的语境。一次提交即记录；未匹配预设表达并不代表其他英语表达错误。查看答案不计独立匹配。</p>
+    <div class="sense-round-progress"><progress id="delayed-progress" value="0" max="1" aria-label="本轮延迟表达进度" hidden></progress>
+      <p id="delayed-progress-label" class="text-sub text-sm" role="status"></p>
+    </div>
+    <div id="delayed-question"></div>
+    <div class="reading-actions reading-pager"><button type="button" class="lex-return-action" id="delayed-exit">返回阅读</button><button type="button" class="action" id="delayed-next" disabled>下一题</button></div>
+  </section>
+  <div id="reading-course-layout">
+    <section id="reading-focus-toolbar" hidden class="reading-panel rounded-xl border border-rule bg-panel mb-4" data-surface="panel" aria-labelledby="reading-focus-heading">
+      <div class="reading-meta">
+        <h3 id="reading-focus-heading" tabindex="-1">专注回忆 · Focus recall</h3>
+        <span id="reading-focus-position" class="text-sub text-sm" role="status"></span></div>
+      <div class="sense-round-progress mt-3"><progress id="reading-focus-progress" value="0" max="1" aria-label="本轮题目处理进度"></progress>
+        <p id="reading-focus-progress-label" class="text-sub text-sm"></p>
+      </div>
+      <p id="reading-focus-attempt-status" class="text-sub text-sm" role="status" hidden></p>
+      <p id="reading-focus-save-status" class="text-sub text-sm" role="status" hidden></p>
+      <p id="reading-focus-exposure" class="text-sub text-sm" role="status" hidden></p>
+      <p id="reading-focus-description" class="text-sub text-sm">一次只显示一题，暂时隐藏正文、目标词表及其他题目。保留题目本身的线索，可查看答案或跳过。使用原有作答记录；不额外计分。</p>
+      <div class="flex flex-wrap items-end gap-3">
+        <div id="reading-focus-cue-row" hidden class="min-w-0"><label class="lex-stacked-select"><span class="lex-field-caption">回忆线索</span><select id="reading-focus-cue-mode" aria-label="回忆线索"><option value="zh">中文线索</option><option value="en">英文线索（如有）</option><option value="context">仅英文语境</option></select></label><button type="button" id="reading-focus-more-cue" class="lex-return-action" hidden>显示英文线索</button></div>
+        <div class="flex flex-wrap items-center gap-2"><button type="button" class="root-primary-action" id="reading-focus-next">下一题</button><button type="button" class="lex-return-action" id="reading-focus-pause" hidden>暂存，稍后继续</button><button type="button" class="lex-return-action" id="reading-focus-exit">退出，返回正文</button></div>
+      </div>
+    </section>
+    <div class="reading-layout" id="reading-layout-main">
+      <div class="reading-main min-w-0">
+        <article class="reading-article rounded-xl border border-rule bg-panel" data-surface="panel">
+          <div class="reading-meta"><span id="reading-kicker" class="text-sub text-sm"></span><span id="reading-wordcount" class="text-sub text-sm"></span></div>
+          <h3 id="reading-title" tabindex="-1"></h3>
+          <nav class="reading-jump-nav" aria-label="本课快捷导航"><button type="button" class="lex-return-action" id="reading-open-directory">课程目录</button><button type="button" class="lex-return-action" id="reading-jump-practice" data-reading-jump="reading-exercise-heading">语境练习</button><button type="button" class="lex-return-action" id="reading-jump-recap" data-reading-jump="reading-recap-heading" hidden>旧词回练</button><button type="button" class="lex-return-action" id="reading-jump-network" data-reading-jump="reading-network-heading" hidden>语义网络</button><button type="button" class="lex-return-action" id="reading-jump-semantic" data-reading-jump="reading-semantic-heading" hidden>语义辨析</button><button type="button" class="lex-return-action" id="reading-jump-production" data-reading-jump="reading-production-heading" hidden>主动表达</button></nav>
+          <details class="lex-original-meaning" id="reading-tools-menu">
+            <summary>课程工具与阅读信息</summary>
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="阅读学习工具"><button type="button" class="lex-return-action" data-reading-jump="reading-plan-heading">学习建议</button><button type="button" class="lex-return-action" id="reading-source-open" aria-controls="reading-source-audit">词表覆盖</button><button type="button" class="lex-return-action" id="reading-personal-open" aria-controls="reading-personal-plan">个性化选读</button><button type="button" class="lex-return-action" data-reading-jump="reading-context-evidence-heading">学习证据</button></div>
+            <div class="reading-tools-information">
+              <details class="lex-original-meaning">
+                <summary>阅读负担 · Passage profile</summary>
+                <p id="reading-passage-profile" class="text-sub text-sm"></p>
+                <p class="text-sub text-sm">词数按空白分词，句数按段落内句末标点估算；缩写等可能影响结果。新词数仅指教材指定目标词，不代表个人生词数或标准化难度。</p>
+              </details>
+              <details class="lex-original-meaning" id="reading-passage-evidence">
+                <summary>本篇词汇证据 · Vocabulary evidence</summary>
+                <p class="text-sub text-sm">仅统计本课指定词、正文原形和已审核的屈折词形匹配。词形匹配不判断词义，不合并派生词。无记录不等于不认识，多语境答对也不等于全面掌握；不估计全文生词率。</p>
+                <div id="reading-passage-evidence-content" class="grid gap-2"></div>
+              </details>
+            </div>
+          </details>
+          <div id="reading-prereq-return" class="mb-3" hidden><button type="button" class="lex-return-action" id="reading-prereq-back">返回复现阅读</button><span id="reading-link-depth" class="text-sub text-sm ml-2" role="status"></span></div>
+          <details id="reading-prerequisites" class="lex-original-meaning hidden">
+            <summary id="reading-prereq-summary">复现词与首学课程</summary>
+            <p class="text-sub text-sm">按词汇的首学课程分组；这里的状态来自不同填空语境的已有记录，不是掌握度评分，也不限制阅读。</p>
+            <div id="reading-prereq-content" class="grid gap-2"></div>
+          </details>
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <div class="flex flex-wrap items-center gap-2"><span class="text-sub text-sm" id="reading-size-label">正文字号</span>
+              <div class="theme-toggle" role="group" aria-labelledby="reading-size-label"><button type="button" data-reading-size="small" aria-pressed="false">小</button><button type="button" data-reading-size="normal" aria-pressed="true">标准</button><button type="button" data-reading-size="large" aria-pressed="false">大</button></div>
+            </div>
+            <button type="button" id="reading-marks-toggle" class="lex-return-action" aria-label="词汇标记" aria-pressed="true" aria-controls="reading-passage" title="切换正文词汇标记，隐藏后仍可点击目标词查看释义">标记：开</button><button type="button" id="reading-clean-toggle" class="lex-return-action" aria-pressed="false" title="暂时隐藏正文附近的辅助面板，保留译文与练习">简洁阅读</button><button type="button" id="reading-paragraph-toggle" class="lex-return-action" aria-pressed="false" aria-controls="reading-passage" title="在各英文段落下按需显示中文">逐段译文</button><button type="button" id="reading-translation-top" class="lex-return-action" aria-controls="reading-translation" aria-expanded="false">全文译文</button></div>
+          <div id="reading-passage" class="reading-passage" lang="en"></div>
+          <div class="reading-actions"><button type="button" id="reading-translation-toggle" class="lex-return-action" aria-controls="reading-translation" aria-expanded="false">查看全文中文</button></div>
+          <div id="reading-translation" class="reading-translation hidden" data-surface="inset" lang="zh-CN"></div>
+          <details id="reading-followups" class="lex-original-meaning hidden">
+            <summary id="reading-followups-summary">后续复现课程</summary>
+            <p class="text-sub text-sm">查看后续含首学词的课程。每课统计全部复现题，查看答案不计答对；答对记录也不代表独立回忆或掌握。推荐仅考虑仍有待处理题的课程。返回时恢复原课未提交的填空。</p>
+            <div id="reading-followups-recommendation" class="rounded-lg border border-rule bg-wash p-3 mb-3 min-w-0" hidden>
+              <p class="text-sub text-sm">建议下一课</p>
+              <button id="reading-followups-next" type="button" class="lex-return-action text-left"></button>
+              <p id="reading-followups-next-note" class="text-sub text-sm mt-2"></p>
+            </div>
+            <div class="reading-actions" id="reading-followups-filter-row" hidden><button type="button" class="lex-return-action" id="reading-followups-filter" aria-pressed="false">仅显示未完成</button><span id="reading-followups-filter-status" class="text-sub text-sm" role="status"></span></div>
+            <div id="reading-followups-content" class="grid gap-2"></div>
+            <div class="reading-actions" id="reading-followups-more-row" hidden><button type="button" class="lex-return-action" id="reading-followups-more">显示全部课程</button></div>
+          </details>
+          <details class="reading-word-detail" data-surface="inset" id="reading-feedback-panel">
+            <summary class="text-ink font-semibold">阅读反馈 · Reading feedback</summary>
+            <div class="grid gap-3 mt-3">
+              <p class="text-sub text-sm">读完英文后，可选填实际感受；不会计入答题成绩或改变复习间隔。</p>
+              <div class="grid gap-1" role="group" aria-label="实际阅读难度">
+                <div class="minor-title">实际难度</div>
+                <div class="reading-actions"><button type="button" class="lex-return-action" data-reading-feedback-level="1" aria-pressed="false">轻松</button><button type="button" class="lex-return-action" data-reading-feedback-level="2" aria-pressed="false">适中</button><button type="button" class="lex-return-action" data-reading-feedback-level="3" aria-pressed="false">困难</button></div>
+              </div>
+              <div class="grid gap-1" role="group" aria-label="自估陌生词数">
+                <div class="minor-title">自估陌生词数（可选）</div>
+                <div class="reading-actions"><button type="button" class="lex-return-action" data-reading-feedback-unknown="0" aria-pressed="false">0 个</button><button type="button" class="lex-return-action" data-reading-feedback-unknown="1" aria-pressed="false">1–5 个</button><button type="button" class="lex-return-action" data-reading-feedback-unknown="2" aria-pressed="false">6–10 个</button><button type="button" class="lex-return-action" data-reading-feedback-unknown="3" aria-pressed="false">11 个以上</button></div>
+              </div>
+              <div class="reading-actions">
+                <p id="reading-feedback-state" class="text-sub text-sm" role="status"></p>
+                <span hidden><button type="button" id="reading-feedback-clear" class="lex-return-action">清除反馈</button></span></div>
+              <p id="reading-feedback-suggestion" class="text-sub text-sm"></p>
+              <div hidden><button type="button" id="reading-feedback-open" class="lex-return-action" disabled>打开建议复习课 ↗</button></div>
+              <p class="text-sub text-sm">建议仅比较篇幅和已练词，不估计个人能力等级，也不更改正常课程顺序。反馈随现有阅读备份导出。</p>
+            </div>
+          </details>
+          <details class="reading-word-detail" data-surface="inset" id="reading-feedback-overview">
+            <summary class="text-ink font-semibold">阅读反馈汇总 · <span id="reading-feedback-overview-count" class="text-sub text-sm"></span></summary>
+            <div class="grid gap-3 mt-3">
+              <p class="text-sub text-sm">只统计每课最近一次保存的反馈，按篇幅分别展示。缺失评价不计入相应分布；不能据此推断个人水平变化或掌握率。</p>
+              <div id="reading-feedback-overview-content" class="grid gap-2"></div>
+            </div>
+          </details>
+          <div id="reading-word-detail" class="reading-word-detail" data-surface="inset" aria-live="polite">
+            <p class="text-sub text-sm">先猜测词义，再查看解释。</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="本课学习操作"><button type="button" id="reading-next-action" class="root-primary-action" aria-describedby="reading-next-action-reason">继续学习</button><button type="button" id="reading-go-exercises" class="lex-return-action">语境练习</button><button type="button" id="reading-focus-start" class="lex-return-action" aria-controls="reading-focus-toolbar" aria-describedby="reading-focus-note">专注回忆</button><button type="button" id="reading-mixed-start" class="lex-return-action" aria-controls="reading-focus-toolbar" aria-describedby="reading-focus-note">跨课回忆</button><span id="reading-go-production-wrap" hidden><button type="button" id="reading-go-production" class="lex-return-action">短语回忆</button></span><span id="reading-go-semantic-wrap" hidden><button type="button" id="reading-go-semantic" class="lex-return-action">语义辨析</button></span></div>
+          <p id="reading-next-action-reason" class="text-sub text-sm" role="status"></p>
+          <details class="lex-original-meaning" id="reading-mixed-settings">
+            <summary>跨课回忆设置</summary>
+            <p id="reading-mixed-preview" class="text-sub text-sm" role="status"></p>
+            <div class="grid gap-3 md:grid-cols-3"><label class="lex-stacked-select"><span class="lex-field-caption">起始线索</span><select id="reading-mixed-initial-cue" aria-label="跨课起始线索"><option value="zh">中文线索</option><option value="en">英文线索（如有）</option><option value="context">仅英文语境</option></select></label><label class="lex-stacked-select"><span class="lex-field-caption">题目范围</span><select id="reading-mixed-scope" aria-label="跨课题目范围"><option value="all">全部可练语境</option><option value="reviewed">仅有英文线索</option></select></label><label class="lex-stacked-select"><span class="lex-field-caption">训练题型</span><select id="reading-mixed-types" aria-label="跨课训练题型"><option value="recap">语境填空</option><option value="combined">综合训练</option><option value="semantic">仅语义辨析</option><option value="production">仅英文短语</option></select></label></div>
+            <p id="reading-mixed-coverage" class="text-sub text-sm"></p>
+            <p class="text-sub text-sm">起始线索和题目范围只作用于填空题；辨析题保留选项，短语题使用英文概念线索。题型和范围在开始新一轮时生效。设置在本次页面内有效。</p>
+          </details>
+          <p id="reading-focus-note" class="text-sub text-sm" role="status" hidden></p>
+          <section id="reading-constructions" class="reading-word-detail hidden" data-surface="inset" aria-label="本课构式"></section>
+          <section id="reading-transfer" class="reading-word-detail hidden" data-surface="inset" aria-label="从阅读到自主表达"></section>
+          <div class="reading-actions reading-pager"><button type="button" class="lex-return-action" id="reading-prev">← 上一课</button><button type="button" class="lex-return-action" id="reading-next">下一课 →</button></div>
+        </article>
+        <section class="reading-article rounded-xl border border-rule bg-panel" data-surface="panel" aria-labelledby="reading-exercise-heading">
+          <h3 id="reading-exercise-heading" tabindex="-1">语境应用</h3>
+          <p id="reading-exercise-intro" class="text-sub text-sm">阅读后尝试输入本课目标词的原形；中文提示限定本题训练词，不代表其他英语表达一定错误。</p>
+          <div class="grid grid-cols-3 gap-2 mt-3" id="reading-ability-summary" aria-label="本课三类学习证据">
+            <div class="rounded-lg bg-wash p-3"><span class="text-sub text-sm">识别练习</span>
+              <div id="reading-rec-count" class="text-ink font-semibold tabular-nums">0 / 5</div>
+            </div>
+            <div class="rounded-lg bg-wash p-3"><span class="text-sub text-sm">主动回忆</span>
+              <div id="reading-prod-count" class="text-ink font-semibold tabular-nums">0 / 5</div>
+            </div>
+            <div class="rounded-lg bg-wash p-3"><span class="text-sub text-sm">独立填空</span>
+              <div id="reading-context-count" class="text-ink font-semibold tabular-nums">0 / 5</div>
+            </div>
+          </div>
+          <p class="text-sub text-sm mt-3">前两项为有识别记录、主动回忆评分的词数；第三项为最近一次有记录的独立答对词数。均非掌握率。</p>
+          <div id="reading-first-cue-row" class="flex flex-wrap items-center justify-between gap-2 mt-3"><span class="text-sub text-sm" id="reading-first-cue-label">首学填空线索</span>
+            <div class="theme-toggle" role="group" aria-labelledby="reading-first-cue-label"><button type="button" data-reading-first-cue="zh" aria-pressed="true">中文</button><button type="button" data-reading-first-cue="en" aria-pressed="false">英文</button><button type="button" data-reading-first-cue="context" aria-pressed="false">仅语境</button></div>
+            <p class="text-sub text-sm w-full">答对时记录本页面会话中渲染过的最强线索；切换为更少提示不会降低已记录的强度。</p>
+          </div>
+          <div id="reading-exercises"></div>
+          <div id="reading-exercise-status" class="text-sub text-sm" role="status" aria-live="polite"></div>
+          <div id="reading-draft-panel" class="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-rule bg-panel p-3 mt-3" hidden><span id="reading-draft-status" class="text-sub text-sm" role="status"></span><button type="button" class="lex-return-action" id="reading-draft-clear">清除本课草稿</button></div>
+          <div class="reading-actions"><button type="button" id="reading-restart" class="lex-return-action">重新练习本课</button><button type="button" id="reading-review" class="action">复习本课词汇</button></div>
+          <div class="reading-actions mt-3"><button type="button" class="lex-return-action" data-reading-jump="reading-title">← 返回正文</button></div>
+        </section>
+        <section class="reading-article rounded-xl border border-rule bg-panel hidden" id="reading-recap-panel" data-surface="panel" aria-labelledby="reading-recap-heading">
+          <h3 id="reading-recap-heading" tabindex="-1">旧词回练</h3>
+          <p class="text-sub text-sm" id="reading-recap-note">根据已有复习与填空记录，从本课复现词中优先选取最多两项。使用新句子，不改变闪卡到期时间。</p>
+          <div id="reading-recap-exercises"></div>
+          <div id="reading-recap-more-row" hidden>
+            <div class="reading-actions"><button type="button" class="lex-return-action" id="reading-recap-more">练习其余复现词</button></div>
+          </div>
+          <div class="reading-actions mt-3"><button type="button" class="lex-return-action" data-reading-jump="reading-title">← 返回正文</button></div>
+        </section>
+        <section class="reading-article rounded-xl border border-rule bg-panel" id="reading-network-panel" data-surface="panel" aria-labelledby="reading-network-heading">
+          <div class="reading-meta">
+            <h3 id="reading-network-heading" tabindex="-1">语义网络 · 迁移学习</h3>
+            <span class="text-sub text-sm" id="reading-network-count"></span></div>
+          <p class="text-sub text-sm">每条关系只针对注明的义项，不表示所有词都可以互换。先比较表达，再尝试新语境。</p>
+          <div id="reading-network-content" class="mt-3"></div>
+          <div class="reading-actions"><button type="button" class="lex-return-action" data-network-practice>复习本组词汇</button><button type="button" class="action" data-network-quiz>练习新语境</button></div>
+          <p class="text-sub text-sm">复习仍遵循到期优先和新词上限；迁移题属于选择证据，不改变闪卡间隔。</p>
+          <div class="reading-actions mt-3"><button type="button" class="lex-return-action" data-reading-jump="reading-title">← 返回正文</button></div>
+        </section>
+        <section class="reading-article rounded-xl border border-rule bg-panel" id="reading-semantic-panel" data-surface="panel" aria-labelledby="reading-semantic-heading">
+          <div class="reading-meta">
+            <h3 id="reading-semantic-heading" tabindex="-1">语义与表达</h3>
+            <span id="reading-semantic-count" class="text-sub text-sm"></span></div>
+          <p class="text-sub text-sm">判断最符合语境的表达。选择题提供语义辨析证据，不等同于独立填空或主动回忆，也不会改变复习间隔。</p>
+          <div id="reading-semantic-quiz"></div>
+          <div class="reading-actions reading-pager"><button type="button" class="lex-return-action" id="reading-semantic-prev">上一题</button><button type="button" class="lex-return-action" id="reading-semantic-reset">重新练习</button><button type="button" class="action" id="reading-semantic-next">下一题</button></div>
+          <div class="reading-actions mt-3"><button type="button" class="lex-return-action" data-reading-jump="reading-title">← 返回正文</button></div>
+        </section>
+        <section class="reading-article rounded-xl border border-rule bg-panel" id="reading-production-panel" data-surface="panel" aria-labelledby="reading-production-heading">
+          <div class="reading-meta">
+            <h3 id="reading-production-heading" tabindex="-1">主动表达 · 短语产出</h3>
+            <span class="text-sub text-sm" id="reading-production-count" role="status"></span></div>
+          <p class="text-sub text-sm">根据中文释义或英文概念线索补全句框，也可输入完整句子。不提供词表或选项。尽量使用本课词汇；点击提示会显示目标词。「未用目标词提示匹配」指未使用额外提示按钮的预设表达匹配，不等同于自由表达评分。重练不代表延迟记忆；本课新增或已有的主动表达是可选练习，不改变课程完成状态。</p>
+          <div id="reading-production-exercises"></div>
+          <div id="reading-production-delayed" class="reading-word-detail mt-3 hidden" data-surface="inset"><strong>本课延迟表达</strong>
+            <p id="reading-production-delayed-status" class="text-sub text-sm" role="status"></p>
+            <div class="reading-actions mt-2"><button type="button" class="lex-return-action" id="reading-production-delayed-start" disabled>复习本课到期表达</button></div>
+          </div>
+          <div class="reading-actions mt-3"><button type="button" class="lex-return-action" data-reading-jump="reading-title">← 返回正文</button></div>
+        </section>
+        <section class="reading-panel rounded-xl border border-rule bg-panel" data-surface="panel" aria-labelledby="reading-plan-heading">
+          <div class="reading-meta">
+            <h3 id="reading-plan-heading" tabindex="-1">学习建议</h3>
+            <span class="text-sub text-sm">根据记录更新</span></div>
+          <p id="reading-recommendation" class="text-sub text-sm" role="status"></p>
+          <div class="reading-actions"><button type="button" class="action" id="reading-recommended">继续推荐课程</button><button type="button" class="lex-return-action" id="reading-weak-review">复习待练词</button></div>
+          <details class="reading-word-detail" data-surface="inset" id="reading-source-audit">
+            <summary class="text-ink font-semibold">词表覆盖与缺口 · Source coverage</summary>
+            <div class="grid gap-3 mt-3 min-w-0">
+              <p class="text-sub text-sm">只统计基础词库精确词头与课程目标词的交集，不合并词族。教学覆盖不是个人掌握率；本地 TOEFL 标签不是官方考试词表。来源重叠不可相加。</p>
+              <div id="reading-source-summary" class="grid gap-2 md:grid-cols-2"></div>
+              <div class="reading-actions"><button type="button" class="lex-return-action" id="reading-source-next-gap">查看下一未完成 VA 等级 →</button><span id="reading-source-next-gap-count" class="text-sub text-sm tabular-nums"></span></div>
+              <details class="reading-word-detail" data-surface="inset">
+                <summary>Verbal Advantage 分级覆盖</summary>
+                <div id="reading-source-levels" class="grid gap-2 mt-3 xl:grid-cols-2"></div>
+              </details>
+              <div class="grid gap-2">
+                <div class="grid gap-2 md:grid-cols-2">
+                  <div class="grid gap-1 min-w-0"><label for="reading-source-kind" class="text-sm font-semibold text-ink">词表来源</label><select id="reading-source-kind" class="reading-answer"><option value="overlap">TOEFL 与 VA 重叠</option><option value="va">Verbal Advantage</option><option value="toefl">本地 TOEFL 标签</option><option value="union">上述词表去重合并</option></select></div>
+                  <div class="grid gap-1 min-w-0"><label for="reading-source-level" class="text-sm font-semibold text-ink">VA 等级（筛选有该等级的词）</label><select id="reading-source-level" class="reading-answer"><option value="all">不限等级</option><option value="1">Level 1</option><option value="2">Level 2</option><option value="3">Level 3</option><option value="4">Level 4</option><option value="5">Level 5</option><option value="6">Level 6</option><option value="7">Level 7</option><option value="8">Level 8</option><option value="9">Level 9</option><option value="10">Level 10</option></select></div>
+                  <div class="grid gap-1 min-w-0"><label for="reading-source-state" class="text-sm font-semibold text-ink">教学覆盖状态</label><select id="reading-source-state" class="reading-answer"><option value="gap">尚无目标词课程</option><option value="covered">已纳入目标词课程</option><option value="all">全部词头</option></select></div>
+                  <div class="grid gap-1 min-w-0"><label class="text-sm font-semibold text-ink" for="reading-source-sort">排序方式</label><select class="reading-answer" id="reading-source-sort"><option value="alpha">词头 A–Z</option><option value="frequency">常用词优先 · COCA</option><option value="va">VA 等级优先</option></select></div>
+                </div>
+                <div class="rounded-lg border border-rule bg-panel p-3 grid gap-2 min-w-0">
+                  <div class="reading-meta"><strong>个人填空证据</strong><span id="reading-source-evidence-total" class="text-sub text-sm tabular-nums" role="status"></span></div>
+                  <div id="reading-source-evidence-summary" class="grid gap-1 md:grid-cols-2"></div>
+                  <p class="text-sub text-sm">按当前词表和 VA 等级统计，不随关键词或下方证据筛选改变。分母为已纳入课程的词。仅使用本机现有首学与复现填空记录；不读取长期归档，不等同于掌握率。无记录不代表不会。</p>
+                </div>
+                <label for="reading-source-evidence" class="text-sm font-semibold text-ink">个人填空证据</label><select id="reading-source-evidence" class="reading-answer"><option value="all">不限证据状态</option><option value="untried">无填空记录</option><option value="weak">最近需巩固</option><option value="single">单一语境答对</option><option value="multiple">多语境答对</option></select>
+                <div class="grid gap-2 md:grid-cols-2">
+                  <div class="grid gap-1 min-w-0"><label for="reading-source-query" class="text-sm font-semibold text-ink">搜索英文词头</label>
+                    <div class="lex-search-field"><svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25"></circle><path d="m15 15 5.2 5.2"></path></svg><input id="reading-source-query" type="search" placeholder="例如 proximity" autocomplete="off" spellcheck="false" maxlength="100"/><button type="button" class="lex45-query-clear" id="reading-source-clear-query" aria-label="清空搜索" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+                  </div>
+                  <div class="grid gap-1 min-w-0"><label for="reading-source-page-size" class="text-sm font-semibold text-ink">每页词头数量</label><select id="reading-source-page-size" class="reading-answer"><option value="15">15 个</option><option value="30">30 个</option><option value="50">50 个</option></select></div>
+                </div>
+              </div>
+              <div class="reading-actions"><button type="button" class="lex-return-action" id="reading-source-reset">重置筛选</button></div>
+              <p id="reading-source-status" tabindex="-1" class="text-sub text-sm" role="status"></p>
+              <div id="reading-source-complete" class="reading-actions" hidden><button type="button" class="lex-return-action" id="reading-source-show-covered">查看本范围已覆盖词汇 →</button></div>
+              <div class="reading-actions"><button type="button" class="lex-return-action" id="reading-source-prev">上一页</button><span id="reading-source-page" class="text-sub text-sm tabular-nums"></span><button type="button" class="lex-return-action" id="reading-source-next">下一页</button></div>
+              <div id="reading-source-results" class="grid gap-2 min-w-0"></div>
+              <div id="reading-source-bottom" class="reading-actions" hidden><button type="button" class="lex-return-action" id="reading-source-prev-bottom">上一页</button><span id="reading-source-page-bottom" class="text-sub text-sm tabular-nums"></span><button type="button" class="lex-return-action" id="reading-source-next-bottom">下一页</button></div>
+              <p class="text-sub text-sm">可选择每页 15、30 或 50 个。COCA 使用本地词频排名，无排名词置后；VA 等级排序将无等级词置后，同等级按字母排序。未进入课程的词仍可打开完整词典；已覆盖的词可直达首学课程。</p>
+            </div>
+          </details>
+          <details class="reading-word-detail" data-surface="inset" id="reading-personal-plan">
+            <summary class="text-ink font-semibold">个性化综合阅读 · 阅读负担参考</summary>
+            <div class="grid gap-3 mt-3">
+              <p class="text-sub text-sm">从未完成的复习课中筛选。根据本机现有填空记录，区分无记录、最近需巩固、单语境及多语境答对的目标词；不推断整篇文章的真实生词数或英语水平。</p>
+              <div class="grid gap-2"><label for="reading-personal-load" class="text-sm font-semibold text-ink">期望待巩固词数（无记录 + 最近需巩固）</label><select id="reading-personal-load" class="reading-answer"><option value="auto">根据近期阅读反馈</option><option value="gentle">轻松 · 0–2 个</option><option value="balanced" selected>适中 · 3–6 个</option><option value="challenge">挑战 · 7 个及以上</option></select><label for="reading-personal-length" class="text-sm font-semibold text-ink">阅读篇幅</label><select id="reading-personal-length" class="reading-answer"><option value="all">不限篇幅</option><option value="short">短篇 · 少于 100 词</option><option value="medium">中篇 · 100–179 词</option><option value="long" selected>长篇 · 180 词及以上</option></select></div>
+              <div class="reading-actions"><button type="button" class="lex-return-action" id="reading-personal-refresh">重新核对推荐</button></div>
+              <p id="reading-personal-feedback" class="text-sub text-sm" role="status"></p>
+              <div class="reading-actions"><button type="button" class="lex-return-action" id="reading-personal-rate">评价当前文章 →</button></div>
+              <p id="reading-personal-status" class="text-sub text-sm" role="status"></p>
+              <div id="reading-personal-results" class="grid gap-2"></div>
+              <p class="text-sub text-sm">密度为每 100 个正文词对应的不同待巩固目标词数；同一词只计一次，未追踪词不计入。推荐不修改学习记录、复习间隔或正常课程顺序。</p>
+            </div>
+          </details>
+          <div class="reading-word-detail" data-surface="inset">
+            <div class="reading-meta"><strong>延迟表达 · Mixed recall</strong><span id="delayed-due-count" class="text-sub text-sm tabular-nums" role="status"></span></div>
+            <p id="delayed-overview" class="text-sub text-sm"></p>
+            <div class="reading-actions"><button type="button" id="delayed-start" class="lex-return-action" disabled>开始到期混合训练</button></div>
+          </div>
+          <div class="reading-actions mt-3"><button type="button" class="lex-return-action" data-reading-jump="reading-title">← 返回正文</button></div>
+        </section>
+        <section class="reading-panel rounded-xl border border-rule bg-panel" data-surface="panel" aria-labelledby="reading-context-evidence-heading">
+          <div class="reading-meta">
+            <h3 id="reading-context-evidence-heading" tabindex="-1">跨语境学习证据</h3>
+            <span id="reading-context-evidence-total" class="text-sub text-sm"></span></div>
+          <p class="text-sub text-sm">按不同题干的最近独立答对结果统计；重复题干不重复计数，查看答案不算答对。</p>
+          <p id="reading-planned-recap-coverage" class="text-sub text-sm"></p>
+          <details id="reading-cue-evidence-details" class="reading-word-detail" data-surface="inset">
+            <summary class="text-ink font-semibold">首学与复现 · 线索记录</summary>
+            <div class="grid gap-2 mt-2">
+              <div>
+                <p class="text-ink text-sm font-medium">首学填空</p>
+                <p id="reading-first-cue-evidence-summary" class="text-sub text-sm"></p>
+              </div>
+              <div>
+                <p class="text-ink text-sm font-medium">复现填空</p>
+                <p id="reading-cue-evidence-summary" class="text-sub text-sm"></p>
+              </div>
+              <p class="text-sub text-sm">只统计当前独立答对的题目。首学按本页面会话渲染过的最强线索保守分类；复现仍按已记录的跨课练习线索分类。中文优先于英文，英文优先于仅语境。旧记录、普通复现练习未记录的线索不推断。刷新前的线索、词义卡、查词及正文暴露不在统计范围内；不是无辅助回忆的证明。</p>
+            </div>
+          </details>
+          <div id="reading-context-evidence-summary" class="grid grid-cols-2 md:grid-cols-4 gap-2" role="status"></div>
+          <details id="reading-context-evidence-details" class="reading-word-detail" data-surface="inset">
+            <summary class="text-ink font-semibold">本课词汇 · 分项证据</summary>
+            <div id="reading-context-evidence-rows" class="grid gap-2 mt-3"></div>
+            <p class="text-sub text-sm">各项证据单独显示：填空和辨析采用最近结果；短语显示历史无提示匹配与本轮结果，延迟语境显示曾匹配及到期情况。暂无题目不等于未掌握。统计不代表自由表达能力。</p>
+          </details>
+          <div class="minor-title">下一步 · 跨语境回练</div>
+          <div id="reading-context-suggestions" class="grid gap-2"></div>
+          <p class="text-sub text-sm">优先巩固错题和仅在单一语境答对的词，再安排其他复现。此建议不改变复习间隔。</p>
+          <div class="reading-actions mt-3"><button type="button" class="lex-return-action" data-reading-jump="reading-title">← 返回正文</button></div>
+        </section>
+      </div>
+      <aside class="reading-aside min-w-0" aria-label="课程与词汇">
+        <section class="reading-panel rounded-xl border border-rule bg-panel" data-surface="panel">
+          <div class="reading-meta">
+            <h3 id="reading-directory-heading" tabindex="-1">课程目录</h3>
+            <span id="reading-directory-count" class="text-sub text-sm" role="status"></span></div>
+          <p id="reading-directory-scope-progress" class="text-sub text-sm" hidden></p>
+          <div class="grid gap-2 min-w-0"><button id="reading-directory-started" type="button" title="保留关键词、主题、篇幅及课程类型，仅切换填空状态" class="lex-return-action reading-academic-shortcut" aria-pressed="false" hidden><span id="reading-directory-started-label">仅看填空进行中</span><span id="reading-directory-started-count" class="text-sub text-sm tabular-nums"></span></button><button id="reading-directory-academic" type="button" class="lex-return-action reading-academic-shortcut" aria-pressed="false"><span>学术综合阅读</span><span id="reading-directory-academic-count" class="text-sub text-sm tabular-nums"></span></button><button id="reading-directory-senses" type="button" class="lex-return-action reading-academic-shortcut" aria-pressed="false"><span>多义词语境阅读</span><span id="reading-directory-senses-count" class="text-sub text-sm tabular-nums"></span></button><button id="reading-directory-drafts" type="button" title="保留关键词、主题、篇幅及课程类型，仅切换草稿状态" class="lex-return-action reading-academic-shortcut" aria-pressed="false"><span id="reading-directory-drafts-label">有练习草稿</span><span id="reading-directory-drafts-count" class="text-sub text-sm tabular-nums"></span></button>
+            <div class="lex-search-field"><svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25"></circle><path d="m15 15 5.2 5.2"></path></svg><input id="reading-directory-search" type="search" placeholder="搜索课程、主题或词汇" aria-label="搜索课程、主题或词汇" autocomplete="off" maxlength="120"/><button type="button" class="lex45-query-clear" id="reading-directory-clear" aria-label="清空课程搜索" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+            <details class="lex-filter-more min-w-0" id="reading-directory-filter-panel">
+              <summary><span class="lex-filter-more-label"><svg class="lex-filter-more-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10m-7 6h4"/></svg>筛选与排序</span><span class="lex-filter-more-count" id="reading-directory-filter-count" data-active="false">6 个可选条件</span><svg class="lex-filter-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="reading-directory-filters grid gap-2 min-w-0 p-3"><label class="lex-stacked-select reading-directory-track-field"><span class="lex-field-caption">学习主题</span><select id="reading-directory-track" aria-label="学习主题"><option value="all">全部主题</option></select></label><label class="lex-stacked-select"><span class="lex-field-caption">学习进度</span><select id="reading-directory-status" aria-label="学习进度"><option value="all">全部课程</option><option value="unfinished">尚未完成</option><option value="unstarted">尚无填空记录</option><option value="started">填空进行中</option><option value="finished">已完成填空</option><option value="draft">有练习草稿</option></select></label><label class="lex-stacked-select"><span class="lex-field-caption">文章篇幅</span><select id="reading-directory-length" aria-label="文章篇幅"><option value="all">不限篇幅</option><option value="short">短篇 · 少于 100 词</option><option value="medium">中篇 · 100–179 词</option><option value="long">长篇 · 180 词及以上</option></select></label><label class="lex-stacked-select"><span class="lex-field-caption">课程类型</span><select id="reading-directory-type" aria-label="课程类型"><option value="all">不限类型</option><option value="new">含新目标词</option><option value="review">纯复现练习</option></select></label><label class="lex-stacked-select"><span class="lex-field-caption">搜索匹配</span><select id="reading-directory-match" aria-label="课程搜索匹配"><option value="all">课程关键词</option><option value="assigned">完整指定词</option><option value="target">完整首学词</option><option value="recap">完整复现词</option></select></label><label class="lex-stacked-select reading-directory-track-field"><span class="lex-field-caption">排序方式</span><select id="reading-directory-order" aria-label="课程排序"><option value="original">课程顺序</option><option value="newest">最新优先</option><option value="shortest">短篇优先</option><option value="longest">长篇优先</option></select></label></div>
+            </details>
+            <p id="reading-directory-filter-summary" class="text-sub text-sm break-words" role="status" hidden></p>
+            <p id="reading-directory-current" class="text-sub text-sm"></p>
+            <button id="reading-directory-continue" type="button" class="lex-return-action w-full" aria-describedby="reading-directory-continue-preview" disabled>继续筛选结果</button>
+            <p id="reading-directory-continue-preview" class="grid gap-1 text-sub text-sm break-words" hidden><span id="reading-directory-continue-title" lang="en"></span> <span id="reading-directory-continue-score"></span></p>
+            <div class="reading-actions"><button id="reading-directory-locate" type="button" class="lex-return-action">定位当前课</button><span id="reading-directory-reset-row" hidden><button id="reading-directory-reset" type="button" class="lex-return-action">清除全部条件</button></span></div>
+          </div>
+          <label id="reading-directory-jump-row" class="lex-stacked-select" hidden><span class="lex-field-caption">跳至结果页</span><select id="reading-directory-jump" aria-label="跳至课程目录结果页"><option value="0">第 1 页</option></select></label>
+          <div id="reading-directory-pager" class="reading-meta" role="group" aria-label="课程目录分页"><button type="button" id="reading-directory-prev" class="lex-return-action" aria-label="上一页课程">←</button><span id="reading-directory-page" class="text-sub text-sm tabular-nums" role="status" tabindex="-1"></span><button type="button" id="reading-directory-next" class="lex-return-action" aria-label="下一页课程">→</button></div>
+          <div id="reading-lessons" class="reading-lessons"></div>
+          <div id="reading-directory-refine-row" hidden><button id="reading-directory-refine" type="button" class="lex-return-action w-full">保留关键词，清除筛选</button></div>
+          <div id="reading-directory-bottom" class="reading-meta" role="group" aria-label="课程目录底部分页"><button type="button" id="reading-directory-prev-bottom" class="lex-return-action" aria-label="上一页课程">←</button><span id="reading-directory-page-bottom" class="text-sub text-sm tabular-nums"></span><button type="button" id="reading-directory-next-bottom" class="lex-return-action" aria-label="下一页课程">→</button></div>
+        </section>
+        <section class="reading-panel rounded-xl border border-rule bg-panel" data-surface="panel" aria-labelledby="reading-coverage-heading">
+          <div class="reading-meta">
+            <h3 id="reading-coverage-heading">课程词汇覆盖</h3>
+            <span id="reading-coverage-total" class="text-sub text-sm"></span></div>
+          <p class="text-sub text-sm">目标词 / 本地词表总数；来源可重叠，不相加。</p>
+          <div class="reading-word-detail" data-surface="inset">
+            <div class="reading-meta"><strong>TOEFL 精选</strong><span id="reading-coverage-toefl" class="tabular-nums"></span></div>
+            <p id="reading-evidence-toefl" class="text-sub text-sm"></p>
+          </div>
+          <div class="reading-word-detail" data-surface="inset">
+            <div class="reading-meta"><strong>Verbal Advantage</strong><span id="reading-coverage-va" class="tabular-nums"></span></div>
+            <p id="reading-evidence-va" class="text-sub text-sm"></p>
+          </div>
+          <div class="reading-word-detail" data-surface="inset">
+            <div class="reading-meta"><strong>托福标签词</strong><span id="reading-coverage-tag" class="tabular-nums"></span></div>
+            <p id="reading-evidence-tag" class="text-sub text-sm"></p>
+          </div>
+          <p class="text-sub text-sm">仅统计本词库标签及最近独立填空证据；不等同于官方考试词表或掌握率。</p>
+        </section>
+        <section class="reading-panel rounded-xl border border-rule bg-panel" data-surface="panel">
+          <h3>本课词汇</h3>
+          <p class="text-sub text-sm">点击短文中的词或下方词汇，按需查看解释。</p>
+          <div id="reading-targets" class="reading-targets"></div>
+        </section>
+      </aside>
+    </div>
+  </div>
+</section>

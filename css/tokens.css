@@ -1,0 +1,431 @@
+/* Lexicon Studio v430 · Refined Editorial Design Tokens
+   Light: Warm Archival Vellum & Oxford Pine-Slate
+   Dark:  Warm Obsidian Study Lamp & Muted Sea-Glass */
+
+:root,
+:host {
+  /* Unified 4px spacing scale */
+  --spacing: 0.25rem;
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+
+  /* Unified interactive control heights */
+  --h-chip: 24px;
+  --h-ctrl-sm: 32px;
+  --h-ctrl-md: 38px;
+
+  /* Disciplined 6-step type scale */
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-base: 14px;
+  --fs-md: 16px;
+  --fs-lg: 20px;
+  --fs-xl: 25px;
+
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.45;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.55;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.35;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --tracking-tight: -0.022em;
+  --leading-relaxed: 1.72;
+
+  /* Unified 3-tier nested corner-radius system */
+  --r-chip: 6px;
+  --r-control: 8px;
+  --r-panel: 12px;
+  --radius-sm: var(--r-chip);
+  --radius-md: var(--r-control);
+  --radius-lg: var(--r-panel);
+  --radius-xl: var(--r-panel);
+
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: cubic-bezier(0.2, 0.7, 0.25, 1);
+
+  /* Semantic font roles: Sans for UI & CJK, Serif strictly for English language specimens */
+  --lx-font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Segoe UI", system-ui, sans-serif;
+  --lx-font-serif: "Newsreader", "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --lx-font-mono: "JetBrains Mono", "Cascadia Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sans: var(--lx-font-sans);
+  --serif: var(--lx-font-serif);
+
+  --lx-motion-fast: 150ms;
+  --lx-motion-ease: cubic-bezier(0.2, 0.7, 0.25, 1);
+  --depth-ease: var(--lx-motion-ease);
+  --depth-motion: var(--lx-motion-fast);
+  --depth-radius-card: var(--r-panel);
+  --depth-radius-panel: var(--r-panel);
+  --lx-card-radius: var(--r-panel);
+
+  --z-inline: 10;
+  --z-sticky: 30;
+  --z-drawer-scrim: 45;
+  --z-drawer: 50;
+  --z-dropdown: 70;
+  --z-preview: 80;
+  --z-notification: 90;
+  --z-back-to-top: 40;
+}
+
+:root,
+html[data-theme="light"] {
+  color-scheme: light;
+
+  /* Warm Archival Vellum surfaces — calm, glare-free for long reading & study */
+  --bg: #f7f5f0;
+  --side: #efece4;
+  --card: #fefdfb;
+  --card-soft: #faf8f3;
+  --panel-tint: #f3f0e8;
+  --soft-tint: #ebe7dd;
+  --subtle-surface: #f2efe7;
+  --surface-soft: #f5f2ea;
+  --detail-surface: #faf7f0;
+  --topbar-surface: rgba(247, 245, 240, 0.90);
+
+  /* Editorial Charcoal Ink hierarchy */
+  --ink: #1b222a;
+  --body: #37424f;
+  --detail-ink: #37424f;
+  --muted: #6e7885;
+  --text-subtle: #586370;
+
+  /* Crisp warm structural hairlines */
+  --line: rgba(27, 34, 42, 0.09);
+  --lx-rule: rgba(27, 34, 42, 0.095);
+  --lx-rule-strong: rgba(27, 34, 42, 0.16);
+  --lx-subtle-divider: rgba(27, 34, 42, 0.07);
+  --lx-divider-ink: rgba(27, 34, 42, 0.14);
+  --lx-card-divider: rgba(27, 34, 42, 0.085);
+
+  /* Unified Oxford Pine-Slate scholarly accent */
+  --accent: #1a5668;
+  --accent-strong: #123e4c;
+  --accent-light: #e7f1f4;
+  --focus: #1a5668;
+  --positive: #1d6b50;
+  --gold: #9a611c;
+  --gold-bg: #fbf3e4;
+
+  --chip-bg: #e7f1f4;
+  --chip-text: #123e4c;
+
+  /* Unified Controls & Surfaces */
+  --control-bg: #ffffff;
+  --control-boundary: rgba(27, 34, 42, 0.15);
+  --control-hover: #f1f6f8;
+  --lex-control-ring: rgba(26, 86, 104, 0.16);
+
+  --lx-canvas: var(--bg);
+  --lx-side: var(--side);
+  --lx-panel: var(--card);
+  --lx-elevated: #ffffff;
+  --lx-field: #ffffff;
+  --lx-quiet: #f4f1ea;
+  --lx-soft: #eeebe2;
+  --lx-hover: #ebf3f5;
+  --lx-disabled: #edeae2;
+
+  --lx-ink: var(--ink);
+  --lx-sub: #586370;
+  --lx-text-dim: #76808c;
+  --lx-blue: #1a5668;
+  --lx-blue-ink: #ffffff;
+  --lx-focus: #1a5668;
+  --lx-focus-ring-color: #1a5668;
+  --lx-outline: 0 0 0 3px rgba(26, 86, 104, 0.15);
+  --lx-warm: #9a611c;
+
+  --lx-sidebar-text: #37424f;
+  --lx-sidebar-muted: #76808c;
+  --lx-sidebar-active: rgba(26, 86, 104, 0.09);
+  --lx-nav-hover-bg: rgba(27, 34, 42, 0.045);
+  --lx-nav-active-text: #123e4c;
+  --lx-nav-active-outline: rgba(26, 86, 104, 0.24);
+  --lx-nav-icon-active: rgba(26, 86, 104, 0.14);
+  --lx-nav-icon-hover: rgba(27, 34, 42, 0.06);
+
+  --lx-control-border: rgba(27, 34, 42, 0.15);
+  --lx-control-focus-ring: #1a5668;
+  --lx-control-elevation: 0 6px 20px rgba(27, 34, 42, 0.05);
+  --lx-control-disabled-bg: #edeae2;
+  --lx-control-disabled-ink: #808995;
+
+  --lx-state-accent: #1a5668;
+  --lx-state-chip-bg: #ffffff;
+  --lx-state-chip-hover-bg: #e7f1f4;
+  --lx-state-control-fg: #1b222a;
+  --lx-state-status-bg: #e7f1f4;
+  --lx-state-status-border: #a8cbd5;
+  --lx-state-status-fg: #123e4c;
+  --lx-state-status-idle-bg: #eeebe2;
+  --lx-state-status-idle-border: rgba(27, 34, 42, 0.13);
+  --lx-state-status-idle-fg: #586370;
+  --lx-state-summary-active-bg: #e7f1f4;
+  --lx-state-summary-bg: #f6f4ef;
+
+  --lx-icon-surface: #f4f1ea;
+  --lx-icon-hover: #e7f1f4;
+  --lx-icon-border: rgba(27, 34, 42, 0.14);
+  --lx-icon-ink: #2c414d;
+  --lx-icon-accent: #1a5668;
+  --lx-icon-focus: #1a5668;
+  --lx-switch-checked: #1a5668;
+  --lx-switch-outline: rgba(27, 34, 42, 0.20);
+
+  --lex-arrow-bg: var(--lx-icon-surface);
+  --lex-arrow-border: var(--lx-icon-border);
+  --lex-arrow-focus: rgba(26, 86, 104, 0.16);
+  --lex-arrow-hover: var(--lx-icon-hover);
+  --lex-arrow-ink: var(--lx-icon-ink);
+  --lex-arrow-muted: #76808c;
+
+  --lex-meaning-bg: #f5f2eb;
+  --lex-meaning-border: rgba(27, 34, 42, 0.10);
+  --lex-meaning-zh: #2b3a46;
+  --lex-muted-readable: #586370;
+  --lex-overlay-bg: #fdfcf9;
+  --lex-sun: #c98c3c;
+  --lex-usage-bg: #f5f2eb;
+  --lex-open-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 17 17 7M9 7h8v8' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.85'/%3E%3C/svg%3E");
+
+  --lx-contrast-surface: #eff6f8;
+  --lx-contrast-border: #bfd6dd;
+  --lx-contrast-divider: #c7dbe1;
+  --lx-contrast-ink: #172731;
+  --lx-contrast-muted: #50636e;
+  --lx-contrast-panel: #ffffff;
+  --lx-contrast-shadow: 0 3px 12px rgba(27, 34, 42, 0.04);
+  --lx-contrast-soft: #f4f9fa;
+
+  --lx-reference-border: rgba(27, 34, 42, 0.13);
+  --lx-reference-muted: #586370;
+  --lx-reference-selected: #1a5668;
+  --lx-reference-soft: #ebf3f6;
+
+  --lx-copy-surface: #e7f1f4;
+  --lx-copy-text: #123e4c;
+  --lx-copy-focus: #1a5668;
+  --lx-copy-divider: #bdd5dc;
+
+  --book-surface: #f9f5eb;
+  --book-border: #e3d8c3;
+  --book-ink: #5a4632;
+
+  --learn-chart-1: #e7f1f4;
+  --learn-chart-2: #7db0bf;
+  --learn-chart-3: #1a5668;
+  --learn-danger-bg: #fbedec;
+  --learn-danger-ink: #a6352c;
+  --learn-inflection: #e7f1f4;
+  --learn-inset: #f2efe7;
+  --learn-panel-shadow: 0 1px 2px rgba(27, 34, 42, 0.03);
+  --learn-positive-bg: #e8f5ef;
+  --learn-positive-ink: #1d6b50;
+  --learn-warn-bg: #fbf3e4;
+  --learn-warn-ink: #9a611c;
+
+  --surface-canvas: var(--lx-canvas);
+  --surface-chrome: var(--lx-side);
+  --surface-panel: var(--lx-panel);
+  --surface-inset: #f2efe7;
+  --surface-raised: #fefdfb;
+  --surface-floating: #ffffff;
+  --surface-interaction: #ebf3f5;
+  --surface-edge: var(--lx-rule);
+  --surface-edge-raised: rgba(27, 34, 42, 0.15);
+
+  --shadow: 0 8px 24px rgba(27, 34, 42, 0.06);
+  --lx-card-shadow: 0 1px 2px rgba(27, 34, 42, 0.035), 0 4px 14px rgba(27, 34, 42, 0.025);
+  --elevation-flat: none;
+  --elevation-panel: 0 1px 2px rgba(27, 34, 42, 0.03), 0 3px 10px rgba(27, 34, 42, 0.02);
+  --elevation-raised: 0 2px 6px rgba(27, 34, 42, 0.04), 0 10px 24px rgba(27, 34, 42, 0.05);
+  --elevation-hover: 0 3px 10px rgba(27, 34, 42, 0.055), 0 12px 26px rgba(27, 34, 42, 0.06);
+  --elevation-floating: 0 12px 28px rgba(27, 34, 42, 0.11), 0 24px 56px rgba(27, 34, 42, 0.09);
+  --feedback-accent: var(--accent);
+  --feedback-ink: #123e4c;
+}
+
+html[data-theme="dark"],
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Warm Obsidian Study Lamp — restful low-glare reading environment */
+  --bg: #13161b;
+  --side: #0f1217;
+  --card: #1a1e25;
+  --card-soft: #1f242d;
+  --panel-tint: #1e232c;
+  --soft-tint: #1c2129;
+  --subtle-surface: #151920;
+  --surface-soft: #212630;
+  --detail-surface: #161a21;
+  --topbar-surface: rgba(19, 22, 27, 0.88);
+
+  /* Warm Parchment Ink */
+  --ink: #ece9e1;
+  --body: #c4cbd4;
+  --detail-ink: #cfd5dd;
+  --muted: #828c98;
+  --text-subtle: #99a3af;
+
+  --line: rgba(236, 233, 225, 0.085);
+  --lx-rule: rgba(236, 233, 225, 0.095);
+  --lx-rule-strong: rgba(236, 233, 225, 0.18);
+  --lx-subtle-divider: rgba(236, 233, 225, 0.065);
+  --lx-divider-ink: rgba(236, 233, 225, 0.16);
+  --lx-card-divider: rgba(236, 233, 225, 0.095);
+
+  /* Calm Luminous Sea-Glass Accent */
+  --accent: #6eb7cc;
+  --accent-strong: #9ad2e3;
+  --accent-light: rgba(110, 183, 204, 0.14);
+  --focus: #86c7da;
+  --positive: #5dc9a6;
+  --gold: #e0b469;
+  --gold-bg: rgba(224, 180, 105, 0.14);
+
+  --chip-bg: rgba(110, 183, 204, 0.14);
+  --chip-text: #b7e2ef;
+
+  /* Unified Controls & Surfaces */
+  --control-bg: #1f242d;
+  --control-boundary: rgba(236, 233, 225, 0.17);
+  --control-hover: #262c37;
+  --lex-control-ring: rgba(134, 199, 218, 0.22);
+
+  --lx-canvas: var(--bg);
+  --lx-side: var(--side);
+  --lx-panel: var(--card);
+  --lx-elevated: #212630;
+  --lx-field: #1b2028;
+  --lx-quiet: #151920;
+  --lx-soft: #20252f;
+  --lx-hover: #262d38;
+  --lx-disabled: #181c23;
+
+  --lx-ink: var(--ink);
+  --lx-sub: #99a3af;
+  --lx-text-dim: #7f8894;
+  --lx-blue: #6eb7cc;
+  --lx-blue-ink: #0e181e;
+  --lx-focus: #86c7da;
+  --lx-focus-ring-color: #86c7da;
+  --lx-outline: 0 0 0 3px rgba(134, 199, 218, 0.20);
+  --lx-warm: #e0b469;
+
+  --lx-sidebar-text: #c8cfd8;
+  --lx-sidebar-muted: #7f8894;
+  --lx-sidebar-active: rgba(110, 183, 204, 0.13);
+  --lx-nav-hover-bg: rgba(236, 233, 225, 0.05);
+  --lx-nav-active-text: #b3dfec;
+  --lx-nav-active-outline: rgba(110, 183, 204, 0.28);
+  --lx-nav-icon-active: rgba(110, 183, 204, 0.16);
+  --lx-nav-icon-hover: rgba(236, 233, 225, 0.07);
+
+  --lx-control-border: rgba(236, 233, 225, 0.17);
+  --lx-control-focus-ring: #86c7da;
+  --lx-control-elevation: 0 10px 28px rgba(0, 0, 0, 0.34);
+  --lx-control-disabled-bg: #181c23;
+  --lx-control-disabled-ink: #727c88;
+
+  --lx-state-accent: #9ad2e3;
+  --lx-state-chip-bg: #1e232c;
+  --lx-state-chip-hover-bg: #272e3a;
+  --lx-state-control-fg: #ece9e1;
+  --lx-state-status-bg: #1a2d36;
+  --lx-state-status-border: #3d6b7a;
+  --lx-state-status-fg: #d7eef5;
+  --lx-state-status-idle-bg: #1b2028;
+  --lx-state-status-idle-border: rgba(236, 233, 225, 0.15);
+  --lx-state-status-idle-fg: #b9c2cd;
+  --lx-state-summary-active-bg: #1a2d36;
+  --lx-state-summary-bg: #171b22;
+
+  --lx-icon-surface: #1f252f;
+  --lx-icon-hover: #28313e;
+  --lx-icon-border: rgba(236, 233, 225, 0.16);
+  --lx-icon-ink: #d7dee6;
+  --lx-icon-accent: #86c7da;
+  --lx-icon-focus: #86c7da;
+  --lx-switch-checked: #6eb7cc;
+  --lx-switch-outline: rgba(236, 233, 225, 0.22);
+
+  --lex-arrow-bg: var(--lx-icon-surface);
+  --lex-arrow-border: var(--lx-icon-border);
+  --lex-arrow-focus: rgba(134, 199, 218, 0.22);
+  --lex-arrow-hover: var(--lx-icon-hover);
+  --lex-arrow-ink: var(--lx-icon-ink);
+  --lex-arrow-muted: #99a3af;
+
+  --lex-meaning-bg: #1d222b;
+  --lex-meaning-border: rgba(236, 233, 225, 0.12);
+  --lex-meaning-zh: #d5e2ea;
+  --lex-muted-readable: #9da7b4;
+  --lex-overlay-bg: #1a1f27;
+  --lex-sun: #e0b469;
+  --lex-usage-bg: #1c212a;
+
+  --lx-contrast-surface: #17252c;
+  --lx-contrast-border: #385c69;
+  --lx-contrast-divider: #32505c;
+  --lx-contrast-ink: #ece9e1;
+  --lx-contrast-muted: #a9bac4;
+  --lx-contrast-panel: #1b2830;
+  --lx-contrast-shadow: 0 6px 20px rgba(0, 0, 0, 0.26);
+  --lx-contrast-soft: #1e2d36;
+
+  --lx-reference-border: rgba(236, 233, 225, 0.17);
+  --lx-reference-muted: #a9b4c0;
+  --lx-reference-selected: #9ad2e3;
+  --lx-reference-soft: #1d2b33;
+
+  --lx-copy-surface: #1f333d;
+  --lx-copy-text: #d9f0f7;
+  --lx-copy-focus: #86c7da;
+  --lx-copy-divider: #3e6473;
+
+  --book-surface: #21201c;
+  --book-border: #463f32;
+  --book-ink: #e4d7c2;
+
+  --learn-chart-1: #1c2930;
+  --learn-chart-2: #396574;
+  --learn-chart-3: #86c7da;
+  --learn-danger-bg: #351f23;
+  --learn-danger-ink: #f08a82;
+  --learn-inflection: #1c2c35;
+  --learn-inset: #151920;
+  --learn-panel-shadow: none;
+  --learn-positive-bg: #152f29;
+  --learn-positive-ink: #5dc9a6;
+  --learn-warn-bg: #32271b;
+  --learn-warn-ink: #e0b469;
+
+  --surface-canvas: var(--lx-canvas);
+  --surface-chrome: var(--lx-side);
+  --surface-panel: var(--lx-panel);
+  --surface-inset: #151920;
+  --surface-raised: #20252f;
+  --surface-floating: #242a35;
+  --surface-interaction: #262e39;
+  --surface-edge: var(--lx-rule);
+  --surface-edge-raised: rgba(236, 233, 225, 0.17);
+
+  --shadow: 0 14px 36px rgba(0, 0, 0, 0.36);
+  --lx-card-shadow: 0 2px 12px rgba(0, 0, 0, 0.24);
+  --elevation-flat: none;
+  --elevation-panel: 0 1px 2px rgba(0, 0, 0, 0.22), 0 6px 20px rgba(0, 0, 0, 0.16);
+  --elevation-raised: 0 2px 6px rgba(0, 0, 0, 0.24), 0 12px 28px rgba(0, 0, 0, 0.26);
+  --elevation-hover: 0 5px 14px rgba(0, 0, 0, 0.28), 0 14px 32px rgba(0, 0, 0, 0.30);
+  --elevation-floating: 0 16px 34px rgba(0, 0, 0, 0.44), 0 32px 72px rgba(0, 0, 0, 0.40);
+  --feedback-accent: var(--accent);
+  --feedback-ink: #b3dfec;
+}

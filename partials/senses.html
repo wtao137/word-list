@@ -1,0 +1,55 @@
+<section class="hidden" id="sense-page" aria-label="多义词学习">
+  <div class="reading-actions mb-4"><button type="button" class="lex-return-action" data-review-home>学习中心 ↗</button></div>
+  <div class="main-title flex flex-wrap items-end justify-between gap-3 border-b border-rule">
+    <div>
+      <h2>多义词学习</h2>
+      <p>精选常用义项，独立安排复习；不以一个义项的成绩代表整个单词。</p>
+    </div>
+  </div>
+  <div class="grid gap-4 min-w-0">
+    <section id="sense-plan" class="reading-panel rounded-xl border border-rule bg-panel" data-surface="panel">
+      <div class="reading-meta">
+        <h3>义项学习计划</h3>
+        <button type="button" id="sense-review-link" class="lex-return-action">返回待练清单</button></div>
+      <div class="theme-toggle" role="group" aria-label="义项练习方向"><button type="button" id="sense-mode-recognition" aria-pressed="true">语境识别</button><button type="button" id="sense-mode-expression" aria-pressed="false">表达产出</button></div>
+      <p id="sense-mode-note" class="text-sub text-sm">识别句中义项；两种方向分别记忆和安排复习。</p>
+      <p id="sense-summary" class="text-sub text-sm" role="status"></p>
+      <div class="flex flex-wrap items-center gap-2"><button type="button" id="sense-start" class="action">到期义项 + 最多 5 个新义项</button><button type="button" id="sense-due" class="lex-return-action">仅复习到期义项</button></div>
+    </section>
+    <div id="sense-browser" class="grid gap-4 min-w-0">
+      <section class="reading-panel rounded-xl border border-rule bg-panel" data-surface="panel">
+        <h3>选择单词</h3>
+        <p class="text-sub text-sm">数字为已练／总义项；筛选时显示匹配数。练习按钮标注本轮实际题数。</p>
+        <div class="grid gap-2"><label class="lex-search-field lex-search-single"><svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25"></circle><path d="m15 15 5.2 5.2"></path></svg><input aria-label="搜索精选义项" autocomplete="off" id="sense-search" aria-describedby="sense-search-hint" placeholder="搜索英文、中文义项或搭配" type="search"/></label>
+          <p id="sense-search-hint" class="text-sub text-sm">Enter 查看匹配词义项；↑ / ↓ 移动词列表焦点；Home / End 定位；Esc 返回搜索。</p>
+          <div class="flex flex-wrap items-center gap-2"><button type="button" id="sense-filter-due" class="lex-return-action" aria-pressed="false">仅显示到期词</button><button type="button" id="sense-filter-long" class="lex-return-action" aria-pressed="false" title="已到期、上次正确作答距今至少 14 天">仅长期到期（≥14 天）</button><button type="button" id="sense-filter-start" class="lex-return-action">练习匹配义项</button><button type="button" id="sense-keyword-reset" class="lex-return-action hidden" hidden>仅清除关键词</button><button type="button" id="sense-due-reset" class="lex-return-action hidden" hidden>保留关键词，取消到期筛选</button><button type="button" id="sense-filter-reset" class="lex-return-action hidden" hidden>清除筛选</button><span id="sense-filter-count" class="text-sub text-sm" role="status"></span></div>
+        </div>
+        <div id="sense-word-list" class="reading-targets"></div>
+        <div class="reading-actions"><button type="button" id="sense-detail-jump" class="lex-return-action">查看当前词义项 ↓</button></div>
+        <div class="flex justify-center"><button type="button" id="sense-list-more" class="lex-return-action">显示更多</button></div>
+      </section>
+      <section id="sense-detail-panel" class="reading-article rounded-xl border border-rule bg-panel" data-surface="panel">
+        <div class="reading-meta">
+          <h3 id="sense-word-heading" tabindex="-1"></h3>
+          <div class="reading-actions"><button type="button" id="sense-contrast-open" class="lex-return-action hidden" aria-expanded="false" aria-controls="sense-contrast" hidden>同词异义训练</button><button type="button" id="sense-dictionary" class="lex-return-action">完整词条 ↗</button><button type="button" id="sense-word-start" class="action">练习此词的到期与新义项</button></div>
+        </div>
+        <p class="text-sub text-sm">可练＝到期或未练义项；未到期的单义项仍可额外练习，不改变复习计划。</p>
+        <div id="sense-linked-path"></div>
+        <section id="sense-contrast" class="reading-panel rounded-xl border border-rule bg-panel grid gap-3 mt-3 min-w-0 hidden" data-surface="panel" hidden></section>
+        <div id="sense-cards" class="grid gap-3 mt-3 md:grid-cols-2"></div>
+      </section>
+    </div>
+    <section id="sense-quiz" class="hidden reading-article rounded-xl border border-rule bg-panel" data-surface="panel">
+      <div class="reading-meta">
+        <h3 id="sense-quiz-heading">语境义项辨识</h3>
+        <span class="text-sub text-sm" id="sense-quiz-count"></span></div>
+      <div class="sense-round-progress mt-3"><progress id="sense-quiz-progress" value="0" max="1" aria-label="本轮练习完成进度"></progress>
+        <p id="sense-quiz-progress-label" class="text-sub text-sm"></p>
+      </div>
+      <p id="sense-extra-note" class="hidden text-sub text-sm mt-3">额外练习优先复用已有作答证据的语境，不计入间隔复习记录。</p>
+      <div id="sense-question" class="reading-exercise mt-3"></div>
+      <div id="sense-feedback" tabindex="-1" class="reading-feedback" role="status" aria-live="polite"></div>
+      <div class="reading-actions"><button type="button" id="sense-check" class="action primary" disabled>检查</button><button type="button" id="sense-reveal" class="lex-return-action">看答案</button><button type="button" id="sense-next" class="lex-return-action" disabled>下一题</button><button type="button" id="sense-exit" class="lex-return-action">返回义项列表</button></div>
+    </section>
+  </div>
+</section>

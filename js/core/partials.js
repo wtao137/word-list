@@ -1,0 +1,33 @@
+// Parallel HTML partial loader for deferred learning sections
+
+const PARTIALS = [
+  'dialect.html',
+  'prepositions.html',
+  'learner.html',
+  'roots.html',
+  'semantics.html',
+  'collections.html',
+  'reading.html',
+  'senses.html',
+  'review.html',
+  'practice.html',
+  'analytics.html',
+  'report.html'
+];
+
+export async function mountPartials(mountEl) {
+  if (!mountEl) throw new Error('缺少页面模块挂载点 #lex-sections-mount');
+  const htmlChunks = await Promise.all(
+    PARTIALS.map(async file => {
+      const url = `./partials/${file}`;
+      const res = await fetch(url, { cache: 'default' });
+      if (!res.ok) {
+        throw new Error(`页面模块加载失败（${url}）：HTTP ${res.status}`);
+      }
+      return res.text();
+    })
+  );
+  const template = document.createElement('template');
+  template.innerHTML = htmlChunks.join('\n');
+  mountEl.replaceWith(template.content);
+}

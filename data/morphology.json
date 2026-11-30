@@ -1,0 +1,5289 @@
+{
+  "rootGroups": [
+    {
+      "id": "spect",
+      "label": "Latin specere · to look",
+      "meaning": "看、观察",
+      "words": [
+        "inspect",
+        "respect",
+        "spectacle",
+        "spectator",
+        "spectacular",
+        "perspective",
+        "prospect",
+        "retrospect",
+        "introspect",
+        "suspect",
+        "suspicion",
+        "suspicious",
+        "aspect",
+        "expect",
+        "expectation"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "dict",
+      "label": "Latin dicere · to say",
+      "meaning": "说、表达",
+      "words": [
+        "predict",
+        "prediction",
+        "dictate",
+        "dictation",
+        "diction",
+        "dictionary",
+        "contradict",
+        "contradiction",
+        "verdict",
+        "benediction"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "port",
+      "label": "Latin portare · to carry",
+      "meaning": "携带、运输",
+      "words": [
+        "transport",
+        "transportation",
+        "import",
+        "importation",
+        "export",
+        "exporter",
+        "portable",
+        "porter",
+        "support",
+        "supporter",
+        "deport",
+        "portfolio"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "scrib",
+      "label": "Latin scribere · to write",
+      "meaning": "写、记录",
+      "words": [
+        "describe",
+        "description",
+        "prescribe",
+        "prescription",
+        "inscribe",
+        "inscription",
+        "manuscript",
+        "script",
+        "scribble",
+        "subscribe",
+        "subscription",
+        "transcript"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "duct",
+      "label": "Latin ducere · to lead",
+      "meaning": "引导、带领",
+      "words": [
+        "introduce",
+        "introduction",
+        "conduct",
+        "conductor",
+        "produce",
+        "producer",
+        "production",
+        "reduce",
+        "reduction",
+        "deduct",
+        "deduction",
+        "educate",
+        "education"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "ject",
+      "label": "Latin iacere · to throw",
+      "meaning": "投掷、抛出",
+      "words": [
+        "project",
+        "projection",
+        "reject",
+        "rejection",
+        "inject",
+        "injection",
+        "object",
+        "objection",
+        "subject",
+        "subjective",
+        "eject"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "mit",
+      "label": "Latin mittere · to send",
+      "meaning": "发送、放出",
+      "words": [
+        "transmit",
+        "transmission",
+        "permit",
+        "permission",
+        "submit",
+        "submission",
+        "emit",
+        "emission",
+        "dismiss",
+        "dismissal",
+        "remit",
+        "remission",
+        "admit",
+        "admission"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "cred",
+      "label": "Latin credere · to believe",
+      "meaning": "相信、信任",
+      "words": [
+        "credible",
+        "credibility",
+        "credit",
+        "creditor",
+        "credentials",
+        "credence",
+        "credulous",
+        "incredulous",
+        "creed"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "voc",
+      "label": "Latin vocare · to call",
+      "meaning": "呼叫、发声",
+      "words": [
+        "vocal",
+        "vocation",
+        "vocabulary",
+        "invoke",
+        "invocation",
+        "provoke",
+        "provocative",
+        "revoke",
+        "advocate",
+        "advocacy"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "tract",
+      "label": "Latin trahere · to draw/pull",
+      "meaning": "拉、牵引",
+      "words": [
+        "attract",
+        "attraction",
+        "contract",
+        "contraction",
+        "extract",
+        "extraction",
+        "retract",
+        "subtract",
+        "subtraction",
+        "distract",
+        "distraction",
+        "tractor"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "struct",
+      "label": "Latin struere · to build",
+      "meaning": "建造、组织",
+      "words": [
+        "construct",
+        "construction",
+        "reconstruct",
+        "reconstruction",
+        "structure",
+        "structural",
+        "instruct",
+        "instruction",
+        "obstruct",
+        "obstruction",
+        "destruction"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "form",
+      "label": "Latin forma · form/shape",
+      "meaning": "形状、形式",
+      "words": [
+        "form",
+        "formal",
+        "formation",
+        "transform",
+        "transformation",
+        "reform",
+        "reformer",
+        "conform",
+        "conformity",
+        "uniform",
+        "deform",
+        "deformation"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "vis",
+      "label": "Latin videre · to see",
+      "meaning": "看见、观看",
+      "words": [
+        "vision",
+        "visible",
+        "visual",
+        "revise",
+        "revision",
+        "supervise",
+        "supervisor",
+        "provide",
+        "provision",
+        "evidence",
+        "video",
+        "invisible"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "bio",
+      "label": "Greek bios · life",
+      "meaning": "生命",
+      "words": [
+        "biology",
+        "biological",
+        "biography",
+        "biosphere",
+        "biodiversity",
+        "biochemistry",
+        "antibiotic",
+        "symbiosis"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "geo",
+      "label": "Greek gē · earth",
+      "meaning": "地球、土地",
+      "words": [
+        "geography",
+        "geographical",
+        "geology",
+        "geological",
+        "geometry",
+        "geometric"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "chron",
+      "label": "Greek chronos · time",
+      "meaning": "时间",
+      "words": [
+        "chronology",
+        "chronological",
+        "chronic",
+        "chronicle",
+        "synchronize",
+        "anachronism"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "phon",
+      "label": "Greek phōnē · sound/voice",
+      "meaning": "声音",
+      "words": [
+        "phonetics",
+        "phonetic",
+        "telephone",
+        "microphone",
+        "symphony",
+        "cacophony"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "graph",
+      "label": "Greek graphein · to write/draw",
+      "meaning": "书写、描绘",
+      "words": [
+        "graph",
+        "graphic",
+        "graphics",
+        "photograph",
+        "photography",
+        "biography",
+        "geography",
+        "autograph",
+        "telegraph"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "anthrop",
+      "label": "Greek anthrōpos · human being",
+      "meaning": "人类",
+      "words": [
+        "anthropology",
+        "anthropologist",
+        "philanthropist",
+        "philanthropy"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "therm",
+      "label": "Greek thermē · heat",
+      "meaning": "热",
+      "words": [
+        "thermal",
+        "thermometer",
+        "thermodynamics",
+        "thermos"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "demo",
+      "label": "Greek dēmos · people",
+      "meaning": "人民",
+      "words": [
+        "democracy",
+        "democratic",
+        "democrat",
+        "demographic",
+        "demography"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "path",
+      "label": "Greek pathos · feeling/suffering",
+      "meaning": "情感、感受",
+      "words": [
+        "sympathy",
+        "sympathetic",
+        "empathy",
+        "apathy",
+        "apathetic",
+        "antipathy",
+        "pathology",
+        "pathological"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "log",
+      "label": "Greek logos · word/study",
+      "meaning": "语言、学问",
+      "words": [
+        "biology",
+        "geology",
+        "psychology",
+        "anthropology",
+        "sociology",
+        "theology",
+        "methodology",
+        "logic",
+        "logical"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "phil",
+      "label": "Greek philos/philein · love",
+      "meaning": "爱、喜爱",
+      "words": [
+        "philosophy",
+        "philosopher",
+        "philanthropic",
+        "philanthropy",
+        "philology",
+        "bibliophile"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "bene",
+      "label": "Latin bene · well/good",
+      "meaning": "好、善",
+      "words": [
+        "benefit",
+        "beneficial",
+        "beneficiary",
+        "benevolent",
+        "benevolence",
+        "benediction",
+        "benign"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "mal",
+      "label": "Latin malus/male · bad",
+      "meaning": "坏、恶",
+      "words": [
+        "malice",
+        "malicious",
+        "malevolent",
+        "malfunction",
+        "malpractice",
+        "malnutrition"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "trans",
+      "label": "Latin trans · across/beyond",
+      "meaning": "跨越、穿过",
+      "words": [
+        "transport",
+        "transform",
+        "transmit",
+        "transcontinental",
+        "transatlantic",
+        "translate",
+        "translation",
+        "transition",
+        "transfer",
+        "transaction",
+        "transplant",
+        "transcribe"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "pre",
+      "label": "Latin prae · before",
+      "meaning": "在前、预先",
+      "words": [
+        "predict",
+        "preview",
+        "precede",
+        "predecessor",
+        "preface",
+        "prehistory",
+        "prehistoric",
+        "preliminary",
+        "prepare",
+        "preclude",
+        "prevent"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "sub",
+      "label": "Latin sub · under",
+      "meaning": "下方、次级",
+      "words": [
+        "submarine",
+        "subterranean",
+        "subconscious",
+        "subordinate",
+        "submerge",
+        "subsequent",
+        "subtitle",
+        "substitute"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "inter",
+      "label": "Latin inter · between",
+      "meaning": "之间、相互",
+      "words": [
+        "international",
+        "interact",
+        "interaction",
+        "intervene",
+        "intervention",
+        "interface",
+        "interconnect",
+        "interdisciplinary",
+        "interpersonal",
+        "intermediate",
+        "interdependent"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "micro",
+      "label": "Greek mikros · small",
+      "meaning": "微小",
+      "words": [
+        "microscope",
+        "microscopic",
+        "microorganism",
+        "microbiology",
+        "microwave",
+        "microcosm"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "auto",
+      "label": "Greek autos · self",
+      "meaning": "自我、自身",
+      "words": [
+        "automatic",
+        "automation",
+        "autonomous",
+        "autonomy",
+        "automobile",
+        "autobiography",
+        "autograph"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "tele",
+      "label": "Greek tēle · far",
+      "meaning": "远距离",
+      "words": [
+        "telephone",
+        "television",
+        "telegraph",
+        "telescope",
+        "telecommunication"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "aqua",
+      "label": "Latin aqua · water",
+      "meaning": "水",
+      "words": [
+        "aquatic",
+        "aquarium",
+        "aqueduct",
+        "aqueous",
+        "aquifer"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "aud",
+      "label": "Latin audire · to hear",
+      "meaning": "听",
+      "words": [
+        "audio",
+        "auditory",
+        "audible",
+        "audience",
+        "audition",
+        "audit",
+        "auditorium",
+        "inaudible"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "ped",
+      "label": "Latin pes/pedis · foot",
+      "meaning": "脚",
+      "words": [
+        "pedal",
+        "pedestrian",
+        "quadruped"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "manu",
+      "label": "Latin manus · hand",
+      "meaning": "手",
+      "words": [
+        "manual",
+        "manufacture",
+        "manufacturer",
+        "manuscript",
+        "manipulate",
+        "manipulation"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "rupt",
+      "label": "Latin rumpere · to break",
+      "meaning": "破裂、打断",
+      "words": [
+        "rupture",
+        "disrupt",
+        "disruption",
+        "erupt",
+        "eruption",
+        "interrupt",
+        "interruption",
+        "corrupt",
+        "corruption",
+        "bankrupt"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "fer",
+      "label": "Latin ferre · to carry/bear",
+      "meaning": "携带、承受",
+      "words": [
+        "transfer",
+        "refer",
+        "reference",
+        "differ",
+        "different",
+        "infer",
+        "inference",
+        "confer",
+        "conference",
+        "prefer",
+        "preference"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "tain",
+      "label": "Latin tenere · to hold",
+      "meaning": "保持、握住",
+      "words": [
+        "contain",
+        "container",
+        "retain",
+        "retention",
+        "sustain",
+        "sustainable",
+        "maintain",
+        "maintenance",
+        "obtain",
+        "attainable"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "pose",
+      "label": "Latin ponere · to place",
+      "meaning": "放置",
+      "words": [
+        "position",
+        "deposit",
+        "compose",
+        "composition",
+        "impose",
+        "expose",
+        "exposure",
+        "propose",
+        "proposal",
+        "dispose"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "grad",
+      "label": "Latin gradus · step",
+      "meaning": "步、级",
+      "words": [
+        "graduate",
+        "graduation",
+        "gradual",
+        "gradient",
+        "grade",
+        "degrade",
+        "degradation",
+        "progress",
+        "progressive"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "circ",
+      "label": "Latin circum · around",
+      "meaning": "环绕",
+      "words": [
+        "circumference",
+        "circumstance",
+        "circumstantial",
+        "circumscribe",
+        "circuit",
+        "circular"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "mort",
+      "label": "Latin mors/mortis · death",
+      "meaning": "死亡",
+      "words": [
+        "mortal",
+        "mortality",
+        "immortal",
+        "immortality",
+        "mortuary"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "viv",
+      "label": "Latin vivere · to live",
+      "meaning": "活着",
+      "words": [
+        "vivid",
+        "revive",
+        "revival",
+        "survive",
+        "survival",
+        "vivacious"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "fin",
+      "label": "Latin finis · end/boundary",
+      "meaning": "边界、终点",
+      "words": [
+        "final",
+        "finish",
+        "finite",
+        "infinite",
+        "define",
+        "definition",
+        "definite",
+        "confine",
+        "confinement"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "luc",
+      "label": "Latin lux/lucis · light",
+      "meaning": "光",
+      "words": [
+        "lucid",
+        "illuminate",
+        "illumination",
+        "translucent",
+        "luminosity"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "tempor",
+      "label": "Latin tempus/temporis · time",
+      "meaning": "时间",
+      "words": [
+        "temporary",
+        "contemporary",
+        "temporal"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "psych",
+      "label": "Greek psychē · mind/soul",
+      "meaning": "精神、心灵",
+      "words": [
+        "psychology",
+        "psychologist",
+        "psychological",
+        "psychiatry",
+        "psychic"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "poly",
+      "label": "Greek polys · many",
+      "meaning": "多",
+      "words": [
+        "polygon",
+        "polymer",
+        "polyglot",
+        "polymath"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "mono",
+      "label": "Greek monos · single",
+      "meaning": "单一",
+      "words": [
+        "monologue",
+        "monopoly",
+        "monotony",
+        "monotonous",
+        "monolithic",
+        "monogamy"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "multi",
+      "label": "Latin multus · many",
+      "meaning": "多",
+      "words": [
+        "multiple",
+        "multiply",
+        "multitude"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "omni",
+      "label": "Latin omnis · all",
+      "meaning": "全部",
+      "words": [
+        "omnipotent",
+        "omniscient",
+        "omnipresent"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "hetero",
+      "label": "Greek heteros · different",
+      "meaning": "不同、异类",
+      "words": [
+        "heterogeneous",
+        "heterodox"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "homo",
+      "label": "Greek homos · same",
+      "meaning": "相同",
+      "words": [
+        "homogeneous",
+        "homogeneity"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "meter",
+      "label": "Greek metron · measure",
+      "meaning": "测量",
+      "words": [
+        "meter",
+        "metric",
+        "geometry",
+        "thermometer",
+        "diameter",
+        "perimeter"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "cent",
+      "label": "Latin centum · hundred",
+      "meaning": "百",
+      "words": [
+        "century",
+        "centennial",
+        "percentage"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "act",
+      "label": "Latin agere / actus · to do or drive",
+      "meaning": "行动、做",
+      "words": [
+        "active",
+        "actor",
+        "actual",
+        "activate",
+        "interaction",
+        "react",
+        "reactor",
+        "transaction"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "ann",
+      "label": "Latin annus · year",
+      "meaning": "年",
+      "words": [
+        "annual",
+        "annually",
+        "anniversary",
+        "annuity",
+        "biennial",
+        "perennial",
+        "annals"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "astr",
+      "label": "Greek astron · star",
+      "meaning": "星",
+      "words": [
+        "astronomy",
+        "astronomer",
+        "astronaut",
+        "asteroid",
+        "astrology"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "bell",
+      "label": "Latin bellum · war",
+      "meaning": "战争",
+      "words": [
+        "belligerent",
+        "bellicose",
+        "rebel",
+        "rebellion",
+        "rebellious"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "brev",
+      "label": "Latin brevis · short",
+      "meaning": "短",
+      "words": [
+        "brief",
+        "briefly",
+        "brevity",
+        "abbreviate",
+        "abbreviation"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "capit",
+      "label": "Latin caput, capitis · head",
+      "meaning": "头、首要",
+      "words": [
+        "capital",
+        "capitalize",
+        "capitalism",
+        "captain",
+        "decapitate",
+        "capitation"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "carn",
+      "label": "Latin caro, carnis · flesh",
+      "meaning": "肉",
+      "words": [
+        "carnal",
+        "carnivore",
+        "carnivorous",
+        "carnival",
+        "incarnate",
+        "incarnation"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "ced",
+      "label": "Latin cedere, cessus · to go / yield",
+      "meaning": "走、让步",
+      "words": [
+        "precede",
+        "precedent",
+        "precedence",
+        "recede",
+        "recession",
+        "concede",
+        "concession",
+        "exceed",
+        "excess",
+        "succeed",
+        "success",
+        "successor",
+        "secede",
+        "secession"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "cid",
+      "label": "Latin caedere · to kill / cut",
+      "meaning": "杀、切",
+      "words": [
+        "suicide",
+        "homicide",
+        "pesticide",
+        "insecticide",
+        "decide",
+        "decision",
+        "incision"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "clud",
+      "label": "Latin claudere, clausus · to close",
+      "meaning": "关闭、围住",
+      "words": [
+        "include",
+        "inclusion",
+        "exclude",
+        "exclusion",
+        "conclude",
+        "conclusion",
+        "seclude",
+        "seclusion",
+        "recluse"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "cogn",
+      "label": "Latin cognoscere · to know",
+      "meaning": "认知、了解",
+      "words": [
+        "cognition",
+        "cognitive",
+        "recognize",
+        "recognition",
+        "recognizable"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "corp",
+      "label": "Latin corpus · body",
+      "meaning": "身体、整体",
+      "words": [
+        "corporeal",
+        "corpse",
+        "corpus",
+        "corporate",
+        "corporation",
+        "incorporate",
+        "incorporation",
+        "corporal"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "cosm",
+      "label": "Greek kosmos · order / universe",
+      "meaning": "宇宙、秩序",
+      "words": [
+        "cosmos",
+        "cosmic",
+        "cosmopolitan",
+        "microcosm"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "crat",
+      "label": "Greek kratos · power / rule",
+      "meaning": "统治、权力",
+      "words": [
+        "democracy",
+        "democratic",
+        "aristocracy",
+        "aristocrat",
+        "autocracy",
+        "autocratic",
+        "bureaucracy",
+        "bureaucrat",
+        "plutocracy"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "curr",
+      "label": "Latin currere, cursus · to run",
+      "meaning": "跑、流动",
+      "words": [
+        "current",
+        "currency",
+        "occur",
+        "occurrence",
+        "concur",
+        "concurrent",
+        "course",
+        "cursory",
+        "excursion",
+        "precursor"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "dent",
+      "label": "Latin dens, dentis · tooth",
+      "meaning": "牙",
+      "words": [
+        "dental",
+        "dentist",
+        "dentistry",
+        "denture",
+        "indent"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "dorm",
+      "label": "Latin dormire · sleep",
+      "meaning": "睡眠",
+      "words": [
+        "dormant",
+        "dormitory",
+        "dormancy"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "equ",
+      "label": "Latin aequus · equal / fair",
+      "meaning": "相等、公平",
+      "words": [
+        "equal",
+        "equality",
+        "equate",
+        "equation",
+        "equator",
+        "equitable",
+        "equity",
+        "equivalent",
+        "adequate",
+        "inadequate"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "fac",
+      "label": "Latin facere, factus · to do / make",
+      "meaning": "做、制造",
+      "words": [
+        "factor",
+        "factory",
+        "manufacture",
+        "manufacturing",
+        "facilitate",
+        "facility",
+        "effect",
+        "effective",
+        "defect",
+        "perfect",
+        "perfection"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "fall",
+      "label": "Latin fallere · to deceive",
+      "meaning": "欺骗、错误",
+      "words": [
+        "false",
+        "falsehood",
+        "falsify",
+        "fallacy",
+        "fallacious",
+        "fallible",
+        "infallible"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "fid",
+      "label": "Latin fides · faith",
+      "meaning": "信任、忠诚",
+      "words": [
+        "fidelity",
+        "confide",
+        "confidence",
+        "confident",
+        "confidential",
+        "infidel",
+        "perfidy"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "flex",
+      "label": "Latin flectere, flexus · bend",
+      "meaning": "弯曲",
+      "words": [
+        "flexible",
+        "flexibility",
+        "flex",
+        "reflex",
+        "reflect",
+        "reflection",
+        "deflect",
+        "deflection",
+        "inflection"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "flu",
+      "label": "Latin fluere · flow",
+      "meaning": "流动",
+      "words": [
+        "fluid",
+        "fluent",
+        "fluency",
+        "influence",
+        "influential",
+        "affluent",
+        "confluence",
+        "fluctuate",
+        "fluctuation"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "fract",
+      "label": "Latin frangere, fractus · break",
+      "meaning": "破碎",
+      "words": [
+        "fragment",
+        "fragmentary",
+        "fragile",
+        "fragility",
+        "fracture",
+        "fraction",
+        "refraction",
+        "refract",
+        "refractory"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "gen",
+      "label": "Greek genos / Latin gignere · birth",
+      "meaning": "出生、生成",
+      "words": [
+        "generate",
+        "generation",
+        "generator",
+        "genetic",
+        "genetics",
+        "genesis",
+        "progeny",
+        "engender",
+        "indigenous"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "gnos",
+      "label": "Greek gignoskein · know",
+      "meaning": "知道、辨识",
+      "words": [
+        "diagnosis",
+        "diagnose",
+        "diagnostic",
+        "prognosis",
+        "prognostic",
+        "agnostic"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "greg",
+      "label": "Latin grex, gregis · flock",
+      "meaning": "群体",
+      "words": [
+        "gregarious",
+        "aggregate",
+        "aggregation",
+        "congregate",
+        "congregation",
+        "segregate",
+        "segregation",
+        "egregious"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "heli",
+      "label": "Greek helios · sun",
+      "meaning": "太阳",
+      "words": [
+        "helium",
+        "heliotrope",
+        "heliolatry"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "hydr",
+      "label": "Greek hydor · water",
+      "meaning": "水",
+      "words": [
+        "hydrate",
+        "dehydrate",
+        "dehydration",
+        "hydraulic",
+        "hydrogen"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "jur",
+      "label": "Latin ius, iuris · law / right",
+      "meaning": "法律、权利",
+      "words": [
+        "jury",
+        "juror",
+        "judicial",
+        "judiciary",
+        "judge",
+        "jurisdiction",
+        "jurisprudence",
+        "perjury"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "labor",
+      "label": "Latin labor · work",
+      "meaning": "劳动",
+      "words": [
+        "labor",
+        "laboratory",
+        "elaborate",
+        "elaboration",
+        "collaborate",
+        "collaboration",
+        "laborious"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "leg",
+      "label": "Latin lex, legis · law",
+      "meaning": "法律",
+      "words": [
+        "legal",
+        "legality",
+        "legislation",
+        "legislature",
+        "legitimate",
+        "illegal",
+        "illegitimate"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "liber",
+      "label": "Latin liber · free",
+      "meaning": "自由",
+      "words": [
+        "liberty",
+        "liberal",
+        "liberate",
+        "liberation",
+        "liberalism"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "loc",
+      "label": "Latin locus · place",
+      "meaning": "位置",
+      "words": [
+        "local",
+        "locality",
+        "locate",
+        "location",
+        "allocate",
+        "relocate",
+        "dislocate",
+        "locomotion"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "loqu",
+      "label": "Latin loqui · speak",
+      "meaning": "说话",
+      "words": [
+        "eloquent",
+        "eloquence",
+        "loquacious",
+        "colloquial",
+        "colloquy",
+        "soliloquy",
+        "interlocutor"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "magn",
+      "label": "Latin magnus · great",
+      "meaning": "巨大、伟大",
+      "words": [
+        "magnify",
+        "magnificent",
+        "magnitude",
+        "magnanimous",
+        "magnate"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "mar",
+      "label": "Latin mare · sea",
+      "meaning": "海洋",
+      "words": [
+        "marine",
+        "maritime",
+        "submarine",
+        "aquamarine",
+        "mariner"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "mem",
+      "label": "Latin memor · mindful",
+      "meaning": "记忆",
+      "words": [
+        "memory",
+        "memorize",
+        "memorable",
+        "memorial",
+        "commemorate",
+        "commemoration",
+        "remember"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "migr",
+      "label": "Latin migrare · move",
+      "meaning": "迁移",
+      "words": [
+        "migrate",
+        "migration",
+        "migrant",
+        "immigrant",
+        "immigration",
+        "emigrate",
+        "emigration"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "min",
+      "label": "Latin minor / minimus · less / least",
+      "meaning": "小、少",
+      "words": [
+        "minor",
+        "minority",
+        "minimum",
+        "minimize",
+        "minimal"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "nomin",
+      "label": "Latin nomen, nominis · name",
+      "meaning": "名称",
+      "words": [
+        "nominate",
+        "nomination",
+        "nominal",
+        "nomenclature",
+        "denominate",
+        "denomination"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "nov",
+      "label": "Latin novus · new",
+      "meaning": "新",
+      "words": [
+        "novel",
+        "novelty",
+        "novice",
+        "innovate",
+        "innovation",
+        "innovative",
+        "renovate",
+        "renovation"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "pac",
+      "label": "Latin pax, pacis · peace",
+      "meaning": "和平",
+      "words": [
+        "peace",
+        "pacify",
+        "pacification",
+        "pacifist",
+        "pacifism",
+        "appease"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "patr",
+      "label": "Latin pater / Greek pater · father",
+      "meaning": "父亲、祖先",
+      "words": [
+        "paternal",
+        "paternity",
+        "patriarch",
+        "patriot",
+        "patriotic",
+        "patriotism",
+        "patron",
+        "patronage"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "plen",
+      "label": "Latin plenus · full",
+      "meaning": "充满、完整",
+      "words": [
+        "plenty",
+        "plentiful",
+        "plenary",
+        "complete",
+        "completion",
+        "complement",
+        "replete",
+        "replenish",
+        "deplete",
+        "depletion"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "prim",
+      "label": "Latin primus · first",
+      "meaning": "第一、首要",
+      "words": [
+        "primary",
+        "prime",
+        "primitive",
+        "premier",
+        "primeval"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "reg",
+      "label": "Latin regere · to rule",
+      "meaning": "管理、统治",
+      "words": [
+        "regulate",
+        "regulation",
+        "regulator",
+        "regime",
+        "region",
+        "regional",
+        "regent",
+        "royal"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "sacr",
+      "label": "Latin sacer, sacrare · sacred",
+      "meaning": "神圣",
+      "words": [
+        "sacred",
+        "sacrifice",
+        "sacrificial",
+        "sacrament",
+        "consecrate",
+        "desecrate",
+        "sacrilege"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "sens",
+      "label": "Latin sentire · feel / perceive",
+      "meaning": "感知、感受",
+      "words": [
+        "sense",
+        "sensation",
+        "sensory",
+        "sensitive",
+        "sensitivity",
+        "sentiment",
+        "sentimental",
+        "consent",
+        "dissent",
+        "resent"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "solus",
+      "label": "Latin solus · alone",
+      "meaning": "独自",
+      "words": [
+        "solo",
+        "solitary",
+        "solitude",
+        "isolate",
+        "isolation",
+        "sole",
+        "solely"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "spir",
+      "label": "Latin spirare · breathe",
+      "meaning": "呼吸",
+      "words": [
+        "spirit",
+        "inspire",
+        "inspiration",
+        "expire",
+        "expiration",
+        "respire",
+        "respiration",
+        "conspire",
+        "conspiracy",
+        "aspire",
+        "aspiration"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "sta",
+      "label": "Latin stare, status · stand",
+      "meaning": "站立、状态",
+      "words": [
+        "stable",
+        "stability",
+        "state",
+        "status",
+        "station",
+        "stationary",
+        "establish",
+        "establishment",
+        "constant",
+        "stature"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "tact",
+      "label": "Latin tangere, tactus · touch",
+      "meaning": "触摸、接触",
+      "words": [
+        "contact",
+        "tact",
+        "tactile",
+        "tangible",
+        "tangent",
+        "intact",
+        "contagion",
+        "contagious"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "terr",
+      "label": "Latin terra · earth / land",
+      "meaning": "土地",
+      "words": [
+        "terrain",
+        "territory",
+        "territorial",
+        "terrestrial",
+        "terrace"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "theo",
+      "label": "Greek theos · god",
+      "meaning": "神",
+      "words": [
+        "theology",
+        "theological",
+        "theism",
+        "atheism",
+        "atheist",
+        "monotheism"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "vert",
+      "label": "Latin vertere, versus · turn",
+      "meaning": "转向",
+      "words": [
+        "convert",
+        "conversion",
+        "reverse",
+        "version",
+        "diverse",
+        "diversity",
+        "divert",
+        "diversion",
+        "invert",
+        "vertical",
+        "controversy"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "vol",
+      "label": "Latin velle / voluntas · wish",
+      "meaning": "愿望、意志",
+      "words": [
+        "voluntary",
+        "volunteer",
+        "volition",
+        "benevolent",
+        "malevolent"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "vor",
+      "label": "Latin vorare · devour",
+      "meaning": "吞食",
+      "words": [
+        "voracious",
+        "carnivore",
+        "devour"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "zool",
+      "label": "Greek zoion · animal",
+      "meaning": "动物",
+      "words": [
+        "zoo",
+        "zoology",
+        "zoological"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "neur",
+      "label": "Greek neuron · nerve",
+      "meaning": "神经",
+      "words": [
+        "neuron",
+        "neurology",
+        "neurosis",
+        "neurotic"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "derm",
+      "label": "Greek derma · skin",
+      "meaning": "皮肤",
+      "words": [
+        "dermatologist",
+        "epidermis",
+        "hypodermic"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "lith",
+      "label": "Greek lithos · stone",
+      "meaning": "石头",
+      "words": [
+        "lithosphere",
+        "neolithic"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "opt",
+      "label": "Greek optikos · visual",
+      "meaning": "视觉、光学",
+      "words": [
+        "optic",
+        "optical",
+        "optics"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "morph",
+      "label": "Greek morphe · form",
+      "meaning": "形状",
+      "words": [
+        "morphology",
+        "metamorphosis",
+        "amorphous"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "therap",
+      "label": "Greek therapeia · treatment",
+      "meaning": "治疗",
+      "words": [
+        "therapy",
+        "therapeutic",
+        "therapist"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "arch",
+      "label": "Greek arkhe · chief / beginning",
+      "meaning": "首领、开端",
+      "words": [
+        "anarchy",
+        "monarchy",
+        "oligarchy",
+        "archbishop",
+        "architect",
+        "architecture"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "lumin",
+      "label": "Latin lumen · light",
+      "meaning": "光",
+      "words": [
+        "luminous",
+        "illuminate",
+        "illumination",
+        "luminosity"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "puls",
+      "label": "Latin pellere, pulsus · drive / push",
+      "meaning": "推、驱动",
+      "words": [
+        "impulse",
+        "impulsive",
+        "expel",
+        "compel",
+        "propel",
+        "repel",
+        "repulsive"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "centr",
+      "label": "Greek kentron / Latin centrum · center",
+      "meaning": "中心",
+      "words": [
+        "center",
+        "central",
+        "centralize",
+        "centrifugal",
+        "centripetal",
+        "concentrate",
+        "concentration",
+        "concentric"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "veni",
+      "label": "Latin venire · come",
+      "meaning": "来",
+      "words": [
+        "convene",
+        "convention",
+        "intervene",
+        "intervention",
+        "advent",
+        "adventure",
+        "prevent",
+        "prevention",
+        "venue"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "temp",
+      "label": "Latin tempus · time",
+      "meaning": "时间",
+      "words": [
+        "temporal",
+        "contemporary",
+        "temporary",
+        "temporarily",
+        "extemporize"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "un-",
+      "label": "Germanic un- · not / reverse",
+      "meaning": "不、反向",
+      "words": [
+        "unhappy",
+        "unfair",
+        "uncommon",
+        "unknown",
+        "uncertain",
+        "unusual",
+        "unable",
+        "unlock",
+        "uncover",
+        "unnecessary"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "re-",
+      "label": "Latin re- · again / back",
+      "meaning": "再次、返回",
+      "words": [
+        "rewrite",
+        "rebuild",
+        "reconsider",
+        "reopen",
+        "rearrange",
+        "renew",
+        "revise",
+        "revisit",
+        "reorganize"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "mis-",
+      "label": "Old English mis- · wrongly",
+      "meaning": "错误、失当",
+      "words": [
+        "mislead",
+        "misunderstand",
+        "misinterpret",
+        "misconduct",
+        "misplace",
+        "mistake",
+        "mistrust",
+        "misjudge"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "non-",
+      "label": "Latin non · not",
+      "meaning": "非、不",
+      "words": [
+        "nonprofit",
+        "nonhuman"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "anti-",
+      "label": "Greek anti- · against",
+      "meaning": "反对、抵抗",
+      "words": [
+        "antibiotic",
+        "antithesis",
+        "antitrust",
+        "antibody",
+        "antisocial"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "co-",
+      "label": "Latin co-/com-/con- · together",
+      "meaning": "共同",
+      "words": [
+        "cooperate",
+        "cooperation",
+        "coexist",
+        "coordinate",
+        "coordination",
+        "collaborate",
+        "collaboration",
+        "connect",
+        "combine"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "de-",
+      "label": "Latin de- · down / away",
+      "meaning": "下降、移除",
+      "words": [
+        "decode",
+        "deform",
+        "deforest",
+        "decompose",
+        "deactivate",
+        "degrade",
+        "deflate",
+        "demystify"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "over-",
+      "label": "English over- · excessive",
+      "meaning": "过多、超过",
+      "words": [
+        "overload",
+        "overestimate",
+        "overstate",
+        "overwork",
+        "overwhelming"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "under-",
+      "label": "English under- · below / insufficient",
+      "meaning": "低于、不足",
+      "words": [
+        "underestimate",
+        "underdeveloped",
+        "understate",
+        "undergraduate",
+        "underlying"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "hyper-",
+      "label": "Greek hyper- · above / beyond",
+      "meaning": "过度、超出",
+      "words": [
+        "hypertension",
+        "hyperbole",
+        "hypersensitive",
+        "hyperactivity"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "hypo-",
+      "label": "Greek hypo- · under",
+      "meaning": "低于、下方",
+      "words": [
+        "hypodermic",
+        "hypothesis",
+        "hypothetical"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "post-",
+      "label": "Latin post · after",
+      "meaning": "之后",
+      "words": [
+        "postpone",
+        "postwar",
+        "postgraduate",
+        "posthumous",
+        "postscript"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "pro-",
+      "label": "Latin pro- · forward",
+      "meaning": "向前、支持",
+      "words": [
+        "progress",
+        "progressive",
+        "promote",
+        "promotion",
+        "project",
+        "projection",
+        "propose",
+        "propel"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "retro-",
+      "label": "Latin retro · backward",
+      "meaning": "向后、追溯",
+      "words": [
+        "retrospective",
+        "retroactive",
+        "retrograde",
+        "retrospect"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "extra-",
+      "label": "Latin extra · outside / beyond",
+      "meaning": "额外、超越",
+      "words": [
+        "extraordinary",
+        "extrapolate",
+        "extravagant",
+        "extraneous"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "super-",
+      "label": "Latin super · above",
+      "meaning": "在上方、超越",
+      "words": [
+        "superior",
+        "supervise",
+        "supervisor",
+        "superhuman",
+        "supernatural",
+        "superfluous",
+        "superimpose"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "semi-",
+      "label": "Latin semi · half",
+      "meaning": "半",
+      "words": [
+        "semicircle",
+        "semifinal",
+        "semiconductor"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "bi-",
+      "label": "Latin bi- · two",
+      "meaning": "二、双",
+      "words": [
+        "bilingual",
+        "bilateral",
+        "bicycle",
+        "biennial",
+        "binary",
+        "bipartisan"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "tri-",
+      "label": "Latin tri- · three",
+      "meaning": "三",
+      "words": [
+        "triangle",
+        "triangular",
+        "trilogy",
+        "trinity"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "quadri-",
+      "label": "Latin quadri- · four",
+      "meaning": "四",
+      "words": [
+        "quadrilateral",
+        "quadruped"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "em-",
+      "label": "Latin en-/em- · cause to / put into",
+      "meaning": "使成为、置入",
+      "words": [
+        "enable",
+        "empower",
+        "enrich",
+        "enlarge",
+        "encourage",
+        "embody",
+        "enslave",
+        "enforce"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "peri-",
+      "label": "Greek peri- · around",
+      "meaning": "周围",
+      "words": [
+        "perimeter",
+        "peripheral",
+        "periphery",
+        "periscope"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "syn-",
+      "label": "Greek syn-/sym- · together",
+      "meaning": "共同、同步",
+      "words": [
+        "synthesis",
+        "synthesize",
+        "synonym",
+        "synchronize",
+        "sympathy",
+        "symphony",
+        "symmetry"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "pan-",
+      "label": "Greek pan · all",
+      "meaning": "全部",
+      "words": [
+        "panorama",
+        "panoramic",
+        "pandemic",
+        "panacea",
+        "pantheon",
+        "pantheism"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "para-",
+      "label": "Greek para- · beside / beyond",
+      "meaning": "在旁边、超出",
+      "words": [
+        "parallel",
+        "paradox",
+        "parasite",
+        "paraphrase"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "counter-",
+      "label": "English counter- · opposing",
+      "meaning": "相反、对抗",
+      "words": [
+        "counteract",
+        "counterbalance",
+        "counterproductive",
+        "counterpart"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "neo-",
+      "label": "Greek neos · new",
+      "meaning": "新",
+      "words": [
+        "neophyte",
+        "neoclassical",
+        "neologism"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "an-",
+      "label": "Greek a-/an- · without",
+      "meaning": "没有、缺乏",
+      "words": [
+        "anarchy",
+        "anonymous",
+        "anaerobic",
+        "atheism"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "-able",
+      "label": "Latin -abilis / English -able · capable of",
+      "meaning": "能够……的",
+      "words": [
+        "readable",
+        "adaptable",
+        "considerable",
+        "predictable",
+        "comfortable",
+        "available",
+        "remarkable",
+        "acceptable"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ible",
+      "label": "Latin -ibilis · capable of",
+      "meaning": "可以……的",
+      "words": [
+        "flexible",
+        "accessible",
+        "credible",
+        "visible",
+        "tangible",
+        "possible",
+        "comprehensible",
+        "incredible"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-tion",
+      "label": "Latin -tio · act / process",
+      "meaning": "行为、过程、结果",
+      "words": [
+        "creation",
+        "translation",
+        "transformation",
+        "education",
+        "prediction",
+        "communication",
+        "production"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-sion",
+      "label": "Latin -sio · act / process",
+      "meaning": "动作、过程",
+      "words": [
+        "decision",
+        "revision",
+        "expansion",
+        "division",
+        "conclusion",
+        "extension",
+        "confusion"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ment",
+      "label": "French/Latin -mentum · result / state",
+      "meaning": "结果、状态",
+      "words": [
+        "development",
+        "agreement",
+        "improvement",
+        "achievement",
+        "government",
+        "establishment"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ness",
+      "label": "Old English -nes · state / quality",
+      "meaning": "性质、状态",
+      "words": [
+        "kindness",
+        "darkness",
+        "awareness",
+        "fairness",
+        "happiness",
+        "illness",
+        "weakness"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ity",
+      "label": "Latin -itas · state / quality",
+      "meaning": "性质、状态",
+      "words": [
+        "clarity",
+        "integrity",
+        "complexity",
+        "density",
+        "stability",
+        "curiosity",
+        "possibility"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-er",
+      "label": "Germanic -er · agent / doer",
+      "meaning": "从事者",
+      "words": [
+        "teacher",
+        "writer",
+        "reader",
+        "researcher",
+        "worker",
+        "driver",
+        "speaker"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-or",
+      "label": "Latin -or · agent / doer",
+      "meaning": "从事者",
+      "words": [
+        "actor",
+        "translator",
+        "director",
+        "editor",
+        "inventor",
+        "supervisor"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ist",
+      "label": "Greek -istes · adherent / practitioner",
+      "meaning": "从业者、信奉者",
+      "words": [
+        "scientist",
+        "artist",
+        "journalist",
+        "biologist",
+        "psychologist",
+        "optimist",
+        "specialist"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ism",
+      "label": "Greek -ismos · doctrine / system",
+      "meaning": "主义、体系",
+      "words": [
+        "capitalism",
+        "socialism",
+        "realism",
+        "idealism",
+        "nationalism",
+        "optimism",
+        "criticism"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ize",
+      "label": "Greek -izein · cause to become",
+      "meaning": "使……化",
+      "words": [
+        "modernize",
+        "organize",
+        "authorize",
+        "realize",
+        "visualize",
+        "stabilize"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ify",
+      "label": "Latin -ficare · make",
+      "meaning": "使成为",
+      "words": [
+        "simplify",
+        "clarify",
+        "intensify",
+        "justify",
+        "classify",
+        "identify",
+        "solidify"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ous",
+      "label": "Latin -osus · full of",
+      "meaning": "具有……的",
+      "words": [
+        "dangerous",
+        "curious",
+        "generous",
+        "mysterious",
+        "ambitious",
+        "continuous",
+        "obvious"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ful",
+      "label": "English -ful · full of",
+      "meaning": "充满……的",
+      "words": [
+        "helpful",
+        "useful",
+        "careful",
+        "meaningful",
+        "successful",
+        "powerful",
+        "beautiful"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-less",
+      "label": "Old English -leas · without",
+      "meaning": "没有、缺少",
+      "words": [
+        "hopeless",
+        "careless",
+        "homeless",
+        "endless",
+        "harmless",
+        "useless",
+        "helpless"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ive",
+      "label": "Latin -ivus · tending to",
+      "meaning": "倾向于、具有性质的",
+      "words": [
+        "active",
+        "creative",
+        "productive",
+        "sensitive",
+        "persuasive",
+        "relative",
+        "decisive"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-al",
+      "label": "Latin -alis · relating to",
+      "meaning": "与……相关的",
+      "words": [
+        "natural",
+        "cultural",
+        "national",
+        "personal",
+        "environmental",
+        "regional",
+        "traditional"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ic",
+      "label": "Greek -ikos · pertaining to",
+      "meaning": "关于……的",
+      "words": [
+        "scientific",
+        "historic",
+        "artistic",
+        "economic",
+        "democratic",
+        "organic",
+        "academic"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ly",
+      "label": "Old English -lice · in a manner",
+      "meaning": "以……方式",
+      "words": [
+        "slowly",
+        "generally",
+        "eventually",
+        "clearly",
+        "easily"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ology",
+      "label": "Greek -logia · study of",
+      "meaning": "……学",
+      "words": [
+        "biology",
+        "geology",
+        "psychology",
+        "sociology",
+        "ecology",
+        "anthropology"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-graphy",
+      "label": "Greek graphia · writing / recording",
+      "meaning": "记录、描绘",
+      "words": [
+        "photography",
+        "geography",
+        "biography",
+        "typography"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-meter",
+      "label": "Greek metron · measure",
+      "meaning": "测量仪",
+      "words": [
+        "thermometer",
+        "barometer",
+        "diameter",
+        "perimeter"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-scope",
+      "label": "Greek skopein · examine",
+      "meaning": "观察器具",
+      "words": [
+        "microscope",
+        "telescope",
+        "periscope",
+        "stethoscope"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-cracy",
+      "label": "Greek kratia · rule",
+      "meaning": "统治制度",
+      "words": [
+        "democracy",
+        "bureaucracy",
+        "autocracy",
+        "aristocracy",
+        "plutocracy"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-cide",
+      "label": "Latin -cida/-cidium · killing",
+      "meaning": "杀害",
+      "words": [
+        "homicide",
+        "suicide",
+        "pesticide",
+        "insecticide"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ward",
+      "label": "Old English -weard · toward",
+      "meaning": "朝向",
+      "words": [
+        "forward",
+        "backward",
+        "upward",
+        "downward",
+        "inward",
+        "outward"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-en",
+      "label": "Old English -en · cause to become",
+      "meaning": "使成为",
+      "words": [
+        "widen",
+        "strengthen",
+        "sharpen",
+        "darken",
+        "lengthen",
+        "soften",
+        "shorten"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-hood",
+      "label": "Old English -had · state / condition",
+      "meaning": "身份、时期",
+      "words": [
+        "childhood",
+        "neighborhood",
+        "brotherhood",
+        "motherhood"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ship",
+      "label": "Old English -scipe · state / relation",
+      "meaning": "关系、身份",
+      "words": [
+        "friendship",
+        "leadership",
+        "scholarship",
+        "membership",
+        "citizenship",
+        "partnership"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-dom",
+      "label": "Old English -dom · state / realm",
+      "meaning": "状态、领域",
+      "words": [
+        "freedom",
+        "kingdom",
+        "wisdom",
+        "boredom",
+        "stardom"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ary",
+      "label": "Latin -arius · relating to",
+      "meaning": "与……有关的",
+      "words": [
+        "dictionary",
+        "imaginary",
+        "revolutionary",
+        "honorary",
+        "secretary",
+        "ordinary"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ent",
+      "label": "Latin -ens · being / doing",
+      "meaning": "处于……状态",
+      "words": [
+        "dependent",
+        "persistent",
+        "consistent",
+        "efficient",
+        "competent",
+        "intelligent"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-ant",
+      "label": "Latin -ans · being / doing",
+      "meaning": "从事、具有性质",
+      "words": [
+        "assistant",
+        "participant",
+        "resistant",
+        "dominant",
+        "significant",
+        "constant"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "-esque",
+      "label": "French -esque · in the style of",
+      "meaning": "……风格的",
+      "words": [
+        "picturesque",
+        "grotesque",
+        "arabesque"
+      ],
+      "type": "suffix"
+    },
+    {
+      "id": "solv",
+      "label": "Latin solvere · to loosen, release",
+      "meaning": "松开、解除、溶解",
+      "words": [
+        "dissolve",
+        "solution",
+        "soluble",
+        "insoluble",
+        "solvent",
+        "resolve",
+        "resolution",
+        "absolve",
+        "absolution"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "onym",
+      "label": "Greek onoma / onyma · name",
+      "meaning": "名称、名字",
+      "words": [
+        "synonym",
+        "antonym",
+        "pseudonym",
+        "anonymity",
+        "anonymous"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "thes",
+      "label": "Greek thesis · a placing, a proposition",
+      "meaning": "放置、提出、命题",
+      "words": [
+        "thesis",
+        "antithesis",
+        "hypothesis",
+        "synthesis",
+        "photosynthesis",
+        "parenthesis"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "phob",
+      "label": "Greek phobos · fear",
+      "meaning": "恐惧、害怕",
+      "words": [
+        "phobia",
+        "acrophobia",
+        "xenophobia"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "anim",
+      "label": "Latin anima / animus · breath, mind, spirit",
+      "meaning": "生命、心灵、精神",
+      "words": [
+        "animus",
+        "unanimous",
+        "magnanimous",
+        "animate",
+        "animation",
+        "animal",
+        "inanimate"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "eu-",
+      "label": "Greek eu · good, well",
+      "meaning": "好、良好",
+      "words": [
+        "euphemism",
+        "euphoria"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "ambi-",
+      "label": "Latin ambi · both, around",
+      "meaning": "两边、环绕",
+      "words": [
+        "ambiguous",
+        "ambivalent",
+        "ambivalence",
+        "ambiguity"
+      ],
+      "type": "prefix"
+    },
+    {
+      "id": "phem",
+      "label": "Greek phēmē · speech",
+      "meaning": "言语、说话",
+      "words": [
+        "euphemism",
+        "blasphemy",
+        "blasphemous"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "archae",
+      "label": "Greek archaios · ancient",
+      "meaning": "古老、古代",
+      "words": [
+        "archaeology",
+        "archaic"
+      ],
+      "type": "root"
+    },
+    {
+      "id": "nom",
+      "label": "Greek nomos · law, order",
+      "meaning": "法则、秩序",
+      "words": [
+        "autonomy",
+        "astronomy",
+        "economy"
+      ],
+      "type": "root"
+    }
+  ],
+  "rootGuides": {
+    "spect": [
+      "核心是“看、观察”。由此能发展出检查、展望、回顾与观看者等意义。",
+      "inspect 强调检查；prospect 指前景；retrospect 强调回顾。respect 的现代主要义项是尊重，不能直接按“看”理解。",
+      "The inspector inspected the site before the project began."
+    ],
+    "dict": [
+      "源自拉丁语 dicere“说”。现代词汇可表示预测、陈述、命令及裁决。",
+      "predict 是说出未来判断，contradict 是反驳，dictate 可指口述或发号施令；发音相近的 diction 指措辞。",
+      "The data do not allow us to predict the outcome with certainty."
+    ],
+    "port": [
+      "拉丁语 portare“携带”。import / export 的“内外”与运输概念相结合。",
+      "transport 搬运人或物；transmit 传递信息或信号，后者并不属于 port 词根。",
+      "The equipment was transported to the laboratory."
+    ],
+    "scrib": [
+      "拉丁语 scribere“写”，也有 script、scription 等词形变化。",
+      "describe 描述，prescribe 规定或开处方，transcribe 转录；不同前缀改变了行为的方向与用途。",
+      "The researcher transcribed the recorded interview."
+    ],
+    "duct": [
+      "拉丁语 ducere“带领、引导”，可表现为 duc / duct 等形式。",
+      "conduct 可以指引导、进行；deduct 指扣除；educate 的历史词源不等于简单的现代“向外拉”。",
+      "The team conducted a controlled experiment."
+    ],
+    "ject": [
+      "拉丁语 iacere“投掷”，构词中常见 -ject-。",
+      "project 投向前方并发展出项目义；reject 拒绝；inject 注入。object 作名词和动词时重音及意义也不同。",
+      "The panel rejected the proposal after review."
+    ],
+    "cred": [
+      "拉丁语 credere“相信、托付”，连接可信度与信贷等用法。",
+      "credible 表示可信；credulous 指轻信；credit 有信用、学分等义，不能当作可信的同义词。",
+      "A credible claim still requires supporting evidence."
+    ],
+    "voc": [
+      "拉丁语 vocare“呼唤”，voc / vok 等表示发声或呼叫。",
+      "vocal 侧重声音，evoke 表示唤起，provoke 表示激起；invoke 常表示援引或祈求。",
+      "The announcement provoked a strong response."
+    ],
+    "tract": [
+      "拉丁语 trahere“拉”，tract 是常见的变体。",
+      "attract 吸引；extract 抽取；retract 收回；contract 可指收缩或合同，须结合词性判断。",
+      "They extracted the relevant information from the report."
+    ],
+    "struct": [
+      "拉丁语 struere“建造、排列”，与组织、建构有关。",
+      "construct 建造，instruct 指导；obstruct 阻碍；structure 可作名词或动词。",
+      "The author structured the argument around three claims."
+    ],
+    "vis": [
+      "拉丁语 videre“看见”，可见于 visible、vision 等词。",
+      "vision 是视力或愿景；revise 是重新审视并修订；supervise 是监督。与 spect 语义相关但词根不同。",
+      "The supervisor revised the draft."
+    ],
+    "bio": [
+      "希腊语 bios“生命”，常用于生物与生命相关术语。",
+      "biography 写人的生命经历；biology 研究生命；biodegradable 涉及生物降解，而非“活着”。",
+      "The material is biodegradable under suitable conditions."
+    ],
+    "geo": [
+      "希腊语 gē“地球、土地”，常用于地理和地学术语。",
+      "geography 是描述地球表面特征；geology 研究地球物质与历史。两者不是同义词。",
+      "Geologists examined the rock layers."
+    ],
+    "chron": [
+      "希腊语 chronos“时间”。常见 chron- / chrono-。",
+      "chronology 是时间顺序；chronic 指长期持续；anachronism 是时代错置。",
+      "The historian corrected the chronology of events."
+    ],
+    "phon": [
+      "希腊语 phōnē“声音”。",
+      "phonetics 研究语音，phonology 研究语言的音系；euphony 指悦耳的音韵，cacophony 指刺耳杂音。",
+      "Phonetics describes how speech sounds are produced."
+    ],
+    "graph": [
+      "希腊语 graphein“写、描绘”。",
+      "graph 是图示；photograph 与光学成像有关；graphy / graph / gram 在复合词里作用有差别。",
+      "The graph shows a gradual increase."
+    ],
+    "anthrop": [
+      "希腊语 anthrōpos“人”。",
+      "anthropology 是研究人类的学科；philanthropy 指慈善或博爱；misanthrope 指厌恶人群的人。",
+      "Anthropology examines human cultures and societies."
+    ],
+    "path": [
+      "希腊语 pathos 与感受、痛苦或经历有关。",
+      "sympathy 偏向同情，empathy 强调设身处地理解他人；pathology 的医学义需要整体学习。",
+      "Empathy involves understanding another person’s perspective."
+    ],
+    "log": [
+      "希腊语 logos 词义广，包括言说、论述与理性；-logy 常用于学科名称。",
+      "dialogue 不是“恰好两人对话”，-logy 在 biology 中是学科构词形式。",
+      "The dialogue revealed a disagreement about the evidence."
+    ],
+    "phil": [
+      "希腊语 philein“喜爱”，可用于表达爱好或亲近。",
+      "philosophy 的哲学义已高度词汇化；philology 研究语言与文献，不是“爱文字”便可直接猜出。",
+      "She developed an interest in philosophy."
+    ],
+    "aqua": [
+      "拉丁语 aqua“水”，常出现于 aquatic、aquarium 等。",
+      "aquatic 指水生或水中的；aqueous 用于水溶液；与希腊语 hydr- 表义相近但来源不同。",
+      "The chemical dissolved in an aqueous solution."
+    ],
+    "aud": [
+      "拉丁语 audire“听”。",
+      "audience 是听众或观众；audible 指可听见；auditory 与听觉有关。audit 的历史变化更复杂。",
+      "The signal was barely audible."
+    ],
+    "manu": [
+      "拉丁语 manus“手”。",
+      "manual 可以指手工的或手册；manuscript 指手稿。manufacture 原义与手工制作有关，但现代也指机器制造。",
+      "The technician followed the instructions in the manual."
+    ],
+    "rupt": [
+      "拉丁语 rumpere“破裂”。",
+      "interrupt 是打断，disrupt 是扰乱，erupt 是喷发或爆发。拼写近似并不意味着使用场景相同。",
+      "The outage disrupted the data collection."
+    ],
+    "fer": [
+      "拉丁语 ferre“携带、承受”。",
+      "transfer 是转移；refer 是提及／指向；infer 是推断；prefer 是偏好。现代词义并不能逐字相加得到。",
+      "The analysis cannot infer causation from correlation alone."
+    ],
+    "tain": [
+      "来自拉丁语 tenere“握住、保持”，常见 -tain- 与 -ten- 变化。",
+      "maintain 维持；retain 保留；contain 包含；sustain 支持、维系；同族的现代搭配不同。",
+      "The system maintained a stable temperature."
+    ],
+    "pose": [
+      "拉丁语 ponere“放置”，可见 pose / pos / posit 等变体。",
+      "propose 提议；impose 施加；compose 组成或写作；expose 使暴露。",
+      "The study proposes a new measurement method."
+    ],
+    "mort": [
+      "拉丁语 mors / mortis“死亡”。",
+      "mortal 指会死的或致命的；immortal 指不朽的。morbidity 与 mortality 在统计中意义不同。",
+      "The report distinguishes morbidity from mortality."
+    ],
+    "viv": [
+      "拉丁语 vivere“生活”，见于 revive、survive 等词。",
+      "revive 恢复生机；survive 幸存；vivid 描写鲜明、生动，与“活着”存在意义演变。",
+      "The patient survived the procedure."
+    ],
+    "psych": [
+      "希腊语 psychē“心灵”，现代常用于心理学术语。",
+      "psychology 是心理学；psychiatry 是精神医学，两者职业与训练背景不同。",
+      "The study addresses psychological stress."
+    ],
+    "morph": [
+      "希腊语 morphē“形状”。",
+      "metamorphosis 表示形态转变；morphology 是形态学；语言学 morphology 指词的形态结构。",
+      "Morphology examines the structure of words."
+    ],
+    "pre": [
+      "来自拉丁语 prae-，通常表示时间或位置上的“之前”。",
+      "preview 是预览，predict 是预测；但前缀不能保证推知整词的现代含义。",
+      "They performed a preliminary check before the test."
+    ],
+    "sub": [
+      "拉丁语 sub- 表示“下、次、从属”，可受后接音影响而变形。",
+      "submarine 位于水下；subordinate 有从属关系；substitute 是替代，意义已经抽象化。",
+      "The sensor was submerged in water."
+    ],
+    "inter": [
+      "拉丁语 inter- 表示“在……之间、彼此”。",
+      "interact 强调相互作用；international 侧重国家之间；intervene 表示介入。",
+      "The two factors interact in a nonlinear way."
+    ],
+    "micro": [
+      "希腊语 mikros“微小”，现代广用于技术与科学。",
+      "microphone 中 micro- 不是“小声”；microscope 是观察微小事物，需结合整词历史与用途。",
+      "The microscope revealed fine structural details."
+    ],
+    "auto": [
+      "希腊语 autos“自己”。",
+      "autobiography 是自传；autonomy 是自主；automatic 是自动的，这些词的意义不完全重合。",
+      "The robot can perform the task automatically."
+    ],
+    "poly": [
+      "希腊语 polus“多”。",
+      "polyglot 指懂多种语言的人；polygon 是多边形；polysemy 指一个词有多个相关义项。",
+      "The term exhibits considerable polysemy."
+    ],
+    "mono": [
+      "希腊语 monos“单一”。",
+      "monologue 指独白；monolingual 指只使用一种语言；monopoly 指垄断。",
+      "The country has a largely monolingual population."
+    ],
+    "un-": [
+      "英语中 un- 常用来构成否定形容词，或表达动作的逆转。",
+      "unhappy 是“不快乐”；unlock 是“解锁”，两个用法的语法作用不同。",
+      "The technician unlocked the cabinet."
+    ],
+    "re-": [
+      "英语前缀 re- 常表示“再次、返回”。",
+      "rewrite 是重写，return 不适合简单分析为“再转”；一些带 re 的词不是由现代 re- 生产性构成的。",
+      "Please rewrite the sentence more clearly."
+    ],
+    "mis-": [
+      "英语 mis- 常表达错误或不当。",
+      "misunderstand 是误解；mislead 是误导；misinformation 是错误信息，不必然有意欺骗。",
+      "The summary may mislead readers."
+    ],
+    "anti-": [
+      "希腊语 anti- 表示“反对、抵抗”，有时表示相对或对向。",
+      "antibiotic 用于抑制细菌，antibody 是抗体；anti- 不保证每个词都是一般意义上的反对。",
+      "The body produces antibodies against the pathogen."
+    ],
+    "hyper-": [
+      "希腊语 hyper- 表示“高于、过度”。",
+      "hypertension 是高血压，hyperactive 是活动过度；hypo- 则往往指低于。",
+      "The treatment reduced hypertension."
+    ],
+    "hypo-": [
+      "希腊语 hypo- 表示“在下方、不足”。",
+      "hypothermia 是低体温；hypothesis 的现代意义不能直接由 hypo- 推出。",
+      "The patient developed hypothermia."
+    ],
+    "co-": [
+      "拉丁语 com-/con- 的变体常表示共同。",
+      "cooperate 共同合作；coauthor 共同署名；与现代动词前的 co- 构词需区别具体来源。",
+      "The two researchers coauthored the paper."
+    ],
+    "syn-": [
+      "希腊语 syn- 表示“共同、一起”，常见 sym- 等变体。",
+      "synchronize 表示同步；synthesis 表示综合；sympathy 与同步不是同一种意义。",
+      "The clocks were synchronized before the measurement."
+    ],
+    "-tion": [
+      "常把动词转成表示过程、结果或状态的名词。",
+      "不是所有名词都能直接在动词后加 -tion；如 decide → decision，说明存在词形变化。",
+      "The team completed the calibration."
+    ],
+    "-sion": [
+      "通常出现在表示行为或结果的名词中。",
+      "conclude → conclusion，expand → expansion；不能与 -tion 机械替换。",
+      "The discussion led to a different conclusion."
+    ],
+    "-ity": [
+      "常从形容词形成抽象名词。",
+      "active → activity，possible → possibility；语义和拼写变化要一起学习。",
+      "The results indicate considerable variability."
+    ],
+    "-ment": [
+      "常形成状态、过程或结果名词。",
+      "develop → development，improve → improvement；并非每个动词都自然接受 -ment。",
+      "The measurements showed a gradual improvement."
+    ],
+    "-ness": [
+      "较有生产力的形容词转名词后缀，强调性质或状态。",
+      "kind → kindness，aware → awareness；与 -ity 的搭配限制不同。",
+      "Her awareness of the issue increased."
+    ],
+    "-ize": [
+      "常形成表示“使成为”或“使变化”的动词。",
+      "modernize、normalize 等意义相近，但不保证语体和搭配可互换。",
+      "The team standardized the procedure."
+    ],
+    "-ify": [
+      "可构成使动动词，表示使某物具有某状态。",
+      "simplify、clarify、classify 的意义需要依靠实际词汇学习，不能从后缀直接得到完整用法。",
+      "The author clarified the main argument."
+    ],
+    "-able": [
+      "通常表示有能力、有可能或适合被某动作作用。",
+      "readable 是易读；reliable 是可靠；-ible 与 -able 在拼写上受词源和词汇惯例影响。",
+      "The proposal is feasible and affordable."
+    ],
+    "-less": [
+      "常表示缺少某事物或性质。",
+      "careless 表示粗心；priceless 却通常表示极宝贵，不能机械理解为“无价值”。",
+      "The experience was priceless."
+    ],
+    "-ful": [
+      "常表示具有某性质或充满某物。",
+      "careful 表示谨慎，helpful 表示有帮助；与 -less 形成对照但并非所有词都有成对形式。",
+      "A careful review revealed two mistakes."
+    ],
+    "-ly": [
+      "常形成副词，也出现在 friendly、lovely 等形容词里。",
+      "hard / hardly、late / lately 的意义不同；不是一切 -ly 词都是方式副词。",
+      "She carefully reviewed the results."
+    ],
+    "-ology": [
+      "经希腊语 -logia 演变，常用于学科或知识体系名称。",
+      "geology、psychology、biology 不是把前缀和“学”随意相加就能完全解释的专业概念。",
+      "Biology studies living organisms."
+    ],
+    "-scope": [
+      "来自希腊语 skopein“观察”，常见于观察仪器名称。",
+      "microscope 观察微小物；telescope 观察远距离物体；endoscope 观察内部结构。",
+      "The sample was examined under a microscope."
+    ],
+    "-graphy": [
+      "表示记录、描述或绘制方式，常出现于学科或技术名称中。",
+      "geography、photography、cryptography 的实际领域不同，不应仅译作“写”。",
+      "Photography records images using light."
+    ],
+    "ped": [
+      "拉丁语 pes / pedis 表示“脚”。",
+      "pedal 与 pedalboard 属于脚踏的意义领域；pediatric 里的 ped- 来自希腊语 pais（儿童），不可误作同一词根。",
+      "The cyclist pressed the pedal steadily."
+    ],
+    "grad": [
+      "拉丁语 gradus 表示步伐或等级。",
+      "gradual 指逐步发生；graduate 有毕业、等级相关用法；progress 与 regress 的现代意义有发展。",
+      "The study found a gradual decline."
+    ],
+    "fin": [
+      "拉丁语 finis 表示终点、边界。",
+      "finite 与 infinite 对照；define 是划定含义，finish 是完成；不要由相同词根推断现代可互换。",
+      "The process has a finite duration."
+    ],
+    "luc": [
+      "拉丁语 lux / lucis 表示光。",
+      "lucid 的现代意义包括清晰易懂；translucent 是半透明；illuminate 可指照明或阐明。",
+      "The explanation was lucid and concise."
+    ],
+    "tempor": [
+      "拉丁语 tempus / temporis 表示时间。",
+      "temporary 是暂时的；contemporary 是同时代的／当代的；与希腊语 chron- 含义相关但来源不同。",
+      "The measure is only temporary."
+    ],
+    "meter": [
+      "来自希腊语 metron“度量”，在科学仪器名称中常用。",
+      "thermometer 测温；barometer 测压；meter 单独还可表示米或计量器，依据语境区分。",
+      "The thermometer recorded the temperature."
+    ],
+    "cent": [
+      "拉丁语 centum 表示“一百”。",
+      "century 是百年；percent 是百分比；cent 与其他有“中心”的 centr- 无词源同一性。",
+      "The percentage increased by two points."
+    ],
+    "act": [
+      "拉丁语 agere“做、驱动”，常见 act- 相关形式。",
+      "active、action、agent 和 react 的语义各有范围；activity 未必意味着目的明确的行动。",
+      "The agent acted according to the protocol."
+    ],
+    "ann": [
+      "拉丁语 annus 表示“年”。",
+      "annual 是每年的；anniversary 是纪念日，不限于婚姻纪念日；另有同形的 ann- 词形并非都同源。",
+      "The committee publishes an annual report."
+    ],
+    "astr": [
+      "希腊语 astron“星”。",
+      "astronomy 是天文学，astrology 是占星术；二者研究方法和知识地位不同。",
+      "Astronomy uses observations to study celestial objects."
+    ],
+    "brev": [
+      "拉丁语 brevis“短”。",
+      "brief 指简短；brevity 是简洁；abbreviation 是缩写，不等于简单的内容摘要。",
+      "The report was praised for its brevity."
+    ],
+    "capit": [
+      "拉丁语 caput / capitis 表示“头”。",
+      "capital 的现代义可指首都或资本；decapitate 是斩首。词族中的“首要”意义已经抽象化。",
+      "The city became the capital in 1861."
+    ],
+    "carn": [
+      "拉丁语 caro / carnis 表示“肉”。",
+      "carnivore 是食肉动物；carnal 常指肉体欲望；两者搭配和语域不同。",
+      "A carnivore feeds mainly on animals."
+    ],
+    "ced": [
+      "拉丁语 cedere“走、让步”，常有 ced/cess/ceed 变体。",
+      "precede 是在前；proceed 是继续／进行；concede 是承认或让步；拼写变体不能机械套用。",
+      "The presentation preceded the discussion."
+    ],
+    "cid": [
+      "拉丁语 caedere“砍、杀”形成某些 -cide 词语。",
+      "homicide 指杀人，suicide 指自杀；decide 的意义演变与“切断选择”有关，但与 -cide 的现代用法不同。",
+      "The report investigated a suspected homicide."
+    ],
+    "clud": [
+      "拉丁语 claudere“关闭”，常见 clud/clus 变化。",
+      "include 是包括，exclude 是排除，conclude 是得出结论；-clusion 是相关名词构词，不可直接对应单一中文。",
+      "The findings do not exclude that possibility."
+    ],
+    "cogn": [
+      "拉丁语 cognoscere 表示认识、获知。",
+      "recognize 是辨认；cognition 是认知过程；incognito 指隐姓埋名或匿名状态。",
+      "The recognition task tested visual cognition."
+    ],
+    "corp": [
+      "拉丁语 corpus / corporis“身体”。",
+      "corporeal 指有形体的；corporation 是法人组织；corpus 在语言学中也指语料库。",
+      "The researchers assembled a large language corpus."
+    ],
+    "cosm": [
+      "希腊语 kosmos“秩序、宇宙”。",
+      "cosmology 研究宇宙整体；cosmetic 与修饰相关，现代概念不能互相替代。",
+      "Cosmology studies the structure of the universe."
+    ],
+    "crat": [
+      "希腊语 kratos“力量、统治”，常出现在政体名称中。",
+      "democracy 中 demo- 是人民；autocracy 与 technocracy 的权力基础不同。",
+      "The country moved toward democracy."
+    ],
+    "curr": [
+      "拉丁语 currere“跑”，产生流动、过程等相关意义。",
+      "current 可指水流／电流／当下的；currency 是货币；occur 指发生，不能从字面逐字猜。",
+      "The current flows through the circuit."
+    ],
+    "dent": [
+      "拉丁语 dens / dentis“牙齿”。",
+      "dental 是牙齿相关；dentist 是牙医；identical 和 dental 只部分字母相似，不能误认同源。",
+      "Dental care is important for oral health."
+    ],
+    "dorm": [
+      "拉丁语 dormire“睡”。",
+      "dormitory 原指宿舍，dormant 可指休眠或暂不活跃，不代表死亡。",
+      "The volcano has remained dormant for centuries."
+    ],
+    "equ": [
+      "拉丁语 aequus“平等、公平”。",
+      "equal 强调相等，equity 常涉及公平与权益；equivalent 是等价，不一定完全相同。",
+      "The two methods produced equivalent results."
+    ],
+    "fac": [
+      "拉丁语 facere“做、制造”，词形可有 fac/fic/fact 等变化。",
+      "facilitate 是促进；manufacture 是制造；factor 有因子或因素的意义；不同词的派生关系要具体核对。",
+      "Several factors affected the outcome."
+    ],
+    "fall": [
+      "拉丁语 fallere“欺骗”，与某些谬误词有关。",
+      "fallacy 是谬误，fallacious 是具有谬误的；不要和英语 fall（跌落）视作同一词源。",
+      "The argument rests on a fallacious assumption."
+    ],
+    "fid": [
+      "拉丁语 fides“信任、忠诚”。",
+      "confidence 是信心，confidential 是保密的，fidelity 是忠诚度／保真度，语义已分化。",
+      "The instrument has high measurement fidelity."
+    ],
+    "flex": [
+      "拉丁语 flectere“弯曲”。",
+      "flexible 是可弯曲／可变通的，reflect 有反射与反思的意义；现代意义应按语境判断。",
+      "The material is flexible but durable."
+    ],
+    "flu": [
+      "拉丁语 fluere“流动”。",
+      "fluid 是流体，fluctuate 是波动，influence 是影响；与词义“流动”的联系有历史演变。",
+      "The temperature fluctuated during the test."
+    ],
+    "fract": [
+      "拉丁语 frangere“打破”，常见 fract / frag。",
+      "fracture 是破裂；fragment 是碎片；fraction 是部分或分数，现代数学习惯不同于直观“碎片”。",
+      "A fraction of the data was missing."
+    ],
+    "gen": [
+      "希腊语 genos / 拉丁语 gignere 一类词根与出生、产生有关。",
+      "generate 是产生；genesis 是起源；gene 是基因。相似字形不自动证明全部出自同一历史路径。",
+      "The generator produced a stable signal."
+    ],
+    "gnos": [
+      "希腊语 gnōsis / gignōskein 与“知道、认识”有关。",
+      "diagnosis 是识别病情的诊断；prognosis 是预后预测；两者在医疗语境中不能互换。",
+      "The diagnosis was confirmed by further tests."
+    ],
+    "greg": [
+      "拉丁语 grex / gregis“群体”。",
+      "congregate 指聚集，gregarious 指合群；aggregate 在科学数据中常表示汇总。",
+      "The samples were aggregated for analysis."
+    ],
+    "hydr": [
+      "希腊语 hydōr“水”。",
+      "hydrogen 的命名与“生成水”有关；hydraulic 指液压；hydrology 是水文学。与拉丁 aqua 语义相近而词源不同。",
+      "The device uses hydraulic pressure."
+    ],
+    "jur": [
+      "拉丁语 ius / iuris“法律、权利”。",
+      "jurisdiction 是司法管辖权，jury 是陪审团；legal 与 jur- 语义接近但词根不同。",
+      "The court lacks jurisdiction over the dispute."
+    ],
+    "leg": [
+      "拉丁语 lex / legis“法律”。",
+      "legal 是法律相关的，legislation 是立法；不要把 legacy 或 leg（腿）简单归入此词根。",
+      "The legislation entered into force last year."
+    ],
+    "liber": [
+      "拉丁语 liber“自由”，需注意有另一个同形拉丁词意为“书”。",
+      "liberty、liberate 指自由和解放；library 来自表示书籍的另一个 liber，不属于同源的“自由”词族。",
+      "The reform aimed to protect civil liberties."
+    ],
+    "loc": [
+      "拉丁语 locus“地点、位置”。",
+      "locate 是定位，relocate 是迁址，allocate 是分配；后者的用法已超出空间位置。",
+      "The lab relocated its equipment."
+    ],
+    "loqu": [
+      "拉丁语 loqui“说话”。",
+      "eloquent 是善于表达的；colloquial 是口语化的；loquacious 是健谈的，而非论点有说服力。",
+      "Her explanation was eloquent and concise."
+    ],
+    "magn": [
+      "拉丁语 magnus“巨大、伟大”。",
+      "magnify 是放大，magnitude 是大小／数量级，magnanimous 是宽宏大量，不能互相置换。",
+      "The magnitude of the effect was small."
+    ],
+    "mar": [
+      "拉丁语 mare“海”。",
+      "marine 是海洋的，maritime 常指海事／航运；marinate 来自不同意义变化，需结合词典。",
+      "Maritime transport remains important."
+    ],
+    "mem": [
+      "拉丁语 memor“记得”。",
+      "memory 是记忆，memorize 是记住，commemorate 是纪念，侧重点不一样。",
+      "The event commemorates the discovery."
+    ],
+    "migr": [
+      "拉丁语 migrare“迁移”。",
+      "emigrate 是离开原籍，immigrate 是移入目的地；migrate 可泛指迁移。",
+      "Many birds migrate seasonally."
+    ],
+    "min": [
+      "拉丁语 minor/minus 有“更小、较少”意义。",
+      "minimum 是最小值，minor 是较小／次要，miniature 指微型；minister 的词源发展复杂，不能套用。",
+      "The effect was minor but measurable."
+    ],
+    "nomin": [
+      "拉丁语 nomen / nominis“名称”。",
+      "nominate 是提名，nominal 是名义上的；anonymous 中 -onym- 来自希腊语“名字”，不是同一个词源。",
+      "The committee nominated three candidates."
+    ],
+    "nov": [
+      "拉丁语 novus“新”。",
+      "novel 可以指新颖的，也可以指小说；innovate 是创新，novice 是新手；两个 novel 的历史路径不同。",
+      "The team developed a novel approach."
+    ],
+    "pac": [
+      "拉丁语 pax / pacis“和平”。",
+      "pacify 是安抚使平静，pacifist 倡导和平主义；peaceful 与 pac- 并非现代一一对应。",
+      "The negotiation helped pacify the dispute."
+    ],
+    "plen": [
+      "拉丁语 plenus“满”。",
+      "plentiful 是充足，plenitude 是丰富，replenish 是补充；不是“完全”同义词组。",
+      "The reservoir was replenished after the rain."
+    ],
+    "prim": [
+      "拉丁语 primus“第一”。",
+      "primary 是主要／初级，prime 可以指主要或质数，primitive 在技术与日常语境中含义不同。",
+      "The primary goal is reliability."
+    ],
+    "reg": [
+      "拉丁语 regere“引导、统治”。",
+      "regulate 是规范管理，regime 是制度／政体；regular 在现代常指规律或常规。",
+      "The temperature was regulated automatically."
+    ],
+    "sens": [
+      "拉丁语 sentire“感知”。",
+      "sensitive 表敏感，sensible 表明智／合理；sentiment 是情感或态度，不等于 sensory。",
+      "The sensor is sensitive to small changes."
+    ],
+    "spir": [
+      "拉丁语 spirare“呼吸”。",
+      "inspire 有激励等抽象用法，respiration 是呼吸；conspire 是密谋，现代意义不能按“共同呼吸”直译。",
+      "The speaker inspired the audience."
+    ],
+    "sta": [
+      "拉丁语 stare“站立”，也发展出状态与稳定的意义。",
+      "stable 是稳定的，station 是站点／岗位，status 是状态；stand 是日耳曼语词，语义相关但并非同一拉丁根。",
+      "The signal remained stable."
+    ],
+    "vol": [
+      "拉丁语 velle“意愿”，可见于 volition 等词。",
+      "voluntary 是自愿的；volition 是意志活动；volume 虽形近但词源不同。",
+      "Participation was entirely voluntary."
+    ],
+    "vor": [
+      "拉丁语 vorare“吞食”。",
+      "carnivore 食肉动物、herbivore 食草动物；devour 是狼吞虎咽，与 -vore 的关系要按历史词源理解。",
+      "The species is primarily herbivorous."
+    ],
+    "centr": [
+      "希腊语 kentron 与中心点有关。",
+      "central 是中心的，decentralize 是分散化；cent（百）是另一个词根，不能混同。",
+      "The plan decentralized decision-making."
+    ],
+    "opt": [
+      "希腊语 ops / optikos 与视觉有关。",
+      "optical 涉及光学；optimize 来自拉丁 optimus“最好”，并非相同的 opt- 视觉词根。",
+      "The optical sensor detected the signal."
+    ],
+    "arch": [
+      "希腊语 archē 有“开端、支配”意义，需分别辨认具体词源路径。",
+      "monarchy 是君主政体；archaeology 的 archaeo- 强调古代，不是简单的统治前缀。",
+      "The archaeological site dates to antiquity."
+    ],
+    "lumin": [
+      "拉丁语 lumen / luminis“光”。",
+      "luminous 表发光的；illuminate 表照明／阐明；luminary 可指杰出人物，是意义延伸。",
+      "The source produced a luminous glow."
+    ],
+    "puls": [
+      "拉丁语 pellere / pulsus“驱动、推动”。",
+      "impulse 是冲动／脉冲，compel 是迫使，repel 是排斥；技术和心理义均需依语境。",
+      "The detector recorded a short electrical pulse."
+    ],
+    "peri-": [
+      "希腊语 peri- 表示“周围、环绕”。",
+      "perimeter 是周长，peripheral 是外围的；periphrasis 表示迂回表达，用法不同。",
+      "The analysis focused on peripheral effects."
+    ],
+    "counter-": [
+      "常用于表达相反、对应或反向作用。",
+      "counterargument 是反对论点，counterproductive 指适得其反；counterpart 是对应人或物。",
+      "The policy proved counterproductive."
+    ],
+    "non-": [
+      "现代英语中常用于构成否定或非某类。",
+      "nonlinear 不是线性，nonverbal 不通过言语表达；not 与 non- 在句法上不等价。",
+      "The system exhibits nonlinear behavior."
+    ],
+    "over-": [
+      "通常表达位置上的上方、数量过多或超出限度。",
+      "overestimate 是高估，overlook 有忽视或俯瞰两义；不能一律译作“过度”。",
+      "They initially overestimated the uncertainty."
+    ],
+    "under-": [
+      "可表示在下方、少于或不足。",
+      "underestimate 是低估；undergo 是经历，不是“做得不够”。",
+      "The device underwent additional testing."
+    ],
+    "super-": [
+      "常表示在上方、超越或程度更高。",
+      "supervise 是监督，supernatural 是超自然；superficial 是表面的，其字形与词源更复杂。",
+      "The supervisor reviewed the data."
+    ],
+    "bi-": [
+      "来自拉丁语 bi-，表示“二、双”。",
+      "bilingual 表双语的；bicycle 是两轮车；bio- 的“生命”来自希腊语，不能混同。",
+      "The article is available in a bilingual edition."
+    ],
+    "-ive": [
+      "经拉丁语发展形成形容词，表示倾向或相关性质。",
+      "active、responsive、productive 的语义和配价不同；与 -able 不能机械替换。",
+      "The treatment was effective but not preventive."
+    ],
+    "-al": [
+      "常形成与某事有关的形容词，也可构成名词。",
+      "cultural 与 culture 相关；arrival 则是名词，不能把所有 -al 一律理解为形容词。",
+      "The experiment followed standard procedures."
+    ],
+    "-ic": [
+      "常形成学术及描述性形容词。",
+      "historic（有历史意义）与 historical（与历史有关）并不总可互换。",
+      "This is a historic decision."
+    ],
+    "-ism": [
+      "常表示学说、制度、思潮或行为特征。",
+      "realism、capitalism、optimism 的具体意义差异大；不要把 -ism 简化为带贬义的“主义”。",
+      "The novel is associated with literary realism."
+    ],
+    "-ist": [
+      "常表示某专业从业者、研究者或某主义支持者。",
+      "scientist、artist、pianist、socialist 所代表的身份不同，需结合词根和语境。",
+      "The scientist reviewed the findings."
+    ],
+    "-en": [
+      "可使形容词转动词，表示“使成为”或“变得”。",
+      "widen、shorten、strengthen 有规律，但不是每个形容词都能加 -en。",
+      "The team widened the search."
+    ],
+    "-ward": [
+      "表示方向或朝向，在形容词／副词中均可使用。",
+      "forward、backward、northward 等表达方向；toward(s) 是常用介词，其构词历史另需区分。",
+      "The vessel moved northward."
+    ],
+    "-hood": [
+      "常形成身份、群体或人生阶段的名词。",
+      "childhood 是童年，neighborhood 是街区，likelihood 是可能性；不要机械概括为时间。",
+      "The likelihood of rain increased."
+    ],
+    "-ship": [
+      "常表达身份、关系、技能或某种状态。",
+      "friendship、leadership、scholarship 的具体义需要整体掌握。",
+      "The scholarship supports graduate study."
+    ],
+    "-dom": [
+      "表示状态、领域或集体范围。",
+      "freedom 是自由，kingdom 是王国；并不是所有带 -dom 的词都能直译“领域”。",
+      "The region became an independent kingdom."
+    ],
+    "solv": [
+      "历史词根来自拉丁语 solvere（松开、解除），在 solv- 与 solut- 等形式中出现。",
+      "dissolve 指溶解或解散；resolve 指解决或下定决心；absolve 指免除责任或罪责。solvent 是溶剂，也可形容有偿债能力的；solution 可以指溶液或解决办法。不要把它与表示‘单独’的 solus 混为一谈。",
+      "A solvent dissolves a solute to form a solution."
+    ],
+    "mit": [
+      "源自拉丁语 mittere“送、放出”（词干常作 mit-/miss-）。常用来表达发送、许可、提交与排放等动作。",
+      "transmit 是“跨越发送（传输）”，permit 是“放行（允许）”，submit 是“置于下方递交（提交、屈服）”。注意词干元音和双写 s 的变化。",
+      "The relay station can transmit weather alerts across the entire coast."
+    ],
+    "form": [
+      "源自拉丁语 forma“形状、外形”。核心画面是“塑形与构造”，既可指外在形式，也可引申为规范与转变。",
+      "formal 强调符合规矩的形式，transform 是“跨形态转变”，conform 是“与标准保持同形（遵从）”，inform 则是“在心中塑形（告知）”。",
+      "Digital archives have transformed how historians examine primary sources."
+    ],
+    "therm": [
+      "源自希腊语 thermē“热”。高频出现于物理、气象、建筑与日常保暖器具的构词中。",
+      "thermal 指热的、保暖的，thermometer 把“热”与“测量”结合即温度计，thermodynamics 是热力学。",
+      "Engineers tested the panel for thermal stability under rapid cooling."
+    ],
+    "demo": [
+      "源自希腊语 dēmos“人民、民众”。是政治、社会学与人口统计核心词族的构词基础。",
+      "democracy（人民+统治）指民主制度，demographic 关涉人口结构，epidemic 原指“在民众之中蔓延的（流行病）”。",
+      "Demographic shifts are reshaping school enrollment across the region."
+    ],
+    "bene": [
+      "源自拉丁语 bene“好、善”。作为词素常与正面评价、善意、利益相关，与 mal- 形成鲜明对照。",
+      "benefit 指益处，beneficial 是有益的，benevolent（善+意愿）指仁慈的、乐善好施的。",
+      "Early mentorship proved beneficial to students entering laboratory research."
+    ],
+    "mal": [
+      "源自拉丁语 malus/male“坏、恶、失常”。常给词根赋予“故障、恶意、不当”的否定色彩。",
+      "malfunction 指机械或系统失灵，malpractice 指失职或医疗事故，malevolent（恶+意愿）与 benevolent 正好相反。",
+      "A minor sensor malfunction triggered the backup shutdown sequence."
+    ],
+    "trans": [
+      "源自拉丁语 trans“跨越、穿过、转变”。既表示空间上的横跨，也表示状态或语言的转换。",
+      "transport 是跨地运送，transform 是彻底改变形态，translate 原意为“从一种语言移渡到另一种语言”。",
+      "The committee hopes to translate these lab findings into clinical guidelines."
+    ],
+    "tele": [
+      "源自希腊语 tēle“遥远、远距离”。广泛用于通信、观测与远程传输类词汇。",
+      "telescope（远+看）是望远镜，telegraph（远+写）是电报，telecommunication 指远程通信。",
+      "Modern space telescopes capture faint light from billions of years ago."
+    ],
+    "circ": [
+      "源自拉丁语 circum“环绕、周围”。核心意象是一个闭合圆环或围绕中心的轨迹。",
+      "circumference 指圆周长，circumstance 原指“环绕在旁的条件（境况）”，circumscribe 是“画圈限定范围”。",
+      "Budget constraints circumscribed the scope of the pilot study."
+    ],
+    "multi": [
+      "源自拉丁语 multus“多、众多”。常见于表示多元、多倍或多层结构的复合词。",
+      "multiple 指多重的，multiply 指成倍增加，multitude 表示大量人群或众多事物。",
+      "The report weighs multiple explanations rather than rushing to one cause."
+    ],
+    "omni": [
+      "源自拉丁语 omnis“全部、一切”。多出现在正式、文学或学术语境，表示无所不包。",
+      "omnipotent（全+能）指全能的，omniscient（全+知）常用于文学中的全知视角，omnipresent 指无处不在。",
+      "The novel relies on an omniscient narrator to weave three timelines together."
+    ],
+    "hetero": [
+      "源自希腊语 heteros“不同的、异类的”。常与 homo-（相同）成对出现在科学与社会学词汇中。",
+      "heterogeneous 指由不同成分组成的、异质的，heterodox 指非正统的、异端的。",
+      "The coastal wetlands support a remarkably heterogeneous plant community."
+    ],
+    "homo": [
+      "源自希腊语 homos“相同的、一致的”。注意不要与拉丁语 homo“人”混淆。",
+      "homogeneous 指同质的、成分均一的，homogeneity 指同质性，homonym 指同形或同音异义词。",
+      "Strict quality checks keep the alloy homogeneous from batch to batch."
+    ],
+    "bell": [
+      "源自拉丁语 bellum“战争”。构成的词汇多带冲突、好战或反抗含义，注意与法语源的 belle“美丽”区分。",
+      "belligerent 指好战的、交战的，bellicose 侧重挑衅好斗的语气，rebel（反+战）即反叛。",
+      "The mediator stepped in before the belligerent tone derailed the talks."
+    ],
+    "heli": [
+      "源自希腊语 helios“太阳”。常见于天文、植物学与化学元素命名。",
+      "helium（氦）因最早在太阳光谱中被发现而得名，heliotrope 指趋日植物或向日性。",
+      "Astronomers first detected helium in sunlight before isolating it on Earth."
+    ],
+    "labor": [
+      "源自拉丁语 labor“劳动、费力”。既表示体力与脑力工作，也引申为精心打磨与协同合作。",
+      "collaborate（共同+劳动）指合作，elaborate（向外+精心劳作）作形容词指详尽精密，作动词指详细阐述。",
+      "Three universities collaborated to publish an open-access atlas."
+    ],
+    "patr": [
+      "源自拉丁语与希腊语 pater“父亲、祖先”。延伸出家族、父权、祖国与赞助人等文化语义。",
+      "paternal 指父亲的，patriarch 指族长，patriot 指热爱祖国的人，patron 原指如父般庇护的赞助者。",
+      "Local patrons funded the restoration of the century-old reading room."
+    ],
+    "sacr": [
+      "源自拉丁语 sacer“神圣的”（常作 sacr-/secr-）。核心是“庄严、献出、不可亵渎”。",
+      "sacred 指神圣的，sacrifice 原指“献为圣物（牺牲）”，consecrate 指奉献或祝圣。",
+      "She refused to sacrifice accuracy just to meet an arbitrary headline deadline."
+    ],
+    "solus": [
+      "源自拉丁语 solus“独自、单一”。衍生词常围绕孤独、独奏与隔离展开，注意与 sol“太阳”区分。",
+      "solitary 指独居的，solitude 强调宁静的独处状态，isolate（源自“像孤岛一样独自”）指隔离。",
+      "Long stretches of solitude helped the composer finish the final movement."
+    ],
+    "tact": [
+      "源自拉丁语 tangere / tactus“触摸、接触”（词干作 tact-/tang-/tig-）。由身体接触引申为可感知与分寸感。",
+      "contact 是接触联系，tactile 是触觉的，tangible 指可触及的、实实在在的，tact 指待人接物的圆融分寸。",
+      "The pilot program produced tangible gains in reading comprehension."
+    ],
+    "terr": [
+      "源自拉丁语 terra“土地、大地”。广泛见于地理、地缘政治与生态学术语。",
+      "terrain 指地形地势，territory 指领土或领域，terrestrial 指陆生的、地球上的。",
+      "Surveyors mapped the rugged terrain before laying out the trail."
+    ],
+    "theo": [
+      "源自希腊语 theos“神”。构词集中在宗教、哲学与思想史领域。",
+      "theology（神+学说）指神学，theism 指有神论，atheism 加否定前缀 a- 表示无神论。",
+      "Her seminar compares medieval theology with early scientific reasoning."
+    ],
+    "vert": [
+      "源自拉丁语 vertere / versus“转、转向”（词干作 vert-/vers-）。是最具生产力的拉丁词根之一。",
+      "convert 是转变转换，reverse 是反向逆转，diverse（分开+转）指多样的，version 原指转述或译本。",
+      "The city converted an abandoned rail line into a shaded greenway."
+    ],
+    "zool": [
+      "源自希腊语 zoion“动物、生物”。常见于动物学及相关生命科学词汇。",
+      "zoology（动物+学科）指动物学，zoological 是动物学的，日常词 zoo 正是 zoological garden 的缩略。",
+      "The zoological survey documented twelve previously unrecorded frog species."
+    ],
+    "neur": [
+      "源自希腊语 neuron“神经”。是神经科学与医学心理领域的核心词根。",
+      "neuron 指神经元，neurology 指神经病学，neurotic 指神经质的、过度焦虑的。",
+      "Recent imaging reveals how neurons strengthen pathways during sleep."
+    ],
+    "derm": [
+      "源自希腊语 derma“皮肤、表皮”。多见于医学、生物与护肤相关专业词。",
+      "dermatologist 指皮肤科医生，epidermis（在……之上+皮肤）指表皮，hypodermic（在……之下+皮肤）指皮下的。",
+      "The botanist examined the leaf epidermis under a high-power lens."
+    ],
+    "lith": [
+      "源自希腊语 lithos“石头、岩石”。常见于地质学、考古学与印刷史术语。",
+      "lithosphere 指地球岩石圈，neolithic（新+石）指新石器时代，monolith 指独石柱或庞大单一结构。",
+      "Neolithic settlements along the river relied on polished stone tools."
+    ],
+    "therap": [
+      "源自希腊语 therapeia“照料、治疗”。衍生词均与医疗康复或舒缓疗愈相关。",
+      "therapy 指疗法，therapist 指治疗师，therapeutic 指有疗效的、令人身心舒缓的。",
+      "Many patients find regular swimming both strengthening and therapeutic."
+    ],
+    "veni": [
+      "源自拉丁语 venire“来、到来”（词干作 ven-/vent-）。常与方向前缀结合表达聚会、介入与发明。",
+      "convene（共同+来）指召集开会，intervene（在中间+来）指介入干预，advent 指重要事物的到来，convention 指惯例或大会。",
+      "The panel will convene next month to review the updated safety standard."
+    ],
+    "temp": [
+      "源自拉丁语 tempus“时间、时节”。衍生词多表达时间性、当代或即兴，注意与 temper“调和”区分。",
+      "temporary 指暂时的，contemporary（共同+时间）指当代的或同时代的，extemporize 指即兴发挥。",
+      "Contemporary historians rely heavily on digitized municipal records."
+    ],
+    "de-": [
+      "拉丁语前缀，核心意象是“向下、离开、剥离或反转”。常把原动作反向化或彻底移除。",
+      "decode 是把编码还原（解码），deforest 是砍伐森林，decompose 是分解，deactivate 是停用。",
+      "Soil microbes slowly decompose fallen leaves into rich organic matter."
+    ],
+    "post-": [
+      "拉丁语前缀，表示“在……之后”。用于时间先后或顺延安排，与 pre- 正好相对。",
+      "postpone（往后+放）指推迟，postwar 指战后的，postgraduate 指研究生阶段的，postscript（PS）指附言。",
+      "Organizers decided to postpone the outdoor concert until the wind subsided."
+    ],
+    "pro-": [
+      "拉丁语前缀，核心是“向前、公开、支持或代理”。在高频学术词中出现率极高。",
+      "progress（向前+走）指进步，promote（向前+推动）指促进或晋升，project（向前+投掷）指规划或投射。",
+      "Clear writing standards help promote trust between researchers and readers."
+    ],
+    "retro-": [
+      "拉丁语前缀，意为“向后、回溯、倒退”。常用于时间回顾或逆向变化。",
+      "retrospective（向后+看）指回顾性的，retroactive 指有追溯效力的，retrograde 指倒退的、逆行的。",
+      "The museum opened a retrospective tracing forty years of architectural photography."
+    ],
+    "extra-": [
+      "拉丁语前缀，意为“在……之外、超出常规”。既有“格外出色”的褒义，也有“不相干”的中性义。",
+      "extraordinary（超出+寻常）指非凡的，extrapolate 指由已知向外推算，extraneous 指无关的、外来的。",
+      "Edit out extraneous adjectives so the core argument stands clearly."
+    ],
+    "semi-": [
+      "拉丁语前缀，意为“一半、部分、半程”。与希腊语源的 hemi-（如 hemisphere）意义对应。",
+      "semicircle 指半圆，semifinal 指半决赛，semiconductor 指导电性介于导体与绝缘体之间的半导体。",
+      "Advances in semiconductor fabrication dramatically lowered power consumption."
+    ],
+    "tri-": [
+      "拉丁语与希腊语前缀，意为“三、三重”。广泛用于几何、文学与周期命名。",
+      "triangle 指三角形，trilogy 指三部曲，trinity 指三位一体或三元组合。",
+      "The author spent nearly a decade completing the historical trilogy."
+    ],
+    "quadri-": [
+      "拉丁语前缀，意为“四、四倍”（亦作 quadr-/quadru-）。常用于几何、生物与建筑词汇。",
+      "quadrilateral 指四边形，quadruped（四+足）指四足动物，quadruple 指翻两番（变为四倍）。",
+      "Fossil tracks revealed how the massive quadruped distributed its weight."
+    ],
+    "em-": [
+      "源自法语/拉丁语 en-/em-（在 b、p、m 前作 em-），意为“使成为、赋予、置入”。常把名词或形容词转化为动词。",
+      "enable 是“使能够”，empower 是“赋予力量”，enrich 是“使丰富”，encourage 是“注入勇气”。",
+      "Open data standards empower smaller labs to verify published models."
+    ],
+    "pan-": [
+      "源自希腊语 pan“全部、泛、一切”。常见于全球性、全景或万用概念的构词。",
+      "panorama（全+视野）指全景，pandemic（全+人群）指大流行病，panacea 指宣称包治百病的万能药。",
+      "No single study technique is a panacea; steady recall matters most."
+    ],
+    "para-": [
+      "源自希腊语 para“在旁边、平行、超出或近似”。语义灵活，需结合词根细辨。",
+      "parallel 指平行的，paradox（超出+常理）指悖论，paraphrase（在旁+表述）指用自己的话转述，parasite 原指“在旁蹭饭者（寄生生物）”。",
+      "A strong summary paraphrases the source rather than copying sentences verbatim."
+    ],
+    "neo-": [
+      "源自希腊语 neos“新的、复兴的”。常用于学术流派、历史分期与新造词。",
+      "neologism（新+词语）指新词，neoclassical 指新古典主义的，neophyte 指初学者、新手。",
+      "Digital culture introduces dozens of neologisms into everyday speech each year."
+    ],
+    "an-": [
+      "源自希腊语否定前缀 a-/an-（元音或 h 前常作 an-），意为“无、缺乏、非”。",
+      "anarchy（无+统治）指无政府状态，anonymous（无+名字）指匿名的，anaerobic 指厌氧的。",
+      "The journal uses anonymous peer review to reduce institutional bias."
+    ],
+    "-ible": [
+      "拉丁语形容词后缀 -ibilis（与 -able 同源），意为“能够被……的、具有……性质的”。",
+      "flexible 指柔韧灵活的，accessible 指可进入/易懂的，credible 指可信的，tangible 指可感知的。",
+      "Clear diagrams make complex statistical methods far more accessible."
+    ],
+    "-er": [
+      "日耳曼语源名词后缀，最常表示“从事该动作的人或执行功能的工具”，也用于构成形容词比较级。",
+      "teacher、writer、researcher 指人，scanner、printer 指设备；理解动词词干即可迅速推断词义。",
+      "Every researcher in the group maintains a shared replication log."
+    ],
+    "-or": [
+      "拉丁语源名词后缀，与 -er 类似，常接在拉丁词干后表示“行为者、职业或装置”。",
+      "editor、director、translator、inventor 均由拉丁源动词派生，拼写上需与 -er 区分记忆。",
+      "The translator preserved the understated humor of the original essays."
+    ],
+    "-ous": [
+      "拉丁语形容词后缀 -osus，核心含义是“充满……的、具有……特质的”。",
+      "curious、generous、ambitious、mysterious 均借此构成形容词，常与名词词尾 -ity / -y 对应。",
+      "She remained curious enough to question assumptions others took for granted."
+    ],
+    "-meter": [
+      "源自希腊语 metron“测量、尺度”。作为后缀多指测量仪器，或诗歌中的韵律格律。",
+      "thermometer 测温度，barometer 测气压（也比喻风向标），diameter 指直径，perimeter 指周长。",
+      "Hiring trends often serve as an early barometer of regional economic confidence."
+    ],
+    "-cracy": [
+      "源自希腊语 kratia“统治、权力”。与不同前缀结合即可准确识别政体或管理体系类型。",
+      "democracy 是民主制，bureaucracy 是官僚体制，autocracy 是独裁制，meritocracy 是精英任人唯贤制。",
+      "Streamlined digital forms cut weeks out of routine municipal bureaucracy."
+    ],
+    "-cide": [
+      "源自拉丁语 caedere“砍、杀”。既可指“杀害某种对象的行为”，也可指“杀灭药剂”。",
+      "homicide 指杀人，suicide 指自杀，pesticide 指杀虫剂，herbicide 指除草剂。",
+      "Integrated pest management helps farms reduce their reliance on chemical pesticides."
+    ],
+    "-ary": [
+      "拉丁语后缀 -arius，作形容词表示“与……相关的”，作名词常指“处所、集合或人员”。",
+      "revolutionary、imaginary、honorary 作形容词；dictionary（词语汇集）、library、secretary 作名词。",
+      "The committee awarded an honorary degree for her work on literacy."
+    ],
+    "-ent": [
+      "拉丁语现在分词后缀 -ens/-entem，作形容词表示“处于某状态的”，作名词常指“执行者”。",
+      "persistent、consistent、efficient、competent 为高频形容词，常对应 -ence 名词形式。",
+      "Consistent daily review outperforms occasional marathon cramming sessions."
+    ],
+    "-ant": [
+      "拉丁语现在分词后缀 -ans/-antem，与 -ent 功能平行，常对应 -ance 名词。",
+      "dominant、significant、resistant 作形容词；participant、assistant、consultant 作表示人的名词。",
+      "Each participant completed a brief comprehension check after reading."
+    ],
+    "-esque": [
+      "经由法语借入的形容词后缀，意为“具有……风格的、宛如……般的”。常带画面感或艺术联想。",
+      "picturesque 指如画般的，grotesque 指怪诞离奇的，arabesque 指藤蔓花纹风格的。",
+      "Narrow stone bridges give the riverside village a picturesque charm."
+    ],
+    "onym": [
+      "源自希腊语 onoma/onyma“名字、名称”。几乎全部围绕词义关系与署名方式构词。",
+      "synonym（同+名）指近义词，antonym（反+名）指反义词，pseudonym 指笔名，anonymous 指匿名的。",
+      "Knowing a synonym is only half the task; register determines when it fits."
+    ],
+    "thes": [
+      "源自希腊语 thesis“放置、提出、主张”。是学术论证与逻辑推理的核心词根。",
+      "thesis 指论点/论文，antithesis 指对立面，hypothesis（在下方+放置）指假设，synthesis（共同+放置）指综合。",
+      "A strong literature review offers a synthesis rather than a list of summaries."
+    ],
+    "phob": [
+      "源自希腊语 phobos“恐惧、排斥”。常见于心理学恐惧症与化学/生物学的排斥特性。",
+      "phobia 指恐惧症，acrophobia 指恐高症，xenophobia 指排外情绪，hydrophobic 指疏水的。",
+      "The waterproof coating relies on a microscopic hydrophobic texture."
+    ],
+    "anim": [
+      "源自拉丁语 anima“气息、生命”与 animus“心智、精神”。衍生词覆盖生气、宽宏与意见一致。",
+      "animate 是赋予生气，unanimous（一+心）指全体一致的，magnanimous（大+心）指宽宏大量的，animosity 指敌意。",
+      "The jury reached a unanimous decision after reviewing the timeline."
+    ],
+    "eu-": [
+      "源自希腊语 eu“好、善、悦耳”。多出现在较文雅的书面或学术词汇中，与 dys-/caco- 相对。",
+      "euphemism（好+说）指委婉语，euphoria 指强烈愉悦感，eulogy 指颂词、悼词。",
+      "Corporate announcements often use euphemisms like “restructuring” for layoffs."
+    ],
+    "ambi-": [
+      "源自拉丁语 ambi“两边、双向、环绕”。强调同时指向两个方向，常引申为模棱两可或矛盾。",
+      "ambiguous（双向+行走）指含糊多义的，ambivalent（双向+价值）指情感矛盾的，ambidextrous 指双手灵巧的。",
+      "Vague phrasing left the contract clause dangerously ambiguous."
+    ],
+    "phem": [
+      "源自希腊语 phēmē“言语、言谈”。虽然词族不大，但每个成员都是高级阅读高频词。",
+      "euphemism（美化言辞）指委婉表达，blasphemy 原指“恶语冒犯”，指亵渎言论。",
+      "Writers choose euphemisms carefully so politeness does not obscure the truth."
+    ],
+    "archae": [
+      "源自希腊语 archaios“古老的、原初的”。用于指代古代遗存、古旧语体与早期生命。",
+      "archaeology（古老+学说）指考古学，archaic 指古旧的、现已罕用的表达或器物。",
+      "Some legal contracts still preserve archaic wording from centuries ago."
+    ],
+    "nom": [
+      "源自希腊语 nomos“法则、规范、管理”（词干常作 nom-/nomy）。与拉丁语 nomen“名字”不同源。",
+      "autonomy（自我+法则）指自主权，astronomy（星辰+规律）指天文学，economy 原指“家庭管理法则”。",
+      "Greater scheduling autonomy helped teachers tailor lessons to their classes."
+    ]
+  },
+  "morphCases": {
+    "inspect": {
+      "segments": "in- · 向内 + specere · 看",
+      "origin": "来自拉丁语 inspicere，原义是向里面看、仔细查看。",
+      "note": "inspect 常用于仔细检查状态或质量；respect 虽同源，但现代词义已经转向尊重。"
+    },
+    "retrospect": {
+      "segments": "retro- · 向后 + spect- · 看",
+      "origin": "来自拉丁语 retrospicere，意为向后看。",
+      "note": "in retrospect 是“事后回顾”，不等于预测未来的 prospect。"
+    },
+    "prospect": {
+      "segments": "pro- · 向前 + spect- · 看",
+      "origin": "拉丁语 prospicere 意为向前看，引申为前景、预期。",
+      "note": "prospective 指预期的、未来可能成为的。"
+    },
+    "predict": {
+      "segments": "pre- · 事先 + dict- · 说",
+      "origin": "来自拉丁语 praedicere，即提前说出。",
+      "note": "predict 是预测结果；forecast 更常见于天气、经济等趋势。"
+    },
+    "contradict": {
+      "segments": "contra- · 相反 + dict- · 说",
+      "origin": "拉丁语 contradicere 指反对或说相反的话。",
+      "note": "contradiction 是相互矛盾；不能与 contrast（对比）混同。"
+    },
+    "dictionary": {
+      "segments": "dict- · 说、词语 + -ary · 相关事物",
+      "origin": "词源经晚期拉丁语 dictionarium 与词语和言语相关。",
+      "note": "diction 指措辞或发音，dictionary 是词典。"
+    },
+    "transport": {
+      "segments": "trans- · 横越 + port- · 搬运",
+      "origin": "来自拉丁语 transportare，意为运送到另一边。",
+      "note": "transport 强调运输，transmit 强调传递（信号或信息）。"
+    },
+    "portable": {
+      "segments": "port- · 携带 + -able · 可以",
+      "origin": "拉丁语 portare 是携带；后缀 -able 形成“可……的”形容词。",
+      "note": "portable 与 import、export 共享 port 家族。"
+    },
+    "import": {
+      "segments": "im-/in- · 向内 + port- · 搬运",
+      "origin": "拉丁语 importare 表示带入。",
+      "note": "export 是输出；import 也可引申为重要性（import），但语法与意义不同。"
+    },
+    "export": {
+      "segments": "ex- · 向外 + port- · 搬运",
+      "origin": "拉丁语 exportare 指向外运送。",
+      "note": "import/export 是方向相反的一组贸易用语。"
+    },
+    "manuscript": {
+      "segments": "manu- · 手 + script- · 写",
+      "origin": "源自拉丁语 manu scriptus，意为手写的。",
+      "note": "manuscript 是手稿；script 是剧本或脚本，字根同源。"
+    },
+    "inscribe": {
+      "segments": "in- · 在上面 + scrib- · 写",
+      "origin": "拉丁语 inscribere 是写在某物上。",
+      "note": "inscription 是刻文；describe 指描述，不是同样的行为。"
+    },
+    "subscribe": {
+      "segments": "sub- · 在下方 + scrib- · 写",
+      "origin": "拉丁语 subscribere 指在下方签名，后产生订阅等意义。",
+      "note": "subscribe to a journal 不再要求真的亲笔签名。"
+    },
+    "introduce": {
+      "segments": "intro- · 向内 + duc- · 引导",
+      "origin": "来自拉丁语 introducere，即引入。",
+      "note": "introduce a person 和 introduce a method 分别是介绍人与引入方法。"
+    },
+    "conduct": {
+      "segments": "con- · 共同 + duc- · 引领",
+      "origin": "拉丁语 conducere 原指集合、带领；进入英语后发展出行为、指挥、传导等意义。",
+      "note": "conduct an experiment 是主持或实施实验。"
+    },
+    "reduce": {
+      "segments": "re- · 往回 + duc- · 引导",
+      "origin": "来自拉丁语 reducere，意为带回，后来有降低、缩减之义。",
+      "note": "reduce 是减少；deduce 是从前提推导。"
+    },
+    "reject": {
+      "segments": "re- · 向回 + ject- · 投掷",
+      "origin": "来自拉丁语 reicere，原义扔回。",
+      "note": "reject a proposal 表示拒绝方案。"
+    },
+    "inject": {
+      "segments": "in- · 向内 + ject- · 投掷",
+      "origin": "来自拉丁语 inicere，指抛入。",
+      "note": "inject 可指注入药物，也可指引入观点或流动性。"
+    },
+    "project": {
+      "segments": "pro- · 向前 + ject- · 投掷",
+      "origin": "来自拉丁语 proicere，意为投向前方。",
+      "note": "project 可以是名词“项目”，也可指投射、预测。"
+    },
+    "transmit": {
+      "segments": "trans- · 跨过 + mit- · 送出",
+      "origin": "拉丁语 transmittere 指送过、传过去。",
+      "note": "transmission、emit、submit 与 mit-/miss- 同源。"
+    },
+    "permission": {
+      "segments": "per- · 通过 + miss- · 发送",
+      "origin": "与 permit 同源，来自拉丁语 permittere。",
+      "note": "permit 是允许；permission 是允许、许可。"
+    },
+    "credible": {
+      "segments": "cred- · 相信 + -ible · 可以",
+      "origin": "credere 是相信；credible 指有理由相信的。",
+      "note": "credulous 则是“轻信的”，两者不能互换。"
+    },
+    "incredible": {
+      "segments": "in- · 不 + cred- · 相信 + -ible",
+      "origin": "字面上是难以置信的，日常常用于赞叹。",
+      "note": "incredible 可以表示难以置信或令人惊叹，语境决定褒贬。"
+    },
+    "revoke": {
+      "segments": "re- · 回 + voc- · 呼叫",
+      "origin": "拉丁语 revocare 意为叫回，后引申为撤销。",
+      "note": "revoke a license 是撤销许可；evoke 是唤起情感或回忆。"
+    },
+    "vocabulary": {
+      "segments": "voc- · 发声、词语 + -ary",
+      "origin": "与拉丁语 vocabulum“词、名称”有关。",
+      "note": "vocal（声音的）、vocation（职业召唤）同属发声家族。"
+    },
+    "attract": {
+      "segments": "ad-/at- · 朝向 + tract- · 拉",
+      "origin": "拉丁语 attrahere 原义拉向自己。",
+      "note": "attraction 是吸引力；retract 是收回。"
+    },
+    "extract": {
+      "segments": "ex- · 向外 + tract- · 拉",
+      "origin": "来自拉丁语 extrahere，意为拉出。",
+      "note": "extract a sample 可以是提取样品；extract a passage 是摘录。"
+    },
+    "retract": {
+      "segments": "re- · 向后 + tract- · 拉",
+      "origin": "拉丁语 retractare 的相关形式有拉回的概念。",
+      "note": "retract a claim 是撤回声明。"
+    },
+    "construct": {
+      "segments": "con- · 一起 + struct- · 建造",
+      "origin": "拉丁语 construere 是堆砌、建造。",
+      "note": "construct 指建造；reconstruct 指重建。"
+    },
+    "obstruct": {
+      "segments": "ob- · 对着、阻拦 + struct- · 建造",
+      "origin": "源自拉丁语 obstruere，意为筑起障碍。",
+      "note": "obstruction 是阻碍，instruction 不是同义词。"
+    },
+    "transform": {
+      "segments": "trans- · 越过、改变 + form · 形状",
+      "origin": "拉丁语 transformare 指改变形态。",
+      "note": "transform 常表示显著改变；modify 多为局部调整。"
+    },
+    "invisible": {
+      "segments": "in- · 不 + vis- · 看见 + -ible",
+      "origin": "来自拉丁语 invisibilis，意为不可见的。",
+      "note": "in- 这里表示否定，但在 inject 中表示“向内”。"
+    },
+    "revise": {
+      "segments": "re- · 再次 + vis- · 看",
+      "origin": "来自拉丁语 revisere，与重新查看有关。",
+      "note": "revise 可以指修改文本，也可指复习（英式英语）。"
+    },
+    "biology": {
+      "segments": "bio- · 生命 + -logy · 研究",
+      "origin": "由希腊语 bios（生命）与 -logia（研究）形成。",
+      "note": "bio- 是生物相关构词成分，不意味着所有 b-i-o 拼写都同源。"
+    },
+    "biography": {
+      "segments": "bio- · 生命 + -graphy · 记录",
+      "origin": "希腊词根组合，指对一个人的生命经历的书写。",
+      "note": "autobiography 加入 auto-，表示自传。"
+    },
+    "geography": {
+      "segments": "geo- · 地球 + -graphy · 描述",
+      "origin": "源于希腊语 gē（地）及 graphein（书写）。",
+      "note": "geology 研究地球，geography 偏空间与地表分布。"
+    },
+    "chronology": {
+      "segments": "chron- · 时间 + -logy · 研究",
+      "origin": "源自希腊语 chronos（时间），表示按时间顺序组织事件。",
+      "note": "chronological order 是按年代顺序，非逻辑因果顺序。"
+    },
+    "synchronize": {
+      "segments": "syn- · 一起 + chron- · 时间 + -ize",
+      "origin": "由希腊词根构成，表示使同一时间发生。",
+      "note": "synchronization 是同步；anachronism 是时代错置。"
+    },
+    "telephone": {
+      "segments": "tele- · 远 + phon- · 声音",
+      "origin": "由希腊词根组合，字面上是远距离的声音。",
+      "note": "telephone 与 microphone、phonetics 共享 phon- 家族。"
+    },
+    "microphone": {
+      "segments": "micro- · 小 + phon- · 声音",
+      "origin": "组合词原指将微弱声音转为可感知信号的装置。",
+      "note": "micro- 指微小，并不意味着声音一定很小。"
+    },
+    "anthropology": {
+      "segments": "anthrop- · 人类 + -logy · 研究",
+      "origin": "经希腊语 anthrōpos（人）与 -logia（研究）构成。",
+      "note": "是研究人类及其文化、社会、生物发展的学科。"
+    },
+    "thermometer": {
+      "segments": "thermo- · 热 + -meter · 测量",
+      "origin": "由希腊语 thermos（热）与 metron（度量）构成。",
+      "note": "thermometer 测温；barometer 测气压。"
+    },
+    "democracy": {
+      "segments": "demo- · 人民 + -cracy · 统治",
+      "origin": "希腊语 dēmos 指人民，kratos 表示力量或统治。",
+      "note": "democratic 是形容词；demography 是人口统计。"
+    },
+    "sympathy": {
+      "segments": "sym-/syn- · 共同 + path- · 感受",
+      "origin": "希腊语 sympatheia 原指共同感受。",
+      "note": "empathy 通常强调设身处地理解感受，两者用法不同。"
+    },
+    "apathy": {
+      "segments": "a- · 没有 + path- · 感受",
+      "origin": "源自希腊语 apatheia，现代指漠不关心、缺乏兴趣。",
+      "note": "apathy 与 antipathy（反感）意义不同。"
+    },
+    "philosophy": {
+      "segments": "philo- · 爱 + sophia · 智慧",
+      "origin": "由希腊语 philo-（喜爱）与 sophia（智慧）构成。",
+      "note": "philanthropy 则是 philo-（爱）与 anthrop-（人）。"
+    },
+    "submarine": {
+      "segments": "sub- · 下 + marine · 海",
+      "origin": "sub- 与表示海的 marine 结合，指海底的或潜艇。",
+      "note": "subterranean 以 terr-（地）表示地下。"
+    },
+    "interconnect": {
+      "segments": "inter- · 相互、之间 + connect · 连接",
+      "origin": "前缀 inter- 表示互相或在两者之间。",
+      "note": "interconnect 强调相互连接，不只是 connect 的拼写变体。"
+    },
+    "autonomy": {
+      "segments": "auto- · 自我 + -nomy · 法则",
+      "origin": "来自希腊语 autos（自己）与 nomos（法律、规则）。",
+      "note": "强调自己治理或作决定；automate 则指自动化。"
+    },
+    "autobiography": {
+      "segments": "auto- · 自己 + bio- · 生命 + -graphy",
+      "origin": "字面是记录自己的生命经历。",
+      "note": "biography 写他人传记；autobiography 是自传。"
+    },
+    "audible": {
+      "segments": "aud- · 听 + -ible · 能够",
+      "origin": "来自拉丁语 audibilis，即可以听见的。",
+      "note": "auditory 指听觉的；audience 原本与听有关。"
+    },
+    "manufacture": {
+      "segments": "manu- · 手 + fact- · 制作",
+      "origin": "拉丁语 manu factus 原指手工制作。",
+      "note": "现代 manufacture 指制造，不一定是手工。"
+    },
+    "rupture": {
+      "segments": "rupt- · 破裂 + -ure · 状态、结果",
+      "origin": "来自拉丁语 rumpere（打破）。",
+      "note": "rupture 与 erupt、disrupt、interrupt 属于同源词族。"
+    },
+    "inflammable": {
+      "segments": "in- · 使……进入状态 + flamm- · 火焰",
+      "origin": "源自拉丁语 inflammare，意为点燃；这里的 in- 不是否定前缀。",
+      "note": "inflammable 与 flammable 都表示容易燃烧，并非相反。"
+    },
+    "invaluable": {
+      "segments": "in- · 不 + valu- · 价值 + -able",
+      "origin": "从字面上指“无法估价的”，现代通常形容极为宝贵。",
+      "note": "invaluable 不是“没有价值”；valueless 才是无价值的。"
+    },
+    "circumspect": {
+      "segments": "circum- · 周围 + specere · 看",
+      "origin": "来自拉丁语 circumspectus，原义是向四周仔细观察。",
+      "note": "语义引申为“谨慎考虑周围风险”；与 inspect 有同源部分。"
+    },
+    "philanthropy": {
+      "segments": "phil- · 喜爱 + anthrōpos · 人",
+      "origin": "经希腊语 philanthrōpia，原义为爱人类。",
+      "note": "现代 philanthropy 常指公益慈善。"
+    },
+    "misanthrope": {
+      "segments": "mis- · 厌恶 + anthrop- · 人",
+      "origin": "希腊语 misanthrōpos，意为厌恶人类的人。",
+      "note": "与 philanthropy 在“人”的词根上有关，态度相反。"
+    },
+    "geology": {
+      "segments": "geo- · 地球 + -logy · 研究",
+      "origin": "希腊语 gē（土地、地球）与 -logia（论述、研究）构成。",
+      "note": "与 geography（地理描述）关注点有所不同。"
+    },
+    "anachronism": {
+      "segments": "ana- · 错置／向后 + chron- · 时间",
+      "origin": "源自希腊语含时间位置错误之意的构词。",
+      "note": "指时代错置，不仅是“过时”。"
+    },
+    "microscope": {
+      "segments": "micro- · 小 + -scope · 看",
+      "origin": "由希腊语 mikros（小）和 skopein（观察）构成。",
+      "note": "与 telescope 在观察仪器的构词上形成对照。"
+    },
+    "telescope": {
+      "segments": "tele- · 远 + -scope · 看",
+      "origin": "由希腊语 tēle（远）和 skopein（观察）构成。",
+      "note": "tele- 还见于 telephone、television。"
+    },
+    "euphemism": {
+      "segments": "eu- · 好、委婉 + phem- · 说话",
+      "origin": "来自希腊语 euphēmismos，原义与说吉利话有关。",
+      "note": "euphemism 是委婉语，不必是谎言。"
+    },
+    "cacophony": {
+      "segments": "caco- · 难听、坏 + -phony · 声音",
+      "origin": "由希腊语 kakos（坏）和 phōnē（声音）形成。",
+      "note": "与 euphony（悦耳）语义相反。"
+    },
+    "euphony": {
+      "segments": "eu- · 好 + -phony · 声音",
+      "origin": "希腊语 eu（好）和 phōnē（声音）的结合。",
+      "note": "指悦耳的声音或语言音韵。"
+    },
+    "synonym": {
+      "segments": "syn- · 一起 + -onym · 名称",
+      "origin": "由希腊语 syn（共同）与 onyma（名字）组成。",
+      "note": "同义词并不保证所有语境可互换。"
+    },
+    "antonym": {
+      "segments": "anti- · 相反 + -onym · 名称",
+      "origin": "anti-（相反）与 -onym（名字）构成。",
+      "note": "反义关系通常依赖具体义项。"
+    },
+    "pseudonym": {
+      "segments": "pseudo- · 假 + -onym · 名称",
+      "origin": "由希腊语 pseudēs（假的）与 onyma（名字）构成。",
+      "note": "pseudonym 是笔名、化名，不一定意味着欺诈。"
+    },
+    "homonym": {
+      "segments": "homo- · 相同 + -onym · 名称",
+      "origin": "由希腊语 homos（相同）与 onyma（名字）构成。",
+      "note": "同形／同音词与同义词是不同概念。"
+    },
+    "ambivalent": {
+      "segments": "ambi- · 两边 + valent- · 强、有力量",
+      "origin": "来自拉丁语 ambi-（两边）与 valentia（力量、价值）相关构词。",
+      "note": "指对同一事物同时具有相反的感受，不等于漠不关心。"
+    },
+    "magnanimous": {
+      "segments": "magn- · 大 + anim- · 心灵",
+      "origin": "来自拉丁语 magnus（大）与 animus（心灵、精神）。",
+      "note": "现代常指宽宏大量，而非身体巨大。"
+    },
+    "unanimous": {
+      "segments": "uni- · 一 + anim- · 心意",
+      "origin": "来自拉丁语 ūnus（一）与 animus（心意）。",
+      "note": "unanimous decision 是全体一致通过的决定。"
+    },
+    "monologue": {
+      "segments": "mono- · 单独 + -logue · 说话",
+      "origin": "来自希腊语 monos（单一）与 logos（言说）。",
+      "note": "dialogue 是对话，与 monologue 对照。"
+    },
+    "dialogue": {
+      "segments": "dia- · 通过、彼此 + -logue · 言说",
+      "origin": "源自希腊语 dialogos，指通过交谈展开意义。",
+      "note": "dia- 不是 di-（二）的同义词；dialogue 不限于两人。"
+    },
+    "heterogeneous": {
+      "segments": "hetero- · 不同 + -gen- · 种类",
+      "origin": "来自希腊语 heteros（不同）与 genos（种类、血统）。",
+      "note": "与 homogeneous（同质的）相对，常用于统计与材料科学。"
+    },
+    "homogeneous": {
+      "segments": "homo- · 相同 + -gen- · 种类",
+      "origin": "由希腊语 homos（相同）与 genos（种类）构成。",
+      "note": "不表示“没有任何差别”，而是某种性质上相对均一。"
+    },
+    "hypothesis": {
+      "segments": "hypo- · 在下 + thesis · 放置、命题",
+      "origin": "经希腊语 hypothesis，原义与置于其下的基础或前提有关。",
+      "note": "现代科学语境指可以检验的解释性设想。"
+    },
+    "synthesis": {
+      "segments": "syn- · 一起 + thesis · 放置",
+      "origin": "源自希腊语 synthesis，意为放在一起、组合。",
+      "note": "analysis 强调拆解；synthesis 强调整合。"
+    },
+    "antithesis": {
+      "segments": "anti- · 反对 + thesis · 命题",
+      "origin": "源自希腊语 antithesis，表示对置、反题。",
+      "note": "在修辞中还可指对照的句式结构。"
+    },
+    "photosynthesis": {
+      "segments": "photo- · 光 + synthesis · 合成",
+      "origin": "photo- 源自希腊语 phōs（光），与 synthesis（组合）构成。",
+      "note": "植物利用光能合成有机物的过程，别和 photography 混同。"
+    },
+    "obviate": {
+      "segments": "ob- · 在前／阻挡 + via · 道路",
+      "origin": "拉丁语 obviāre 指拦在路上、预先应对，后形成“使问题不再必要”的含义。",
+      "note": "obviate the need for 是重要搭配，不等于简单 avoid。"
+    },
+    "pathology": {
+      "segments": "path- · 疾病、痛苦 + -logy · 研究",
+      "origin": "源自希腊语 pathos（遭受、疾病）与 -logia（研究）。",
+      "note": "医学中指病理学；pathological 在别的语境也有引申义。"
+    },
+    "psychology": {
+      "segments": "psych- · 心智、灵魂 + -logy · 研究",
+      "origin": "源自希腊语 psychē（心灵）与 -logia（研究）。",
+      "note": "psychological 强调心理，physiological 强调生理。"
+    },
+    "converge": {
+      "segments": "con- · 一起 + vergere · 倾斜、转向",
+      "origin": "来自拉丁语 convergere，原义是倾向同一点。",
+      "note": "既可指路线汇聚，也可指意见、结果趋于一致。"
+    },
+    "diverge": {
+      "segments": "di- · 分开 + vergere · 转向",
+      "origin": "来自拉丁语 divergere，意为向不同方向分开。",
+      "note": "是 converge 的常见反义词；统计中可指估计不再收敛。"
+    },
+    "adhere": {
+      "segments": "ad- · 向着 + haerere · 黏附",
+      "origin": "源自拉丁语 adhaerere，意为贴在、附着于。",
+      "note": "adhere to 也表示遵守规则、坚持原则。"
+    },
+    "coherent": {
+      "segments": "co- · 一起 + haerere · 贴合",
+      "origin": "来自拉丁语 cohaerere，原义为粘合、结合在一起。",
+      "note": "现代可指论证逻辑连贯；与 cohesive 有关联但不完全同义。"
+    },
+    "inherent": {
+      "segments": "in- · 内在 + haerere · 附着",
+      "origin": "经拉丁语 inhaerere，原义指内在附着。",
+      "note": "inherent in 表示某性质为事物固有，而非外加。"
+    },
+    "include": {
+      "segments": "in- · 在内 + claudere · 关闭",
+      "origin": "源自拉丁语 includere，原义是关在里面。",
+      "note": "包括某项内容，注意 include 不保证清单穷尽。"
+    },
+    "exclude": {
+      "segments": "ex- · 向外 + claudere · 关闭",
+      "origin": "来自拉丁语 excludere，原义为把某物关在外面。",
+      "note": "exclude from 是“排除在……之外”。"
+    },
+    "conclude": {
+      "segments": "con- · 完全 + claudere · 关闭",
+      "origin": "经拉丁语 concludere，意为关闭、结束、作出结论。",
+      "note": "conclude that 表示得出结论；与 summary（总结）不完全相同。"
+    },
+    "preclude": {
+      "segments": "pre- · 预先 + claudere · 关闭",
+      "origin": "来自拉丁语 praecludere，表示预先堵住、阻止。",
+      "note": "preclude doing/from doing 需按句法辨析；语义比 hinder 强。"
+    },
+    "diffuse": {
+      "segments": "dis- · 分开 + fundere · 倾倒",
+      "origin": "源自拉丁语 diffundere，意为向各处倾倒、散布。",
+      "note": "既可指扩散，也可形容文字或光线不集中。"
+    },
+    "profuse": {
+      "segments": "pro- · 向前 + fundere · 倾倒",
+      "origin": "源自拉丁语 profusus（倾泻出来的）。",
+      "note": "profuse praise / apologies 指大量甚至过度的赞美或道歉。"
+    },
+    "suffuse": {
+      "segments": "sub- · 从下 + fundere · 倾倒",
+      "origin": "源于拉丁语 suffundere，意为从下面倾倒、遍布。",
+      "note": "常见 be suffused with light/color/feeling。"
+    },
+    "invert": {
+      "segments": "in- · 倒转 + vertere · 转动",
+      "origin": "来自拉丁语 invertere，原义是翻转。",
+      "note": "可指倒置顺序或数学运算中的反演。"
+    },
+    "reverse": {
+      "segments": "re- · 向后 + vertere · 转动",
+      "origin": "由拉丁语 reversus 相关词形演变而来，原义转回去。",
+      "note": "reverse 既可作动词，也可作形容词和名词。"
+    },
+    "convert": {
+      "segments": "con- · 完全 + vertere · 转变",
+      "origin": "来自拉丁语 convertere，意为转过去、改变。",
+      "note": "convert A into B；与 transform 语义有重叠。"
+    },
+    "subvert": {
+      "segments": "sub- · 从下 + vertere · 转动",
+      "origin": "源于拉丁语 subvertere，原义从下面翻倒。",
+      "note": "现代常指破坏制度、权威或既有秩序。"
+    },
+    "evolve": {
+      "segments": "e- · 向外 + volvere · 滚动、展开",
+      "origin": "来自拉丁语 evolvere，原义为展开、解开卷轴。",
+      "note": "科学语境指逐步变化；不自动表示“进步”。"
+    },
+    "revolve": {
+      "segments": "re- · 回转 + volvere · 滚动",
+      "origin": "来自拉丁语 revolvere，表示滚动、转回。",
+      "note": "revolve around 可表示围绕中心运行或以某事为核心。"
+    },
+    "involve": {
+      "segments": "in- · 向内 + volvere · 卷入",
+      "origin": "来自拉丁语 involvere，原义是卷入、包住。",
+      "note": "involve doing something，而非 involve to do。"
+    },
+    "circumscribe": {
+      "segments": "circum- · 周围 + scribere · 写",
+      "origin": "拉丁语 circumscribere 原义是在周围画线、界定。",
+      "note": "现代常指限制活动范围或权力。"
+    },
+    "prescribe": {
+      "segments": "pre- · 预先 + scribere · 写",
+      "origin": "来自拉丁语 praescribere，意为预先写下、规定。",
+      "note": "医生 prescribe medicine；法规 prescribe rules。"
+    },
+    "describe": {
+      "segments": "de- · 写下 + scribere · 写",
+      "origin": "来自拉丁语 describere，原义为写下、描绘。",
+      "note": "describe what/how；不要把它与 prescribe 混淆。"
+    },
+    "transcribe": {
+      "segments": "trans- · 转换 + scribere · 写",
+      "origin": "经拉丁语 transcribere，指转写、抄录。",
+      "note": "可指把录音转成文字；translate 才是翻译意义。"
+    },
+    "emit": {
+      "segments": "e- · 向外 + mittere · 发送",
+      "origin": "来自拉丁语 emittere，意为发出、送出。",
+      "note": "常见 emit light/radiation/sound；不要与 omit 混淆。"
+    },
+    "admit": {
+      "segments": "ad- · 向着 + mittere · 送入",
+      "origin": "来自拉丁语 admittere，原义允许进入。",
+      "note": "现代可表示承认事实，也表示准许进入。"
+    },
+    "commit": {
+      "segments": "com- · 一起 + mittere · 送出、托付",
+      "origin": "来自拉丁语 committere，后演变出托付与犯下行为等义项。",
+      "note": "commit a crime 与 commit to a plan 是不同常用义。"
+    },
+    "omit": {
+      "segments": "ob- · 离开 + mittere · 放开",
+      "origin": "来自拉丁语 omittere，原义为放开、让其落下。",
+      "note": "表示遗漏；不是 emit 的同义词。"
+    },
+    "auditory": {
+      "segments": "audire · 听 + -ory · 相关的",
+      "origin": "auditory 通过拉丁语 audire（听）相关词形构成。",
+      "note": "auditory memory 为听觉记忆；audio- 为同源构词形式。"
+    },
+    "inaudible": {
+      "segments": "in- · 不 + audible · 听得见的",
+      "origin": "由否定前缀 in- 与 audible 组合。",
+      "note": "声音太小而听不见，不等于 silent（完全无声）。"
+    },
+    "benevolent": {
+      "segments": "bene- · 好、善 + velle · 希望",
+      "origin": "来自拉丁语 benevolentia，含有善意、希望他人好。",
+      "note": "通常指人的仁慈或善意。"
+    },
+    "malevolent": {
+      "segments": "male- · 坏、恶 + velle · 希望",
+      "origin": "来自拉丁语 malevolentia，意为恶意。",
+      "note": "比 unfriendly 更强烈，强调恶意伤害的意图。"
+    },
+    "beneficial": {
+      "segments": "bene- · 好 + facere · 做",
+      "origin": "来自拉丁语 beneficium 相关词形，含有做好事、带来好处之义。",
+      "note": "beneficial to 表示对……有益。"
+    },
+    "magnify": {
+      "segments": "magn- · 大 + facere · 使成为",
+      "origin": "来自拉丁语 magnificare，意为使之大、赞美。",
+      "note": "可指放大，也可指夸大问题。"
+    },
+    "metamorphosis": {
+      "segments": "meta- · 改变 + morphē · 形态",
+      "origin": "源自希腊语 metamorphōsis，意为形状改变。",
+      "note": "既可表示生物变态，也可指彻底转变。"
+    },
+    "ecology": {
+      "segments": "oikos · 家、环境 + -logy · 研究",
+      "origin": "经德语 Ökologie 造词，源自希腊语 oikos 与 -logia。",
+      "note": "研究生物与环境的关系，不等同于“环境保护”本身。"
+    },
+    "latitude": {
+      "segments": "latus · 宽阔 + -tude · 状态",
+      "origin": "来源于拉丁语 latitudo（宽度），地理上逐渐专指纬度。",
+      "note": "latitude 还可表示自由裁量空间；longitude 是经度。"
+    },
+    "longitude": {
+      "segments": "longus · 长 + -tude · 状态",
+      "origin": "来自拉丁语 longitudo（长度），地理上专指经度。",
+      "note": "longitude 与 latitude 分别是经度与纬度。"
+    },
+    "consequent": {
+      "segments": "con- · 跟随 + sequi · 跟随",
+      "origin": "源于拉丁语 consequens（随之而来的）。",
+      "note": "强调结果随前因产生，不等同于 subsequent 的纯时间顺序。"
+    },
+    "subsequent": {
+      "segments": "sub- · 随后 + sequi · 跟随",
+      "origin": "来自拉丁语 subsequi，意为在后面跟随。",
+      "note": "表示时间上的后续；不必然有因果关系。"
+    },
+    "consequence": {
+      "segments": "con- · 接续 + sequi · 跟随",
+      "origin": "来源于拉丁语 consequentia，指随后发生的事。",
+      "note": "可以是结果；需留意语境是否特别强调不利后果。"
+    },
+    "prospective": {
+      "segments": "pro- · 向前 + specere · 看",
+      "origin": "源自拉丁语 prospicere（向前看）相关词形。",
+      "note": "a prospective student 是潜在／未来可能的学生，不是观察前景的人。"
+    },
+    "circumference": {
+      "segments": "circum- · 周围 + ferre · 携带",
+      "origin": "来自拉丁语 circumferentia，指周围的边界。",
+      "note": "数学中是圆周长，区别于 diameter 直径。"
+    },
+    "retain": {
+      "segments": "re- · 向后 + tenere · 持有",
+      "origin": "来自拉丁语 retinere，指保持、抓住。",
+      "note": "retain information 是保留信息；retain a lawyer 指聘请律师。"
+    },
+    "detain": {
+      "segments": "de- · 远离 + tenere · 保持",
+      "origin": "经拉丁语 detinere，表示扣住、留住。",
+      "note": "detain 常用于拘留人或延误离开。"
+    },
+    "tenacious": {
+      "segments": "tenax · 抓紧、坚守 + tenere · 抓住",
+      "origin": "来自拉丁语 tenax（执着的、抓得紧）。",
+      "note": "既可表示人坚持，也可形容抓握或附着牢固。"
+    },
+    "pertinent": {
+      "segments": "per- · 贯穿 + tenere · 伸展、保持",
+      "origin": "经拉丁语 pertinere（延及、与之有关）演变而来。",
+      "note": "pertinent to 是切题；不意味着该词和 retain 可直接同义。"
+    },
+    "distract": {
+      "segments": "dis- · 分开 + trahere · 拉",
+      "origin": "来自拉丁语 distrahere，原义向不同方向拉扯。",
+      "note": "distract someone from something 表示使其分心；不是 physically extract 的同义词。"
+    },
+    "abstract": {
+      "segments": "ab- · 离开 + trahere · 拉",
+      "origin": "来自拉丁语 abstrahere，原义是把某物从另一个事物中拉开。",
+      "note": "引申出脱离具体情境的抽象概念；作名词又可指论文摘要。"
+    },
+    "contract": {
+      "segments": "con- · 一起 + trahere · 拉",
+      "origin": "来自拉丁语 contrahere，原义拉到一起。",
+      "note": "引申出收缩和契约等多个义项；名词和动词可能有不同重音。"
+    },
+    "instruct": {
+      "segments": "in- · 在……上 + struere · 安排、建造",
+      "origin": "来自拉丁语 instruere，原义包括准备、布置和装备。",
+      "note": "现代主要表示指导、传授或指示；不要机械翻译词根。"
+    },
+    "destroy": {
+      "segments": "de- · 向下、除去 + struere · 建造、堆放",
+      "origin": "经古法语及拉丁语 destruere 传入英语，原义为拆散、毁坏。",
+      "note": "词源与 construct 有关系，但两词在现代并非简单前缀反义替换。"
+    },
+    "compress": {
+      "segments": "com- · 一起 + premere · 压",
+      "origin": "来自拉丁语 comprimere，原义是压在一起。",
+      "note": "可用于压缩文件、压缩气体；compression 还指医学按压。"
+    },
+    "express": {
+      "segments": "ex- · 向外 + premere · 压",
+      "origin": "来自拉丁语 exprimere，原义是压出、挤出。",
+      "note": "现代常用于 express an opinion（表达观点）；表达与压缩并不是反义义项。"
+    },
+    "impress": {
+      "segments": "im- · 向内 + premere · 压",
+      "origin": "来自拉丁语 imprimere，原义是压进、留下印记。",
+      "note": "现代既可表示使人印象深刻，也可指印刷或留下压痕。"
+    },
+    "suppress": {
+      "segments": "sub- · 在下 + premere · 压",
+      "origin": "来自拉丁语 supprimere，原义是向下压制。",
+      "note": "suppress a reaction / suppress evidence 等搭配各自涉及抑制或掩盖。"
+    },
+    "depress": {
+      "segments": "de- · 向下 + premere · 压",
+      "origin": "来自拉丁语 deprimere，原义向下压。",
+      "note": "可表示压低价格、使心情低落；医学领域还有特定含义。"
+    },
+    "precede": {
+      "segments": "prae- · 在前 + cedere · 前进、走",
+      "origin": "来自拉丁语 praecedere，意为走在前面。",
+      "note": "precede 是及物动词；A precedes B 表示 A 先于 B。"
+    },
+    "proceed": {
+      "segments": "pro- · 向前 + cedere · 行进",
+      "origin": "来自拉丁语 procedere，意为向前走。",
+      "note": "proceed with a plan 表示继续做；proceed to do 表示接着做。"
+    },
+    "recede": {
+      "segments": "re- · 向后 + cedere · 走",
+      "origin": "来自拉丁语 recedere，意为后退。",
+      "note": "recede 可指潮水退去、发际线后移或影响力减弱。"
+    },
+    "intercede": {
+      "segments": "inter- · 在……之间 + cedere · 行进",
+      "origin": "来自拉丁语 intercedere，后发展为介入、代为求情。",
+      "note": "intercede on someone's behalf 常指替某人说情，不能与 precede 混淆。"
+    },
+    "exceed": {
+      "segments": "ex- · 向外、越过 + cedere · 走",
+      "origin": "来自拉丁语 excedere，原义走到外面、越过。",
+      "note": "exceed the limit 表示超过上限；常见 exceed expectations。"
+    },
+    "access": {
+      "segments": "ad- · 向着 + cedere · 走、到达",
+      "origin": "来自拉丁语 accessus 相关词形，含有靠近、进入之义。",
+      "note": "现代既可表示取得访问权限，也可指进入渠道。"
+    },
+    "perceive": {
+      "segments": "per- · 彻底 + capere · 取、抓住",
+      "origin": "来自拉丁语 percipere，意为领会、察觉。",
+      "note": "perceive a pattern 表示察觉模式；perception 是感知或认知。"
+    },
+    "conceive": {
+      "segments": "con- · 一起 + capere · 取",
+      "origin": "来自拉丁语 concipere，后发展出形成想法、设想及怀孕等含义。",
+      "note": "conceive of a solution 常指构想方案；也有生育意义。"
+    },
+    "deceive": {
+      "segments": "de- · 离开、误导 + capere · 取",
+      "origin": "经古法语及拉丁语 decipere 演变而来，意为欺骗、诱使犯错。",
+      "note": "deceive somebody into doing something 表示骗某人做某事。"
+    },
+    "receive": {
+      "segments": "re- · 向回、接收 + capere · 取",
+      "origin": "源自拉丁语 recipere，意为拿回、接收。",
+      "note": "receive a message / receive payment；不应误将 perceive 视为 receive 的近义词。"
+    },
+    "contribute": {
+      "segments": "con- · 一起 + tribuere · 分配、给予",
+      "origin": "来自拉丁语 contribuere，字面上有共同给予、贡献的意思。",
+      "note": "contribute to an outcome 强调促成因素，不自动意味着唯一原因。"
+    },
+    "attribute": {
+      "segments": "ad- · 向着 + tribuere · 给予、分配",
+      "origin": "来自拉丁语 attribuere，原义是归给、分配给。",
+      "note": "attribute A to B 是把 A 归因或归属于 B；需要区分 association 和 causation。"
+    },
+    "distribute": {
+      "segments": "dis- · 分开 + tribuere · 分配、给予",
+      "origin": "来自拉丁语 distribuere，表示分配、分散给各部分。",
+      "note": "distribute resources 比 aggregate resources 更强调向多个对象分配。"
+    },
+    "intervene": {
+      "segments": "inter- · 在……之间 + venire · 来",
+      "origin": "源自拉丁语 intervenire，意为来到中间。",
+      "note": "intervene in a conflict 指介入冲突；医学上可指干预治疗。"
+    },
+    "convene": {
+      "segments": "con- · 一起 + venire · 来",
+      "origin": "来自拉丁语 convenire，有聚集、会合之义。",
+      "note": "The committee convened 表示委员会开会；convene a meeting 表示召集会议。"
+    },
+    "prevent": {
+      "segments": "prae- · 在前 + venire · 来",
+      "origin": "来自拉丁语 praevenire，原义是抢先来到、预先采取行动。",
+      "note": "现代 prevent harm 表示防止危害；词源不会改变现代动词搭配。"
+    },
+    "disseminate": {
+      "segments": "dis- · 分开 + semen · 种子",
+      "origin": "来自拉丁语 disseminare，原义是撒播种子。",
+      "note": "现代尤其常表示 disseminate information（传播信息）；不等于随机散落。"
+    }
+  },
+  "derivationGroups": {
+    "analyze": [
+      "analyze",
+      "analysis",
+      "analyst",
+      "analytical",
+      "analytically"
+    ],
+    "evaluate": [
+      "evaluate",
+      "evaluation",
+      "evaluator",
+      "evaluative"
+    ],
+    "deduce": [
+      "deduce",
+      "deduction",
+      "deductive"
+    ],
+    "infer": [
+      "infer",
+      "inference",
+      "inferential"
+    ],
+    "interpret": [
+      "interpret",
+      "interpretation",
+      "interpreter",
+      "interpretive"
+    ],
+    "conclude": [
+      "conclude",
+      "conclusion",
+      "conclusive",
+      "inconclusive",
+      "conclusively"
+    ],
+    "predict": [
+      "predict",
+      "prediction",
+      "predictable",
+      "unpredictable",
+      "predictor"
+    ],
+    "explain": [
+      "explain",
+      "explanation",
+      "explanatory"
+    ],
+    "describe": [
+      "describe",
+      "description",
+      "descriptive"
+    ],
+    "indicate": [
+      "indicate",
+      "indication",
+      "indicative",
+      "indicator"
+    ],
+    "validate": [
+      "validate",
+      "validation",
+      "valid",
+      "validity",
+      "invalid",
+      "invalidity"
+    ],
+    "verify": [
+      "verify",
+      "verification",
+      "verifiable"
+    ],
+    "rely": [
+      "rely",
+      "reliance",
+      "reliable",
+      "reliability",
+      "unreliable"
+    ],
+    "accurate": [
+      "accurate",
+      "accuracy",
+      "accurately",
+      "inaccurate",
+      "inaccuracy"
+    ],
+    "precise": [
+      "precise",
+      "precision",
+      "precisely",
+      "imprecise"
+    ],
+    "significant": [
+      "significant",
+      "significance",
+      "significantly",
+      "insignificant"
+    ],
+    "persist": [
+      "persist",
+      "persistence",
+      "persistent",
+      "persistently"
+    ],
+    "emerge": [
+      "emerge",
+      "emergence",
+      "emergent",
+      "emerging"
+    ],
+    "evolve": [
+      "evolve",
+      "evolution",
+      "evolutionary"
+    ],
+    "create": [
+      "create",
+      "creation",
+      "creative",
+      "creativity"
+    ],
+    "imagine": [
+      "imagine",
+      "imagination",
+      "imaginative",
+      "imaginary"
+    ],
+    "observe": [
+      "observe",
+      "observation",
+      "observer",
+      "observable",
+      "observational"
+    ],
+    "communicate": [
+      "communicate",
+      "communication",
+      "communicative",
+      "communicator"
+    ],
+    "modify": [
+      "modify",
+      "modification",
+      "modifier"
+    ],
+    "determine": [
+      "determine",
+      "determination",
+      "determined",
+      "indeterminate"
+    ],
+    "prohibit": [
+      "prohibit",
+      "prohibition",
+      "prohibitive",
+      "prohibitively"
+    ],
+    "comply": [
+      "comply",
+      "compliance",
+      "compliant",
+      "noncompliance"
+    ],
+    "justify": [
+      "justify",
+      "justification",
+      "justifiable",
+      "unjustified"
+    ],
+    "revise": [
+      "revise",
+      "revision",
+      "revised"
+    ],
+    "relate": [
+      "relate",
+      "relation",
+      "relationship",
+      "relative",
+      "relatively"
+    ],
+    "adequate": [
+      "adequate",
+      "adequacy",
+      "inadequate",
+      "inadequacy"
+    ],
+    "coherent": [
+      "coherent",
+      "coherence",
+      "incoherent",
+      "incoherence"
+    ],
+    "rational": [
+      "rational",
+      "rationality",
+      "rationalize",
+      "irrational"
+    ],
+    "diverse": [
+      "diverse",
+      "diversity",
+      "diversify",
+      "diversification"
+    ],
+    "expand": [
+      "expand",
+      "expansion",
+      "expansive"
+    ],
+    "emphasize": [
+      "emphasize",
+      "emphasis",
+      "emphatic",
+      "emphatically"
+    ],
+    "facilitate": [
+      "facilitate",
+      "facilitation",
+      "facilitator"
+    ],
+    "allocate": [
+      "allocate",
+      "allocation",
+      "reallocate"
+    ],
+    "assume": [
+      "assume",
+      "assumption"
+    ],
+    "presume": [
+      "presume",
+      "presumption",
+      "presumptive"
+    ],
+    "credible": [
+      "credible",
+      "credibility",
+      "incredible",
+      "incredibility"
+    ],
+    "ephemeral": [
+      "ephemeral",
+      "ephemera"
+    ],
+    "propose": [
+      "propose",
+      "proposal",
+      "proposition",
+      "proponent"
+    ],
+    "compare": [
+      "compare",
+      "comparison",
+      "comparative",
+      "comparatively"
+    ],
+    "summarize": [
+      "summarize",
+      "summary"
+    ],
+    "argue": [
+      "argue",
+      "argument",
+      "argumentative"
+    ],
+    "contrast": [
+      "contrast",
+      "contrasting",
+      "contrastive"
+    ],
+    "approximate": [
+      "approximate",
+      "approximately",
+      "approximation"
+    ],
+    "constrain": [
+      "constrain",
+      "constraint",
+      "constrained"
+    ],
+    "ameliorate": [
+      "ameliorate",
+      "amelioration"
+    ],
+    "exacerbate": [
+      "exacerbate",
+      "exacerbation"
+    ],
+    "correlate": [
+      "correlate",
+      "correlation",
+      "correlated"
+    ],
+    "conduct": [
+      "conduct",
+      "conductor",
+      "conductive",
+      "conductivity",
+      "conduction"
+    ],
+    "cohesive": [
+      "cohesive",
+      "cohesion",
+      "cohere",
+      "coherence",
+      "coherent"
+    ],
+    "assert": [
+      "assert",
+      "assertion",
+      "assertive",
+      "assertiveness"
+    ],
+    "allege": [
+      "allege",
+      "allegation",
+      "alleged",
+      "allegedly"
+    ],
+    "corroborate": [
+      "corroborate",
+      "corroboration",
+      "corroborative"
+    ],
+    "substantiate": [
+      "substantiate",
+      "substantiation",
+      "substantiated"
+    ],
+    "refute": [
+      "refute",
+      "refutation",
+      "refutable",
+      "irrefutable"
+    ],
+    "illustrate": [
+      "illustrate",
+      "illustration",
+      "illustrative",
+      "illustrator"
+    ],
+    "exemplify": [
+      "exemplify",
+      "example",
+      "exemplary"
+    ],
+    "variable": [
+      "variable",
+      "variability",
+      "vary",
+      "varied",
+      "variance",
+      "variation"
+    ],
+    "fluctuate": [
+      "fluctuate",
+      "fluctuation",
+      "fluctuating"
+    ],
+    "oscillate": [
+      "oscillate",
+      "oscillation",
+      "oscillator",
+      "oscillatory"
+    ],
+    "stabilize": [
+      "stabilize",
+      "stability",
+      "stable",
+      "unstable",
+      "stabilization"
+    ],
+    "deteriorate": [
+      "deteriorate",
+      "deterioration",
+      "deteriorating"
+    ],
+    "rigorous": [
+      "rigorous",
+      "rigor",
+      "rigour",
+      "rigorously"
+    ],
+    "meticulous": [
+      "meticulous",
+      "meticulously",
+      "meticulousness"
+    ],
+    "conscientious": [
+      "conscientious",
+      "conscientiously",
+      "conscientiousness"
+    ],
+    "prudent": [
+      "prudent",
+      "prudence",
+      "prudently",
+      "imprudent"
+    ],
+    "circumspect": [
+      "circumspect",
+      "circumspection"
+    ],
+    "resolute": [
+      "resolute",
+      "resolution",
+      "resolutely"
+    ],
+    "obstinate": [
+      "obstinate",
+      "obstinacy",
+      "obstinately"
+    ],
+    "resilient": [
+      "resilient",
+      "resilience"
+    ],
+    "concise": [
+      "concise",
+      "concision",
+      "concisely"
+    ],
+    "succinct": [
+      "succinct",
+      "succinctly",
+      "succinctness"
+    ],
+    "verbose": [
+      "verbose",
+      "verbosity"
+    ],
+    "redundant": [
+      "redundant",
+      "redundancy",
+      "redundantly"
+    ],
+    "relevant": [
+      "relevant",
+      "relevance",
+      "irrelevant",
+      "irrelevance"
+    ],
+    "pertinent": [
+      "pertinent",
+      "pertinence",
+      "impertinent"
+    ],
+    "applicable": [
+      "applicable",
+      "applicability",
+      "apply",
+      "application"
+    ],
+    "provisional": [
+      "provisional",
+      "provisionally"
+    ],
+    "qualitative": [
+      "qualitative",
+      "quality",
+      "qualitatively"
+    ],
+    "quantitative": [
+      "quantitative",
+      "quantity",
+      "quantify",
+      "quantification"
+    ],
+    "comprehensive": [
+      "comprehensive",
+      "comprehensively",
+      "comprehend",
+      "comprehension"
+    ],
+    "exhaustive": [
+      "exhaustive",
+      "exhaust",
+      "exhaustion",
+      "exhaustively"
+    ],
+    "intermittent": [
+      "intermittent",
+      "intermittently",
+      "intermit"
+    ],
+    "consecutive": [
+      "consecutive",
+      "consecutively"
+    ],
+    "subsequent": [
+      "subsequent",
+      "subsequently"
+    ],
+    "expedite": [
+      "expedite",
+      "expedited",
+      "expeditious"
+    ],
+    "precipitate": [
+      "precipitate",
+      "precipitation",
+      "precipitous"
+    ],
+    "manifest": [
+      "manifest",
+      "manifestation",
+      "manifestly"
+    ],
+    "depict": [
+      "depict",
+      "depiction"
+    ],
+    "elucidate": [
+      "elucidate",
+      "elucidation"
+    ],
+    "notwithstanding": [
+      "notwithstanding"
+    ],
+    "arbitrate": [
+      "arbitrate",
+      "arbitration",
+      "arbitrator"
+    ],
+    "mediate": [
+      "mediate",
+      "mediation",
+      "mediator"
+    ],
+    "negotiate": [
+      "negotiate",
+      "negotiation",
+      "negotiator",
+      "negotiable"
+    ],
+    "reconcile": [
+      "reconcile",
+      "reconciliation",
+      "irreconcilable"
+    ],
+    "compromise": [
+      "compromise",
+      "compromising"
+    ],
+    "ambivalent": [
+      "ambivalent",
+      "ambivalence"
+    ],
+    "disparage": [
+      "disparage",
+      "disparagement",
+      "disparaging"
+    ],
+    "reticent": [
+      "reticent",
+      "reticence"
+    ],
+    "sanguine": [
+      "sanguine",
+      "sanguinity"
+    ],
+    "meditate": [
+      "meditate",
+      "meditation",
+      "meditative"
+    ]
+  }
+}

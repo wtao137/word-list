@@ -1,0 +1,127 @@
+<section aria-label="英语活用学习" class="hidden learner-wrap" id="learner-page">
+  <div class="lex-section-bar">
+    <div class="learner-inline-stats">
+      <span><strong id="learner-grammar-count">—</strong> 易错句型</span>
+      <span><strong id="learner-chunk-count">—</strong> 自然语块</span>
+      <span><strong id="learner-drill-count">—</strong> 主动回忆题</span>
+    </div>
+    <button type="button" class="lex-return-action" data-review-home>学习中心 ↗</button>
+  </div>
+
+  <div aria-label="选择学习内容" class="learner-tabs flex flex-wrap gap-1.5" role="tablist">
+    <button aria-selected="true" class="active" data-ltab="patterns" role="tab" type="button">易错与句型</button>
+    <button aria-selected="false" data-ltab="chunks" role="tab" type="button">自然语块</button>
+    <button aria-selected="false" data-ltab="tone" role="tab" type="button">语气与语域</button>
+    <button aria-selected="false" data-ltab="academic" role="tab" type="button">表达与构式</button>
+    <button aria-selected="false" data-ltab="families" role="tab" type="button">精编词族</button>
+    <button aria-selected="false" data-ltab="transforms" role="tab" type="button">句式转换</button>
+    <button aria-selected="false" data-ltab="academic-choice" role="tab" type="button">表达辨析</button>
+    <button aria-selected="false" data-ltab="precision" role="tab" type="button">语境精练</button>
+    <button aria-selected="false" data-ltab="practice" role="tab" type="button">主动练习</button>
+  </div>
+
+  <div id="learner-list-pane">
+    <div data-surface="panel" class="lex-query-tools" data-lex-search="learner">
+      <span class="lex-query-count sr-only" id="lex-count-learner">未设置条件</span>
+      <div class="learner-tools">
+        <label class="lex-search-field lex-search-single">
+          <svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25"></circle><path d="m15 15 5.2 5.2"></path></svg>
+          <input aria-label="搜索英语活用内容" class="learner-search" id="learner-search" placeholder="搜索单词、搭配、句型或中文说明…" type="search"/>
+        </label>
+        <select aria-label="按类型筛选" class="learner-select" id="learner-category"><option value="all">全部类型</option></select>
+        <select aria-label="核心动词" class="learner-select hidden" id="learner-core-verb"><option value="all">全部核心动词</option></select>
+        <select aria-label="表达意图" class="learner-select hidden" id="learner-intent"><option value="all">全部表达意图</option></select>
+        <select aria-label="卡片复习状态" class="learner-select hidden" id="learner-task-state"><option value="all">全部状态</option><option value="new">含未练题</option><option value="due">含到期题</option><option value="scheduled">含已安排题</option></select>
+        <span aria-live="polite" class="learner-count" id="learner-results"></span>
+      </div>
+      <div aria-label="当前搜索条件" class="lex-query-summary" id="lex-search-summary-learner"></div>
+    </div>
+    <p id="learner-scope-progress" class="hidden text-sub text-sm learner-results-spacing" aria-live="polite"></p>
+    <div id="learner-intent-panel" class="hidden learner-results-spacing"></div>
+    <div class="learner-grid learner-results-spacing" id="learner-items"></div>
+    <div class="learner-pager" id="learner-pages"></div>
+  </div>
+
+  <div class="hidden precision-wrap" id="academic-choice-pane">
+    <div class="precision-quizbar">
+      <label for="academic-choice-category">主题</label>
+      <select id="academic-choice-category"><option value="all">全部主题</option></select>
+      <button class="precision-outline" type="button" data-ac-start="1">开始新一轮</button>
+    </div>
+    <div id="academic-intent-scope" class="hidden learner-results-spacing" data-surface="panel"></div>
+    <div id="academic-choice-content"></div>
+  </div>
+
+  <div class="hidden learner-practice" id="learner-practice-pane">
+    <div class="learner-tools">
+      <select aria-label="练习类型" class="learner-select" id="learner-drill-type">
+        <option value="mixed">混合练习</option>
+        <option value="edit">改写错误句子</option>
+        <option value="phrase">中文提示回忆英语语块</option>
+        <option value="construction">构式主动表达</option>
+        <option value="paragraph">篇章表达 · 自查</option>
+        <option value="paragraph-free">无词汇提示 · 篇章迁移</option>
+        <option value="rewrite">词族与句式改写 · 自查</option>
+        <option value="rewrite-free">无词汇提示 · 短表达</option>
+      </select>
+      <select aria-label="练习范围" class="learner-select" id="learner-queue-filter">
+        <option value="normal">常规学习</option>
+        <option value="due">仅到期</option>
+        <option value="new">仅未学</option>
+      </select>
+      <button class="learner-secondary" id="learner-restart" type="button">重新选题</button>
+      <span class="learner-quiz-score" id="learner-quiz-stats"></span>
+    </div>
+    <div id="learner-intent-scope" class="hidden learner-results-spacing" data-surface="panel"></div>
+    <div id="learner-reading-return-wrap" hidden><button type="button" id="learner-reading-return" class="lex-return-action">返回阅读</button></div>
+    <div class="sense-round-progress mt-3">
+      <progress id="learner-round-progress" value="0" max="1" aria-label="本轮练习保存进度" hidden></progress>
+      <p id="learner-round-label" class="text-sub text-sm" role="status"></p>
+      <p id="learner-save-status" class="text-sub text-sm" role="alert"></p>
+    </div>
+    <div id="learner-drill"></div>
+  </div>
+
+  <div aria-label="语境精练" class="hidden precision-wrap" id="precision-page">
+    <div class="precision-nav">
+      <div class="precision-view-tabs">
+        <button aria-pressed="true" class="active" data-precision-view="guide" type="button">学习主题</button>
+        <button aria-pressed="false" data-precision-view="quiz" type="button">语境测验</button>
+        <button aria-pressed="false" data-precision-view="track" type="button">学习路线</button>
+        <button aria-pressed="false" data-precision-view="recall" type="button">主动回忆</button>
+      </div>
+      <div class="precision-actions">
+        <span aria-live="polite" class="precision-stat" id="precision-stat"></span>
+        <button class="precision-outline" data-prec-export="1" title="备份语境题学习记录" type="button">导出</button>
+        <button class="precision-outline" data-prec-import="1" title="恢复语境题学习记录" type="button">导入</button>
+        <input accept="application/json,.json" aria-label="导入语境练习记录" class="hidden" id="precision-import-file" type="file"/>
+      </div>
+    </div>
+    <div class="hidden precision-wrap" id="precision-tracks"><div class="precision-wrap" id="v21-tracks"></div></div>
+    <div class="hidden precision-wrap" id="precision-recall">
+      <div class="v21-recall-toolbar">
+        <label for="v21-recall-topic">主题</label><select id="v21-recall-topic"></select>
+        <label for="v21-recall-filter">范围</label><select id="v21-recall-filter"><option value="all">全部题目</option><option value="new">尚未回忆</option><option value="due">今日到期</option></select>
+        <button class="precision-outline" data-v21-recall-export="1" type="button">备份</button>
+        <button class="precision-outline" data-v21-recall-import="1" type="button">导入</button>
+        <input accept="application/json,.json" aria-label="导入主动回忆学习记录" class="hidden" id="v21-recall-file" type="file"/>
+      </div>
+      <div id="v21-recall-content"></div>
+    </div>
+    <div class="precision-wrap" id="precision-guide"></div>
+    <div class="precision-wrap hidden" id="precision-quiz">
+      <div class="precision-quizbar">
+        <label for="precision-filter-topic">主题</label>
+        <select id="precision-filter-topic">
+          <option value="all">全部主题</option><option value="动词句型">动词句型</option><option value="介词选择">介词选择</option><option value="冠词与数量">冠词与数量</option><option value="时间与时态">时间与时态</option><option value="语气与情态">语气与情态</option><option value="学术证据">学术证据</option><option value="因果与比较">因果与比较</option><option value="搭配与用词">搭配与用词</option><option value="短语动词">短语动词</option><option value="逻辑与衔接">逻辑与衔接</option><option value="邮件与礼貌">邮件与礼貌</option><option value="词义辨析">词义辨析</option><option value="日常互动">日常互动</option><option value="职场邮件">职场邮件</option><option value="学术搭配">学术搭配</option><option value="论证与局限">论证与局限</option><option value="条件与让步">条件与让步</option><option value="关系从句">关系从句</option><option value="时态与习惯">时态与习惯</option><option value="词形与词性">词形与词性</option><option value="近形易混">近形易混</option><option value="口语与正式语">口语与正式语</option><option value="表达与改写">表达与改写</option><option value="短语动词应用">短语动词应用</option>
+        </select>
+        <label for="precision-filter-mode">范围</label>
+        <select id="precision-filter-mode">
+          <option value="all">全部题目</option><option value="new">尚未练习</option><option value="due">今日待复习</option><option value="wrong">最近错题</option>
+        </select>
+        <button class="precision-outline" data-prec-begin="1" type="button">开始新一轮</button>
+      </div>
+      <div id="precision-quiz-content"></div>
+    </div>
+  </div>
+</section>

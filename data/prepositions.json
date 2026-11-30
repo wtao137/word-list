@@ -1,0 +1,2707 @@
+{
+  "preps": [
+    {
+      "word": "in",
+      "cat": "空间",
+      "concept": "内部、范围、时间段",
+      "definition": "Inside a space, group or period.",
+      "example": "The documents are in the folder.",
+      "translation": "文件在文件夹里。",
+      "patterns": "in a car; in 2026; in trouble"
+    },
+    {
+      "word": "on",
+      "cat": "空间",
+      "concept": "表面、平台、日期",
+      "definition": "Contact with a surface or association with a platform or day.",
+      "example": "The notice is on the door.",
+      "translation": "告示贴在门上。",
+      "patterns": "on a bus; on Monday; on a website"
+    },
+    {
+      "word": "at",
+      "cat": "空间",
+      "concept": "定位点、时刻、活动地点",
+      "definition": "A point of location, time or activity.",
+      "example": "Meet me at the entrance.",
+      "translation": "在入口处见我。",
+      "patterns": "at work; at noon; at a concert"
+    },
+    {
+      "word": "by",
+      "cat": "方式",
+      "concept": "途径、执行者、截止时间",
+      "definition": "A method, agent, proximity, or deadline.",
+      "example": "Submit the draft by Friday.",
+      "translation": "请最迟周五交稿。",
+      "patterns": "by train; written by her; by 5 p.m."
+    },
+    {
+      "word": "with",
+      "cat": "方式",
+      "concept": "伴随、工具、特征",
+      "definition": "Accompanied by, using a tool, or having a characteristic.",
+      "example": "She opened the box with a key.",
+      "translation": "她用钥匙开了盒子。",
+      "patterns": "with friends; with a pen; with care"
+    },
+    {
+      "word": "for",
+      "cat": "抽象",
+      "concept": "受益者、用途、时长",
+      "definition": "A benefit, purpose, exchange, or duration.",
+      "example": "We talked for an hour.",
+      "translation": "我们谈了一个小时。",
+      "patterns": "for you; for two weeks; apply for"
+    },
+    {
+      "word": "to",
+      "cat": "方向",
+      "concept": "终点、接受者、关系方向",
+      "definition": "A destination, recipient or directed relationship.",
+      "example": "Send the report to the editor.",
+      "translation": "把报告发给编辑。",
+      "patterns": "go to; belong to; listen to"
+    },
+    {
+      "word": "from",
+      "cat": "方向",
+      "concept": "来源、起点、分离",
+      "definition": "An origin, starting point, or separation.",
+      "example": "The train comes from Utrecht.",
+      "translation": "列车来自乌得勒支。",
+      "patterns": "from home; from 9 to 5; different from"
+    },
+    {
+      "word": "of",
+      "cat": "抽象",
+      "concept": "所属、部分、特征",
+      "definition": "A possession, part, association or characteristic.",
+      "example": "A piece of the puzzle is missing.",
+      "translation": "拼图少了一块。",
+      "patterns": "part of; afraid of; one of"
+    },
+    {
+      "word": "about",
+      "cat": "抽象",
+      "concept": "谈论主题、大致数量",
+      "definition": "A general subject or approximate amount.",
+      "example": "We talked about the proposal.",
+      "translation": "我们讨论了提案。",
+      "patterns": "about history; about ten people"
+    },
+    {
+      "word": "over",
+      "cat": "空间",
+      "concept": "高处、覆盖、跨越",
+      "definition": "Higher than, covering, crossing or exceeding.",
+      "example": "A bridge runs over the river.",
+      "translation": "一座桥横跨河流。",
+      "patterns": "over the bed; over 100; over time"
+    },
+    {
+      "word": "above",
+      "cat": "空间",
+      "concept": "高于参照水平",
+      "definition": "At a higher level without necessarily crossing or covering.",
+      "example": "The result is above average.",
+      "translation": "结果高于平均水平。",
+      "patterns": "above sea level; above the door"
+    },
+    {
+      "word": "under",
+      "cat": "空间",
+      "concept": "下方、覆盖、约束",
+      "definition": "Below, beneath cover, or subject to a rule.",
+      "example": "The bag is under the seat.",
+      "translation": "包在座位下面。",
+      "patterns": "under pressure; under the rules; under 18"
+    },
+    {
+      "word": "below",
+      "cat": "空间",
+      "concept": "低于某水平",
+      "definition": "At a lower position or level on a scale.",
+      "example": "The temperature fell below zero.",
+      "translation": "温度降到零度以下。",
+      "patterns": "below average; below the surface"
+    },
+    {
+      "word": "behind",
+      "cat": "空间",
+      "concept": "背后、落后",
+      "definition": "At the back of something or late compared with a plan.",
+      "example": "The garden is behind the house.",
+      "translation": "花园在房后。",
+      "patterns": "behind the scenes; behind schedule"
+    },
+    {
+      "word": "beside",
+      "cat": "空间",
+      "concept": "紧邻旁边",
+      "definition": "Immediately next to someone or something.",
+      "example": "Sit beside me.",
+      "translation": "坐在我旁边。",
+      "patterns": "beside the bed; beside the point"
+    },
+    {
+      "word": "near",
+      "cat": "空间",
+      "concept": "靠近但不一定相邻",
+      "definition": "Close to a place or time without necessarily touching.",
+      "example": "The café is near the museum.",
+      "translation": "咖啡馆就在博物馆附近。",
+      "patterns": "near the station; near the end"
+    },
+    {
+      "word": "between",
+      "cat": "抽象",
+      "concept": "明确对象之间",
+      "definition": "A relationship among distinct identifiable people or things.",
+      "example": "The agreement was between three teams.",
+      "translation": "协议由三个团队达成。",
+      "patterns": "between A and B; between several groups"
+    },
+    {
+      "word": "among",
+      "cat": "抽象",
+      "concept": "在群体之中",
+      "definition": "Within a group considered collectively.",
+      "example": "The results varied among participants.",
+      "translation": "参与者的结果各不相同。",
+      "patterns": "among friends; among the options"
+    },
+    {
+      "word": "through",
+      "cat": "方向",
+      "concept": "穿过内部、经历过程",
+      "definition": "Movement within a space, medium or process from one end to another.",
+      "example": "We walked through the tunnel.",
+      "translation": "我们走过隧道。",
+      "patterns": "through a forest; through practice"
+    },
+    {
+      "word": "across",
+      "cat": "方向",
+      "concept": "横跨范围、从一侧到另一侧",
+      "definition": "Crossing an area, surface, or distance.",
+      "example": "We walked across the square.",
+      "translation": "我们横穿广场。",
+      "patterns": "across the street; across disciplines"
+    },
+    {
+      "word": "along",
+      "cat": "方向",
+      "concept": "沿路线延伸",
+      "definition": "Following the length of a road, river or other route.",
+      "example": "Cycle along the river.",
+      "translation": "沿河骑行。",
+      "patterns": "along the coast; along a road"
+    },
+    {
+      "word": "around",
+      "cat": "方向",
+      "concept": "周围、环绕、近似",
+      "definition": "Surrounding, moving in a circle, or approximately.",
+      "example": "We walked around the lake.",
+      "translation": "我们绕着湖走。",
+      "patterns": "around the corner; around noon"
+    },
+    {
+      "word": "into",
+      "cat": "方向",
+      "concept": "进入内部、转变状态",
+      "definition": "Movement into an enclosed place or a new state.",
+      "example": "Pour the water into the glass.",
+      "translation": "把水倒入杯子里。",
+      "patterns": "go into; turn into; divide into"
+    },
+    {
+      "word": "onto",
+      "cat": "方向",
+      "concept": "移动至表面",
+      "definition": "Movement toward and onto a surface.",
+      "example": "The cat jumped onto the table.",
+      "translation": "猫跳上了桌子。",
+      "patterns": "step onto; climb onto"
+    },
+    {
+      "word": "off",
+      "cat": "方向",
+      "concept": "离开接触面",
+      "definition": "Away from a surface, connection or position.",
+      "example": "Take the picture off the wall.",
+      "translation": "把画从墙上取下。",
+      "patterns": "off the table; get off the bus"
+    },
+    {
+      "word": "out of",
+      "cat": "方向",
+      "concept": "从内部向外、出于",
+      "definition": "From inside to outside; sometimes motivated by a reason.",
+      "example": "She stepped out of the room.",
+      "translation": "她走出了房间。",
+      "patterns": "out of the car; out of curiosity"
+    },
+    {
+      "word": "against",
+      "cat": "抽象",
+      "concept": "对抗、紧靠、比较基准",
+      "definition": "Opposition, contact, or comparison with a standard.",
+      "example": "The evidence argues against that claim.",
+      "translation": "证据不支持那个主张。",
+      "patterns": "against the wall; against the rules"
+    },
+    {
+      "word": "within",
+      "cat": "抽象",
+      "concept": "限度、空间或期限之内",
+      "definition": "Inside a place, limit or allowed time span.",
+      "example": "Reply within two days.",
+      "translation": "请在两天内回复。",
+      "patterns": "within reach; within budget"
+    },
+    {
+      "word": "without",
+      "cat": "抽象",
+      "concept": "缺少、不伴随",
+      "definition": "In the absence of a person, thing or action.",
+      "example": "We cannot proceed without consent.",
+      "translation": "未经同意不能继续。",
+      "patterns": "without help; without changing"
+    },
+    {
+      "word": "since",
+      "cat": "时间",
+      "concept": "从起始点延续至参考时间",
+      "definition": "From a starting time up to a later reference time.",
+      "example": "She has lived here since 2022.",
+      "translation": "她自 2022 年起住在这里。",
+      "patterns": "since Monday; since childhood"
+    },
+    {
+      "word": "during",
+      "cat": "时间",
+      "concept": "在某事件或期间内",
+      "definition": "At some time within, or across, an event or named period.",
+      "example": "The alarm rang during the meeting.",
+      "translation": "会议期间警报响起。",
+      "patterns": "during the lecture; during winter"
+    },
+    {
+      "word": "until",
+      "cat": "时间",
+      "concept": "持续到时间点",
+      "definition": "An action or state continues up to a specific point.",
+      "example": "The shop stays open until six.",
+      "translation": "商店一直开到六点。",
+      "patterns": "wait until Friday; until the end"
+    },
+    {
+      "word": "before",
+      "cat": "时间",
+      "concept": "较早发生",
+      "definition": "Earlier than an event, point or sequence.",
+      "example": "Finish the form before the interview.",
+      "translation": "面试之前填好表格。",
+      "patterns": "before lunch; before 2020"
+    },
+    {
+      "word": "after",
+      "cat": "时间",
+      "concept": "较晚发生",
+      "definition": "Later than an event or point in time.",
+      "example": "We met after the conference.",
+      "translation": "会议后我们见了面。",
+      "patterns": "after work; after the exam"
+    },
+    {
+      "word": "throughout",
+      "cat": "时间",
+      "concept": "贯穿整个期间或地域",
+      "definition": "During every part of a period or across all parts of a place.",
+      "example": "It rained throughout the night.",
+      "translation": "整夜都在下雨。",
+      "patterns": "throughout the year; throughout the region"
+    },
+    {
+      "word": "despite",
+      "cat": "抽象",
+      "concept": "让步：有阻碍仍成立",
+      "definition": "Something happens even though a fact suggests otherwise.",
+      "example": "Despite the rain, the match continued.",
+      "translation": "虽然下雨，比赛仍继续。",
+      "patterns": "despite the delay; despite being tired"
+    },
+    {
+      "word": "beyond",
+      "cat": "抽象",
+      "concept": "超出边界、能力或范围",
+      "definition": "Further than a physical or abstract limit.",
+      "example": "This is beyond the scope of the study.",
+      "translation": "这超出了研究范围。",
+      "patterns": "beyond doubt; beyond repair"
+    },
+    {
+      "word": "towards",
+      "cat": "方向",
+      "concept": "朝某方向，不突出抵达",
+      "definition": "Movement in a direction without necessarily reaching it.",
+      "example": "She walked towards the exit.",
+      "translation": "她向出口走去。",
+      "patterns": "towards the station; toward a solution"
+    },
+    {
+      "word": "via",
+      "cat": "方式",
+      "concept": "经由路线或渠道",
+      "definition": "By way of a route or communication channel.",
+      "example": "Send the document via email.",
+      "translation": "通过邮件发送文件。",
+      "patterns": "via Brussels; via an API"
+    },
+    {
+      "word": "per",
+      "cat": "方式",
+      "concept": "每单位、按照",
+      "definition": "For each unit or according to a rule.",
+      "example": "The sensor records 40 samples per second.",
+      "translation": "传感器每秒记录 40 个样本。",
+      "patterns": "per person; per hour"
+    },
+    {
+      "word": "as",
+      "cat": "抽象",
+      "concept": "作为某身份或角色",
+      "definition": "In the role or function of someone or something.",
+      "example": "She works as an engineer.",
+      "translation": "她是工程师。",
+      "patterns": "as a teacher; use as"
+    },
+    {
+      "word": "like",
+      "cat": "抽象",
+      "concept": "类似于",
+      "definition": "Similar to or resembling something.",
+      "example": "This fabric feels like silk.",
+      "translation": "布料摸起来像丝绸。",
+      "patterns": "look like; sound like"
+    },
+    {
+      "word": "according to",
+      "cat": "抽象",
+      "concept": "依据资料或规则",
+      "definition": "As stated by a source or required by a rule.",
+      "example": "According to the report, demand fell.",
+      "translation": "报告指出需求下降。",
+      "patterns": "according to the rules"
+    },
+    {
+      "word": "because of",
+      "cat": "抽象",
+      "concept": "原因，后接名词短语",
+      "definition": "A cause or reason followed by a noun phrase.",
+      "example": "The flight was delayed because of fog.",
+      "translation": "航班因雾延误。",
+      "patterns": "because of the weather"
+    },
+    {
+      "word": "in spite of",
+      "cat": "抽象",
+      "concept": "尽管，后接名词或-ing",
+      "definition": "A concession: something remains true despite a difficulty.",
+      "example": "In spite of the traffic, we arrived on time.",
+      "translation": "尽管堵车，我们还是准时到了。",
+      "patterns": "in spite of the cost"
+    },
+    {
+      "word": "due to",
+      "cat": "抽象",
+      "concept": "可归因于某原因",
+      "definition": "Attributable to something, typically followed by a noun phrase.",
+      "example": "The delay was due to an equipment failure.",
+      "translation": "延误源于设备故障。",
+      "patterns": "due to illness"
+    },
+    {
+      "word": "instead of",
+      "cat": "抽象",
+      "concept": "替代、取而代之",
+      "definition": "In place of someone or something.",
+      "example": "Use a comma instead of a semicolon.",
+      "translation": "使用逗号代替分号。",
+      "patterns": "instead of driving"
+    },
+    {
+      "word": "on behalf of",
+      "cat": "抽象",
+      "concept": "代表某人或团体",
+      "definition": "Acting as a representative.",
+      "example": "He signed on behalf of the team.",
+      "translation": "他代表团队签字。",
+      "patterns": "on behalf of a group"
+    },
+    {
+      "word": "in terms of",
+      "cat": "抽象",
+      "concept": "就某个维度而言",
+      "definition": "Considering a subject from a particular perspective.",
+      "example": "The models differ in terms of accuracy.",
+      "translation": "模型在精度方面有差异。",
+      "patterns": "in terms of cost"
+    },
+    {
+      "word": "in addition to",
+      "cat": "抽象",
+      "concept": "在……之外还",
+      "definition": "Added to something already mentioned.",
+      "example": "In addition to English, she speaks Dutch.",
+      "translation": "除了英语，她还会荷兰语。",
+      "patterns": "in addition to the results"
+    }
+  ],
+  "contrasts": [
+    {
+      "label": "in / on / at · 地点",
+      "principle": "in 表内部；on 表表面；at 表位置点或活动场所。",
+      "example": "The children are in the garden. / The notice is on the gate. / I am at the entrance.",
+      "translation": "孩子在花园里／告示贴在门上／我在入口。",
+      "pitfall": "at school 可指学校活动；in school 可能表示正在接受教育。"
+    },
+    {
+      "label": "in / on / at · 时间",
+      "principle": "in 表月份年份；on 表日期星期；at 表钟点。",
+      "example": "In November, on Tuesday, at 9 a.m.",
+      "translation": "十一月、周二、上午九点。",
+      "pitfall": "例外有 at night、in the morning、on Tuesday morning。"
+    },
+    {
+      "label": "in / into",
+      "principle": "in 描述位置；into 强调进入或变化。",
+      "example": "The files are in the folder. / Move the files into the folder.",
+      "translation": "文件在文件夹里／把文件放进文件夹。",
+      "pitfall": "有些动词也用 in 表终点，但 into 更强调方向。"
+    },
+    {
+      "label": "on / onto",
+      "principle": "on 为位置；onto 表移到表面。",
+      "example": "The cup is on the table. / Put it onto the table.",
+      "translation": "杯子在桌面／把它放到桌面。",
+      "pitfall": "put it on the table 也正确。"
+    },
+    {
+      "label": "at / to",
+      "principle": "at 为位置点；to 表目的地或方向。",
+      "example": "She is at the station. / She went to the station.",
+      "translation": "她在车站／她去了车站。",
+      "pitfall": "arrive at the station, arrive in Paris；通常不说 arrive to。"
+    },
+    {
+      "label": "for / since / during",
+      "principle": "for 表持续时长；since 表起始时点；during 表某事件/时期内。",
+      "example": "I stayed for an hour. / I have worked here since May. / I called during lunch.",
+      "translation": "待了一小时／五月起在此工作／午餐期间打过电话。",
+      "pitfall": "不说 during two hours 来表达持续两小时。"
+    },
+    {
+      "label": "by / until",
+      "principle": "by 是“最迟完成”；until 是“持续到”。",
+      "example": "Submit it by Friday. / Stay here until Friday.",
+      "translation": "周五前交／一直待到周五。",
+      "pitfall": "not until 意为直到……才，与 by 不同。"
+    },
+    {
+      "label": "by / with",
+      "principle": "by 标执行者或手段；with 常标具体工具或伴随者。",
+      "example": "Written by Ana. / Written with a pen.",
+      "translation": "Ana 写的／用笔写的。",
+      "pitfall": "被动动作执行者常用 by。"
+    },
+    {
+      "label": "between / among",
+      "principle": "between 强调明确个体间关系；among 强调群体内部。",
+      "example": "A debate between five researchers. / Trust among researchers.",
+      "translation": "五人之间辩论／研究者群体内的信任。",
+      "pitfall": "between 不仅能用于两者，也可用于明确的多个对象。"
+    },
+    {
+      "label": "to / for",
+      "principle": "to 指向接受者；for 强调受益者或用途。",
+      "example": "Send it to Leo. / Prepare it for Leo.",
+      "translation": "发给 Leo／为 Leo 准备。",
+      "pitfall": "give sth to sb，buy sth for sb。"
+    },
+    {
+      "label": "of / from",
+      "principle": "of 表部分、所属；from 表起点或来源。",
+      "example": "A glass of water. / Water from the spring.",
+      "translation": "一杯水／泉水。",
+      "pitfall": "made of 和 made from 往往对应是否发生材料转化。"
+    },
+    {
+      "label": "over / above",
+      "principle": "above 表高于参照水平；over 还可表示覆盖、跨越。",
+      "example": "A lamp above the desk. / A blanket over the bed.",
+      "translation": "桌子上方的灯／铺在床上的毯子。",
+      "pitfall": "垂直位置意义可能重叠。"
+    },
+    {
+      "label": "under / below",
+      "principle": "under 常指下方、遮盖、约束；below 多指低于水平。",
+      "example": "The bag is under the seat. / The temperature is below zero.",
+      "translation": "包在座位下／温度低于零。",
+      "pitfall": "under 18 也表示年龄不足十八。"
+    },
+    {
+      "label": "across / through / along",
+      "principle": "across 横跨区域；through 穿过内部；along 沿着线走。",
+      "example": "Across the field, through the tunnel, along the river.",
+      "translation": "横穿田野、穿过隧道、沿河而行。",
+      "pitfall": "选择取决于路径的几何关系。"
+    },
+    {
+      "label": "despite / although",
+      "principle": "despite 是介词；although 是连词。",
+      "example": "Despite the storm, they left. / Although the storm was strong, they left.",
+      "translation": "尽管有风暴，仍然离开。",
+      "pitfall": "不要说 despite of，也不要用 despite it rained。"
+    },
+    {
+      "label": "because / because of",
+      "principle": "because 后接从句；because of 后接名词短语。",
+      "example": "Because it rained, we stayed. / Because of the rain, we stayed.",
+      "translation": "因为下雨，我们待了下来。",
+      "pitfall": "不能将 because of 直接接完整主谓从句。"
+    },
+    {
+      "label": "look at / for / after",
+      "principle": "look at 是看；look for 是找；look after 是照料。",
+      "example": "Look at the chart. / Look for the key. / Look after the child.",
+      "translation": "看图、找钥匙、照顾孩子。",
+      "pitfall": "换介词可能形成全新的词汇意义。"
+    },
+    {
+      "label": "agree with / on / to",
+      "principle": "with 常接人或观点；on 表就事项达成一致；to 表接受条款或提议。",
+      "example": "Agree with you. / Agree on a date. / Agree to the terms.",
+      "translation": "同意你的意见／约定日期／接受条款。",
+      "pitfall": "agree to do 是不定式结构。"
+    },
+    {
+      "label": "on time / in time",
+      "principle": "on time 表准点；in time 表及时、没错过。",
+      "example": "The train arrived on time. / We arrived in time to board.",
+      "translation": "火车准点／及时赶上车。",
+      "pitfall": "及时不一定准点。"
+    },
+    {
+      "label": "at the end / in the end",
+      "principle": "at the end 指位置末尾；in the end 是最终。",
+      "example": "A note at the end. / In the end, we agreed.",
+      "translation": "末尾有附注／最终我们达成一致。",
+      "pitfall": "at the end of + 名词，in the end 常独立作状语。"
+    },
+    {
+      "label": "made of / from / with",
+      "principle": "of 常见于可辨认材料；from 常强调原料转化；with 常指成分或工具。",
+      "example": "Made of wood. / Made from wood. / Made with almonds.",
+      "translation": "木制的／木材转化制成／加入杏仁制成。",
+      "pitfall": "这些是常见倾向，并非绝对划分。"
+    },
+    {
+      "label": "interested in / good at / responsible for",
+      "principle": "与形容词绑定的固定搭配，需要整体记忆。",
+      "example": "Interested in music, good at maths, responsible for safety.",
+      "translation": "对音乐感兴趣／擅长数学／负责安全。",
+      "pitfall": "介词后接动词时用 -ing：interested in learning。"
+    },
+    {
+      "label": "result in / result from",
+      "principle": "result in 引出结果；result from 引出原因。",
+      "example": "The fault resulted in a delay. / The delay resulted from a fault.",
+      "translation": "故障造成延误／延误源于故障。",
+      "pitfall": "两者方向相反。"
+    },
+    {
+      "label": "by doing / to do",
+      "principle": "by + -ing 表手段；to + 动词原形通常表目的。",
+      "example": "Reduce noise by filtering. / Filter to reduce noise.",
+      "translation": "通过过滤降噪／为降噪而过滤。",
+      "pitfall": "look forward to doing 中 to 是介词，不是不定式标记。"
+    },
+    {
+      "label": "attribute ... to / result from / result in",
+      "principle": "attribute A to B 表示将 A 归因于 B；A results from B 表示 A 源于 B；B results in A 表示 B 导致 A。",
+      "example": "We attribute the delay to a fault. / The delay resulted from a fault. / The fault resulted in a delay.",
+      "translation": "我们将延误归因于故障／延误源于故障／故障造成延误。",
+      "pitfall": "attribute 表达归因判断，并不保证因果关系已得到证实。"
+    },
+    {
+      "label": "within / in · 时间",
+      "principle": "within two days 表示在两天期限内；in two days 可表示两天后，也可表示花了两天完成，取决于动词与语境。",
+      "example": "Please reply within two days. / The meeting starts in two days. / She finished the work in two days.",
+      "translation": "请在两天内回复／会议两天后开始／她花了两天完成工作。",
+      "pitfall": "不要把 in two days 在所有语境下都理解为两天后。"
+    },
+    {
+      "label": "object to / intend to",
+      "principle": "object to 中的 to 是介词；intend to 中的 to 引出不定式。",
+      "example": "They objected to changing the schedule. / They intend to change the schedule.",
+      "translation": "他们反对改变日程／他们打算改变日程。",
+      "pitfall": "object to doing；intend to do。intend doing 在一些语境中也可用。"
+    }
+  ],
+  "collocations": [
+    {
+      "cat": "动词",
+      "pattern": "depend on",
+      "example": "The result depends on several assumptions.",
+      "translation": "结果取决于若干假设。",
+      "note": "depend on + 名词／-ing"
+    },
+    {
+      "cat": "动词",
+      "pattern": "rely on",
+      "example": "We rely on independent measurements.",
+      "translation": "我们依赖独立测量。",
+      "note": "rely on sb to do sth"
+    },
+    {
+      "cat": "动词",
+      "pattern": "listen to",
+      "example": "Listen to the recording carefully.",
+      "translation": "认真听录音。",
+      "note": "listen 的对象通常用 to"
+    },
+    {
+      "cat": "动词",
+      "pattern": "look at",
+      "example": "Look at Figure 2.",
+      "translation": "请看图二。",
+      "note": "视线指向某物"
+    },
+    {
+      "cat": "动词",
+      "pattern": "look for",
+      "example": "We are looking for a solution.",
+      "translation": "我们在找解决办法。",
+      "note": "寻找，不是看着"
+    },
+    {
+      "cat": "动词",
+      "pattern": "look after",
+      "example": "She looks after her brother.",
+      "translation": "她照顾弟弟。",
+      "note": "表示照顾，不是“朝后看”"
+    },
+    {
+      "cat": "动词",
+      "pattern": "apply for",
+      "example": "She applied for a scholarship.",
+      "translation": "她申请奖学金。",
+      "note": "申请职位、机会、奖学金"
+    },
+    {
+      "cat": "动词",
+      "pattern": "apply to",
+      "example": "The rule applies to all participants.",
+      "translation": "该规则适用于所有参与者。",
+      "note": "适用于对象；也可向某机构提出申请"
+    },
+    {
+      "cat": "动词",
+      "pattern": "focus on",
+      "example": "Focus on the first paragraph.",
+      "translation": "请重点看第一段。",
+      "note": "强调注意力所指对象"
+    },
+    {
+      "cat": "动词",
+      "pattern": "consist of",
+      "example": "The panel consists of six members.",
+      "translation": "小组由六人组成。",
+      "note": "一般不用 is consisted of"
+    },
+    {
+      "cat": "动词",
+      "pattern": "belong to",
+      "example": "This file belongs to the project.",
+      "translation": "这个文件属于该项目。",
+      "note": "固定搭配 belong to"
+    },
+    {
+      "cat": "动词",
+      "pattern": "participate in",
+      "example": "She participated in the trial.",
+      "translation": "她参加了试验。",
+      "note": "参与某种活动"
+    },
+    {
+      "cat": "动词",
+      "pattern": "suffer from",
+      "example": "He suffers from insomnia.",
+      "translation": "他受失眠困扰。",
+      "note": "表示遭受某种问题"
+    },
+    {
+      "cat": "动词",
+      "pattern": "prevent ... from",
+      "example": "The seal prevents water from entering.",
+      "translation": "密封条防止水进入。",
+      "note": "prevent sb/sth from doing"
+    },
+    {
+      "cat": "动词",
+      "pattern": "provide ... with",
+      "example": "The lab provided us with equipment.",
+      "translation": "实验室向我们提供设备。",
+      "note": "provide sb with sth 或 provide sth for sb"
+    },
+    {
+      "cat": "动词",
+      "pattern": "contribute to",
+      "example": "Noise contributes to the uncertainty.",
+      "translation": "噪声是造成不确定性的因素之一。",
+      "note": "to 为介词，后面可以是 -ing"
+    },
+    {
+      "cat": "动词",
+      "pattern": "lead to",
+      "example": "The fault led to a delay.",
+      "translation": "故障造成延误。",
+      "note": "lead to + 名词／-ing"
+    },
+    {
+      "cat": "动词",
+      "pattern": "result in",
+      "example": "The change resulted in lower costs.",
+      "translation": "变化带来了更低成本。",
+      "note": "引出结果"
+    },
+    {
+      "cat": "动词",
+      "pattern": "result from",
+      "example": "The error resulted from poor calibration.",
+      "translation": "误差由不良校准引起。",
+      "note": "引出原因"
+    },
+    {
+      "cat": "动词",
+      "pattern": "account for",
+      "example": "This factor accounts for 20% of the variance.",
+      "translation": "这个因素解释了方差的 20%。",
+      "note": "解释原因或占某比例"
+    },
+    {
+      "cat": "动词",
+      "pattern": "distinguish ... from",
+      "example": "We distinguish signal from noise.",
+      "translation": "我们区分信号与噪声。",
+      "note": "也可 distinguish between A and B"
+    },
+    {
+      "cat": "动词",
+      "pattern": "compare ... with",
+      "example": "Compare these results with the baseline.",
+      "translation": "将结果与基准比较。",
+      "note": "compare to 也可表示比较；to 另有“比作”含义"
+    },
+    {
+      "cat": "动词",
+      "pattern": "agree with",
+      "example": "I agree with your conclusion.",
+      "translation": "我同意你的结论。",
+      "note": "赞同人或观点"
+    },
+    {
+      "cat": "动词",
+      "pattern": "agree on",
+      "example": "We agreed on a meeting date.",
+      "translation": "我们商定了开会日期。",
+      "note": "就某事项达成一致"
+    },
+    {
+      "cat": "动词",
+      "pattern": "agree to",
+      "example": "They agreed to the terms.",
+      "translation": "他们同意了条款。",
+      "note": "接受提议/条款"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "interested in",
+      "example": "I'm interested in linguistics.",
+      "translation": "我对语言学感兴趣。",
+      "note": "后可跟 -ing"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "good at",
+      "example": "She's good at explaining physics.",
+      "translation": "她擅长解释物理。",
+      "note": "good at + 名词／-ing"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "responsible for",
+      "example": "Who is responsible for safety?",
+      "translation": "谁负责安全？",
+      "note": "职责对象用 for"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "aware of",
+      "example": "We were aware of the risk.",
+      "translation": "我们知道这个风险。",
+      "note": "awareness 的对象"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "familiar with",
+      "example": "I'm familiar with the method.",
+      "translation": "我熟悉这个方法。",
+      "note": "事物对人熟悉则可以说 familiar to sb"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "similar to",
+      "example": "The results are similar to each other.",
+      "translation": "结果彼此相似。",
+      "note": "一般用 similar to"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "different from",
+      "example": "This method is different from the old one.",
+      "translation": "这个方法与旧方法不同。",
+      "note": "不同英语变体亦有 different to/than"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "capable of",
+      "example": "The instrument is capable of measuring tiny changes.",
+      "translation": "仪器能够测量微小变化。",
+      "note": "capable of + -ing"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "afraid of",
+      "example": "He is afraid of flying.",
+      "translation": "他害怕乘飞机。",
+      "note": "afraid of + -ing"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "proud of",
+      "example": "They are proud of their work.",
+      "translation": "他们为工作感到自豪。",
+      "note": "固定搭配"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "satisfied with",
+      "example": "We're satisfied with the results.",
+      "translation": "我们对结果满意。",
+      "note": "常用 satisfied with sth"
+    },
+    {
+      "cat": "名词",
+      "pattern": "reason for",
+      "example": "What is the reason for the change?",
+      "translation": "为什么会发生变化？",
+      "note": "reason for + 名词"
+    },
+    {
+      "cat": "名词",
+      "pattern": "cause of",
+      "example": "They investigated the cause of the failure.",
+      "translation": "他们调查了故障原因。",
+      "note": "cause of + 结果"
+    },
+    {
+      "cat": "名词",
+      "pattern": "effect on",
+      "example": "We measured the effect on resolution.",
+      "translation": "我们测量对分辨率的影响。",
+      "note": "effect on + 受影响对象"
+    },
+    {
+      "cat": "名词",
+      "pattern": "increase in",
+      "example": "There was an increase in temperature.",
+      "translation": "温度上升了。",
+      "note": "increase in + 变化的量"
+    },
+    {
+      "cat": "名词",
+      "pattern": "impact on",
+      "example": "The decision had an impact on efficiency.",
+      "translation": "决定影响了效率。",
+      "note": "impact on + 受影响对象"
+    },
+    {
+      "cat": "名词",
+      "pattern": "solution to",
+      "example": "The team found a solution to the problem.",
+      "translation": "团队找到了解决问题的方法。",
+      "note": "常见搭配 solution to"
+    },
+    {
+      "cat": "名词",
+      "pattern": "approach to",
+      "example": "This is an approach to reducing waste.",
+      "translation": "这是一种减少浪费的方法。",
+      "note": "to 是介词，后接 -ing"
+    },
+    {
+      "cat": "名词",
+      "pattern": "access to",
+      "example": "Students have access to the library.",
+      "translation": "学生可以使用图书馆。",
+      "note": "to 是介词"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "in charge of",
+      "example": "She is in charge of the project.",
+      "translation": "她负责这个项目。",
+      "note": "负责或管理"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "on behalf of",
+      "example": "I spoke on behalf of our team.",
+      "translation": "我代表团队发言。",
+      "note": "代表团队或个人"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "in accordance with",
+      "example": "Tests followed the protocol in accordance with the rules.",
+      "translation": "测试依照规定遵循规程。",
+      "note": "正式写作"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "with respect to",
+      "example": "The methods differ with respect to precision.",
+      "translation": "方法在精度方面有不同。",
+      "note": "相当于“就……而言”，偏正式"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "in terms of",
+      "example": "The options differ in terms of cost.",
+      "translation": "选项在成本方面不同。",
+      "note": "某个评价维度"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "by means of",
+      "example": "The data were obtained by means of a survey.",
+      "translation": "数据通过调查取得。",
+      "note": "借助特定手段"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "in contrast to",
+      "example": "In contrast to the first sample, the second was stable.",
+      "translation": "与第一个样本不同，第二个样本稳定。",
+      "note": "作对照"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "in addition to",
+      "example": "In addition to the lecture, we had a workshop.",
+      "translation": "除了讲座，还有研讨会。",
+      "note": "增加一个项目"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "on the basis of",
+      "example": "The decision was made on the basis of evidence.",
+      "translation": "该决定是依据证据作出的。",
+      "note": "表示决策依据"
+    },
+    {
+      "cat": "动词",
+      "pattern": "attribute ... to",
+      "example": "The team attributed the drift to temperature changes.",
+      "translation": "团队将漂移归因于温度变化。",
+      "note": "attribute A to B：将 A 归因于 B"
+    },
+    {
+      "cat": "动词",
+      "pattern": "comply with",
+      "example": "All sites must comply with the safety requirements.",
+      "translation": "所有站点必须遵守安全要求。",
+      "note": "comply with + 规定、要求"
+    },
+    {
+      "cat": "动词",
+      "pattern": "object to",
+      "example": "Several residents objected to closing the library.",
+      "translation": "几位居民反对关闭图书馆。",
+      "note": "to 为介词，后接名词或 -ing"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "susceptible to",
+      "example": "The circuit is susceptible to interference.",
+      "translation": "该电路容易受到干扰。",
+      "note": "susceptible to + 不良影响、疾病等"
+    },
+    {
+      "cat": "形容词",
+      "pattern": "consistent with",
+      "example": "The measurements are consistent with the prediction.",
+      "translation": "测量结果与预测一致。",
+      "note": "一致不等于证明预测正确"
+    },
+    {
+      "cat": "名词",
+      "pattern": "constraint on",
+      "example": "The budget imposes a constraint on the design.",
+      "translation": "预算对设计构成限制。",
+      "note": "constraint on + 受限制的对象"
+    },
+    {
+      "cat": "名词",
+      "pattern": "contribution to",
+      "example": "We estimated the noise contribution to the uncertainty.",
+      "translation": "我们估算了噪声对不确定度的贡献。",
+      "note": "contribution to + 结果或整体"
+    },
+    {
+      "cat": "固定表达",
+      "pattern": "in response to",
+      "example": "The schedule changed in response to new information.",
+      "translation": "日程根据新信息作出了调整。",
+      "note": "表示对事件或信息作出反应"
+    }
+  ],
+  "questions": [
+    {
+      "q": "We have lived here ___ 2021.",
+      "options": [
+        "since",
+        "for",
+        "during"
+      ],
+      "answer": "since",
+      "why": "since 后接起点；for 后接时长。"
+    },
+    {
+      "q": "She waited ___ the meeting ended.",
+      "options": [
+        "until",
+        "by",
+        "during"
+      ],
+      "answer": "until",
+      "why": "等待持续到会议结束。"
+    },
+    {
+      "q": "Please send the file ___ 5 p.m.",
+      "options": [
+        "by",
+        "until",
+        "during"
+      ],
+      "answer": "by",
+      "why": "“最迟完成”用 by。"
+    },
+    {
+      "q": "He was born ___ July.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": "in",
+      "why": "月份用 in。"
+    },
+    {
+      "q": "The train leaves ___ 8:30.",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer": "at",
+      "why": "时间点用 at。"
+    },
+    {
+      "q": "We met ___ Monday morning.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answer": "on",
+      "why": "带具体星期的上午用 on。"
+    },
+    {
+      "q": "The class was interrupted ___ the lecture.",
+      "options": [
+        "during",
+        "for",
+        "since"
+      ],
+      "answer": "during",
+      "why": "during 后接事件名词。"
+    },
+    {
+      "q": "They lived abroad ___ three years.",
+      "options": [
+        "for",
+        "since",
+        "during"
+      ],
+      "answer": "for",
+      "why": "持续长度用 for。"
+    },
+    {
+      "q": "The cat was on the floor, then jumped ___ the top of the table.",
+      "options": [
+        "onto",
+        "in",
+        "under"
+      ],
+      "answer": "onto",
+      "why": "onto 强调移动到表面。"
+    },
+    {
+      "q": "There is a stain ___ the wall.",
+      "options": [
+        "on",
+        "at",
+        "into"
+      ],
+      "answer": "on",
+      "why": "表面接触用 on。"
+    },
+    {
+      "q": "She is waiting ___ the bus stop.",
+      "options": [
+        "at",
+        "on",
+        "into"
+      ],
+      "answer": "at",
+      "why": "地点定位用 at。"
+    },
+    {
+      "q": "We walked ___ the tunnel from one end to the other, staying inside it.",
+      "options": [
+        "through",
+        "above",
+        "onto"
+      ],
+      "answer": "through",
+      "why": "through 强调从内部穿过。"
+    },
+    {
+      "q": "We walked ___ the bridge to reach the opposite bank.",
+      "options": [
+        "across",
+        "into",
+        "under"
+      ],
+      "answer": "across",
+      "why": "across 强调从一侧到另一侧。"
+    },
+    {
+      "q": "They cycled ___ the coast.",
+      "options": [
+        "along",
+        "through",
+        "into"
+      ],
+      "answer": "along",
+      "why": "沿着海岸线，用 along。"
+    },
+    {
+      "q": "The letter was written ___ Sam.",
+      "options": [
+        "by",
+        "with",
+        "to"
+      ],
+      "answer": "by",
+      "why": "执行者用 by。"
+    },
+    {
+      "q": "She wrote the letter ___ a pen, rather than a pencil.",
+      "options": [
+        "with",
+        "by",
+        "to"
+      ],
+      "answer": "with",
+      "why": "with 引出具体工具。"
+    },
+    {
+      "q": "The team agreed ___ a schedule.",
+      "options": [
+        "on",
+        "with",
+        "at"
+      ],
+      "answer": "on",
+      "why": "就日程达成一致，用 on。"
+    },
+    {
+      "q": "I agree ___ your interpretation.",
+      "options": [
+        "with",
+        "on",
+        "for"
+      ],
+      "answer": "with",
+      "why": "赞同观点，用 with。"
+    },
+    {
+      "q": "He is interested ___ learning English.",
+      "options": [
+        "in",
+        "to",
+        "at"
+      ],
+      "answer": "in",
+      "why": "interested in + -ing。"
+    },
+    {
+      "q": "They contributed ___ solving the issue.",
+      "options": [
+        "to",
+        "for",
+        "with"
+      ],
+      "answer": "to",
+      "why": "contribute to + -ing。"
+    },
+    {
+      "q": "The results depend ___ the method.",
+      "options": [
+        "on",
+        "at",
+        "for"
+      ],
+      "answer": "on",
+      "why": "depend on 是固定搭配。"
+    },
+    {
+      "q": "She applied ___ a scholarship.",
+      "options": [
+        "for",
+        "to",
+        "with"
+      ],
+      "answer": "for",
+      "why": "申请某奖学金：apply for。"
+    },
+    {
+      "q": "The formula applies ___ every sample.",
+      "options": [
+        "to",
+        "for",
+        "on"
+      ],
+      "answer": "to",
+      "why": "适用于对象：apply to。"
+    },
+    {
+      "q": "Everyone came ___ Alice, who stayed at home.",
+      "options": [
+        "except",
+        "besides",
+        "among"
+      ],
+      "answer": "except",
+      "why": "except 排除 Alice；besides 表示除此之外还包括。"
+    },
+    {
+      "q": "The outcome resulted ___ faulty sensors.",
+      "options": [
+        "from",
+        "in",
+        "at"
+      ],
+      "answer": "from",
+      "why": "引出原因用 result from。"
+    },
+    {
+      "q": "The change resulted ___ lower costs.",
+      "options": [
+        "in",
+        "from",
+        "at"
+      ],
+      "answer": "in",
+      "why": "引出结果用 result in。"
+    },
+    {
+      "q": "Despite ___ tired, she continued.",
+      "options": [
+        "being",
+        "to be",
+        "was"
+      ],
+      "answer": "being",
+      "why": "despite 后接名词/-ing。"
+    },
+    {
+      "q": "We arrived ___ London at noon.",
+      "options": [
+        "in",
+        "at",
+        "to"
+      ],
+      "answer": "in",
+      "why": "大城市、国家前多用 arrive in。"
+    },
+    {
+      "q": "We arrived ___ the airport at noon.",
+      "options": [
+        "at",
+        "to",
+        "in"
+      ],
+      "answer": "at",
+      "why": "具体地点用 arrive at。"
+    },
+    {
+      "q": "The instrument is capable ___ measuring tiny changes.",
+      "options": [
+        "of",
+        "to",
+        "for"
+      ],
+      "answer": "of",
+      "why": "capable of + -ing。"
+    },
+    {
+      "q": "We finished just ___ time to catch the train.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": "in",
+      "why": "in time 表及时赶上。"
+    },
+    {
+      "q": "The report attributes the error ___ a faulty sensor.",
+      "options": [
+        "to",
+        "with",
+        "for"
+      ],
+      "answer": "to",
+      "why": "attribute A to B：将 A 归因于 B。"
+    },
+    {
+      "q": "The equipment must comply ___ the safety requirements.",
+      "options": [
+        "with",
+        "to",
+        "at"
+      ],
+      "answer": "with",
+      "why": "comply with：遵守规定或要求。"
+    },
+    {
+      "q": "The residents objected ___ closing the library.",
+      "options": [
+        "to",
+        "for",
+        "at"
+      ],
+      "answer": "to",
+      "why": "object to + 名词或 -ing；to 为介词。"
+    },
+    {
+      "q": "The readings are consistent ___ the reference values.",
+      "options": [
+        "with",
+        "to",
+        "on"
+      ],
+      "answer": "with",
+      "why": "consistent with：与……一致。"
+    },
+    {
+      "q": "Please return the form ___ seven days of receiving it.",
+      "options": [
+        "within",
+        "since",
+        "during"
+      ],
+      "answer": "within",
+      "why": "within seven days of receiving it：从收到起七天内。"
+    },
+    {
+      "q": "They finished the hike ___ the sudden downpour.",
+      "options": [
+        "despite",
+        "although",
+        "because of"
+      ],
+      "answer": "despite",
+      "why": "despite 是介词，后接名词短语 the sudden downpour；although 需接完整从句。"
+    },
+    {
+      "q": "You will receive a confirmation email ___ 24 hours.",
+      "options": [
+        "within",
+        "until",
+        "during"
+      ],
+      "answer": "within",
+      "why": "within 表示“不超过某时限（在 24 小时之内）”。"
+    },
+    {
+      "q": "The bookstore is directly ___ the street from the station.",
+      "options": [
+        "across",
+        "through",
+        "along"
+      ],
+      "answer": "across",
+      "why": "表示在马路对面或横跨平面，用 across。"
+    },
+    {
+      "q": "The express train passes ___ three tunnels before reaching the coast.",
+      "options": [
+        "through",
+        "across",
+        "over"
+      ],
+      "answer": "through",
+      "why": "从隧道等立体空间内部穿过，用 through。"
+    },
+    {
+      "q": "She accepted the fellowship ___ her research team.",
+      "options": [
+        "on behalf of",
+        "in terms of",
+        "instead of"
+      ],
+      "answer": "on behalf of",
+      "why": "on behalf of 表示“代表某人或某团队”。"
+    },
+    {
+      "q": "___ the latest survey, remote reading habits have grown steadily.",
+      "options": [
+        "According to",
+        "Because of",
+        "In spite of"
+      ],
+      "answer": "According to",
+      "why": "引用调查报告或外部信源时用 according to。"
+    },
+    {
+      "q": "The two prototypes are very similar ___ energy efficiency.",
+      "options": [
+        "in terms of",
+        "on behalf of",
+        "out of"
+      ],
+      "answer": "in terms of",
+      "why": "in terms of 用于限定比较的维度（“就能源效率而言”）。"
+    },
+    {
+      "q": "___ editing the newsletter, he also manages the archive.",
+      "options": [
+        "In addition to",
+        "Instead of",
+        "Without"
+      ],
+      "answer": "In addition to",
+      "why": "表示“除……之外还（叠加）”，用 in addition to + -ing。"
+    },
+    {
+      "q": "He chose to cycle to work ___ driving through heavy traffic.",
+      "options": [
+        "instead of",
+        "in spite of",
+        "due to"
+      ],
+      "answer": "instead of",
+      "why": "表示取舍替代（“而不是开车”），用 instead of + -ing。"
+    },
+    {
+      "q": "Bilingual signs are posted ___ the entire campus.",
+      "options": [
+        "throughout",
+        "among",
+        "near"
+      ],
+      "answer": "throughout",
+      "why": "throughout 强调“遍布整个空间的各处”。"
+    },
+    {
+      "q": "The sudden flight delay was ___ a signal failure at the runway.",
+      "options": [
+        "due to",
+        "despite",
+        "via"
+      ],
+      "answer": "due to",
+      "why": "系动词 was 后引出客观原因，用 due to。"
+    },
+    {
+      "q": "Please submit the signed contract ___ the secure portal.",
+      "options": [
+        "via",
+        "per",
+        "as"
+      ],
+      "answer": "via",
+      "why": "via 表示“经由、通过某种渠道或平台”。"
+    },
+    {
+      "q": "The printer averages forty pages ___ minute.",
+      "options": [
+        "per",
+        "by",
+        "for"
+      ],
+      "answer": "per",
+      "why": "表示比率“每分钟”，用 per + 单数名词。"
+    },
+    {
+      "q": "She works ___ a senior translator at the publishing house.",
+      "options": [
+        "as",
+        "like",
+        "for"
+      ],
+      "answer": "as",
+      "why": "表示真实职务或身份用 as；like 仅表示“像……一样”。"
+    },
+    {
+      "q": "The project is already ten days ___ schedule.",
+      "options": [
+        "behind",
+        "below",
+        "under"
+      ],
+      "answer": "behind",
+      "why": "固定搭配 behind schedule 表示“落后于计划进度”。"
+    },
+    {
+      "q": "The responsibilities were shared evenly ___ five committee members.",
+      "options": [
+        "among",
+        "between",
+        "within"
+      ],
+      "answer": "among",
+      "why": "在三者以上的群体成员之间分配，通常用 among。"
+    },
+    {
+      "q": "That remark is completely ___ the point.",
+      "options": [
+        "beside",
+        "besides",
+        "beyond"
+      ],
+      "answer": "beside",
+      "why": "固定表达 beside the point 意为“偏离重点”。"
+    },
+    {
+      "q": "His explanation was ___ doubt once the records were verified.",
+      "options": [
+        "beyond",
+        "above",
+        "over"
+      ],
+      "answer": "beyond",
+      "why": "固定搭配 beyond doubt 表示“毫无疑问”。"
+    },
+    {
+      "q": "Trees lined both sides ___ the narrow riverbank.",
+      "options": [
+        "along",
+        "across",
+        "around"
+      ],
+      "answer": "along",
+      "why": "顺着河岸、道路等线状路径延伸，用 along。"
+    },
+    {
+      "q": "The cat jumped from the chair ___ the top shelf.",
+      "options": [
+        "onto",
+        "into",
+        "off"
+      ],
+      "answer": "onto",
+      "why": "强调移动到另一物体表面之上，用动态介词 onto。"
+    },
+    {
+      "q": "A sudden gust blew several papers ___ the balcony table.",
+      "options": [
+        "off",
+        "out of",
+        "below"
+      ],
+      "answer": "off",
+      "why": "脱离原本接触的表面，用 off。"
+    },
+    {
+      "q": "The pharmacy ran ___ bandages before the storm arrived.",
+      "options": [
+        "out of",
+        "off",
+        "without"
+      ],
+      "answer": "out of",
+      "why": "固定短语 run out of 表示“用光、耗尽”。"
+    },
+    {
+      "q": "Most citizens spoke out ___ the proposed zoning restriction.",
+      "options": [
+        "against",
+        "towards",
+        "beyond"
+      ],
+      "answer": "against",
+      "why": "表示反对某种提议或立场，用 against。"
+    },
+    {
+      "q": "Her attitude ___ constructive criticism has always been admirable.",
+      "options": [
+        "towards",
+        "against",
+        "until"
+      ],
+      "answer": "towards",
+      "why": "attitude towards ... 表示“对待某事的态度”。"
+    }
+  ],
+  "deep": {
+    "in": [
+      [
+        "空间：内部",
+        "The child is in the room.",
+        "孩子在房间里。",
+        "把房间看作有边界的容器。"
+      ],
+      [
+        "时间：期间",
+        "The conference takes place in November.",
+        "会议在十一月举行。",
+        "月份或较长时段也像有范围的容器。"
+      ],
+      [
+        "抽象：状态",
+        "The team is in trouble.",
+        "团队陷入困境。",
+        "处于某个情境，可理解为“置身其中”。"
+      ]
+    ],
+    "on": [
+      [
+        "空间：接触面",
+        "The label is on the bottle.",
+        "标签贴在瓶上。",
+        "关注物体与表面的接触。"
+      ],
+      [
+        "时间：日期",
+        "The exam is on Thursday.",
+        "考试在周四。",
+        "具体日期通常用 on，而不是 in。"
+      ],
+      [
+        "抽象：主题或依赖",
+        "The report focuses on costs.",
+        "报告聚焦成本。",
+        "注意力或活动指向某一对象；该搭配要整体记忆。"
+      ]
+    ],
+    "at": [
+      [
+        "位置：定位点",
+        "Wait at the entrance.",
+        "在入口处等。",
+        "不强调内部与表面，而是用地点定位。"
+      ],
+      [
+        "时间：时刻",
+        "The seminar begins at noon.",
+        "研讨会中午开始。",
+        "把一个时刻当作时间线上的点。"
+      ],
+      [
+        "活动：场所",
+        "She is at work.",
+        "她正在工作。",
+        "把地点理解为社会活动的场景。"
+      ]
+    ],
+    "for": [
+      [
+        "受益者",
+        "I baked a cake for my friend.",
+        "我为朋友做了蛋糕。",
+        "强调动作的受益者，不一定是递送终点。"
+      ],
+      [
+        "用途或目的",
+        "This tool is for measuring distance.",
+        "这个工具用于测距。",
+        "介词 for 后常接名词或 -ing。"
+      ],
+      [
+        "时间长度",
+        "They stayed for three weeks.",
+        "他们待了三个星期。",
+        "回答 how long，不回答从何时开始。"
+      ]
+    ],
+    "by": [
+      [
+        "手段",
+        "I commute by train.",
+        "我坐火车通勤。",
+        "交通工具一般用 by + 交通方式，注意 by car 而不是 by the car。"
+      ],
+      [
+        "执行者",
+        "The novel was written by her.",
+        "小说是她写的。",
+        "被动语态指明动作发出者。"
+      ],
+      [
+        "截止时间",
+        "Finish the task by Friday.",
+        "最迟周五完成任务。",
+        "最迟完成，不要求动作持续到周五。"
+      ]
+    ],
+    "with": [
+      [
+        "伴随",
+        "She traveled with her sister.",
+        "她和姐姐一起旅行。",
+        "表达共同出现。"
+      ],
+      [
+        "工具",
+        "Cut the paper with scissors.",
+        "用剪刀剪纸。",
+        "工具与执行者要区分：with scissors；by an artist。"
+      ],
+      [
+        "特征或态度",
+        "She spoke with confidence.",
+        "她自信地说话。",
+        "说明动作带有何种特征。"
+      ]
+    ],
+    "to": [
+      [
+        "方向或终点",
+        "Walk to the library.",
+        "走到图书馆。",
+        "朝向一个目的地。"
+      ],
+      [
+        "接受者",
+        "Give the book to Maya.",
+        "把书给 Maya。",
+        "接受者是物品流动的终点。"
+      ],
+      [
+        "固定关系",
+        "The result is similar to the previous one.",
+        "结果与前一个相似。",
+        "这里的 to 是介词；而 want to go 中的 to 是不定式标记。"
+      ]
+    ],
+    "of": [
+      [
+        "部分与整体",
+        "A chapter of the book is missing.",
+        "书中少了一章。",
+        "表达部分属于整体。"
+      ],
+      [
+        "属性或内容",
+        "A person of great courage.",
+        "一位非常勇敢的人。",
+        "说明某种性质、关系或内容。"
+      ],
+      [
+        "名词搭配",
+        "The cause of the failure is unclear.",
+        "故障原因尚不清楚。",
+        "cause of、a lack of 等需要整体记忆。"
+      ]
+    ],
+    "from": [
+      [
+        "来源",
+        "This cheese comes from France.",
+        "这种奶酪来自法国。",
+        "把来源看作运动或信息的起点。"
+      ],
+      [
+        "时间起点",
+        "The store is open from nine to six.",
+        "商店九点到六点营业。",
+        "常与 to / until 搭配构成范围。"
+      ],
+      [
+        "原因或分离",
+        "She recovered from the illness.",
+        "她病愈了。",
+        "表示离开某种不利状态；和 result from 的来源概念有关。"
+      ]
+    ],
+    "over": [
+      [
+        "跨越",
+        "A bridge passes over the road.",
+        "一座桥从道路上方跨过。",
+        "强调上方与跨越。"
+      ],
+      [
+        "覆盖",
+        "Put a blanket over the child.",
+        "给孩子盖上毯子。",
+        "强调表面覆盖。"
+      ],
+      [
+        "程度或期间",
+        "Costs rose over the year.",
+        "这一年里成本上升了。",
+        "over 既可表示一段期间，也可表示超出界限，如 over 100。"
+      ]
+    ],
+    "under": [
+      [
+        "下方",
+        "The box is under the bed.",
+        "盒子在床下。",
+        "位置低于另一事物。"
+      ],
+      [
+        "权力或规则",
+        "The project is under review.",
+        "项目正在接受审查。",
+        "表示受某种流程或管辖。"
+      ],
+      [
+        "数量界限",
+        "Entry is free for children under 12.",
+        "十二岁以下儿童免费。",
+        "表示不足一个阈值。"
+      ]
+    ],
+    "since": [
+      [
+        "开始时点",
+        "I have known her since 2019.",
+        "我自 2019 年起认识她。",
+        "回答 from when；经常与完成时搭配。"
+      ],
+      [
+        "与 for 区分",
+        "I have waited for an hour.",
+        "我已经等了一个小时。",
+        "for 强调持续长度；不能写 since an hour。"
+      ],
+      [
+        "另一词性",
+        "Since it was late, we left.",
+        "因为时间晚了，我们离开了。",
+        "此处 since 是连词（因为），不是时间介词。"
+      ]
+    ],
+    "during": [
+      [
+        "事件期间",
+        "I took notes during the talk.",
+        "我在讲座期间记笔记。",
+        "回答什么时候发生。"
+      ],
+      [
+        "贯穿时期",
+        "Attendance rose during the summer.",
+        "夏季期间参与人数增加。",
+        "不必意味着整个时期每时每刻都在发生。"
+      ],
+      [
+        "与 for 区分",
+        "We studied for three hours.",
+        "我们学习了三个小时。",
+        "数量化的持续时长一般用 for，而不是 during。"
+      ]
+    ],
+    "between": [
+      [
+        "两者之间",
+        "Place the book between the boxes.",
+        "把书放在两个盒子之间。",
+        "两个明确对象之间。"
+      ],
+      [
+        "多方明确关系",
+        "Negotiations continued between five countries.",
+        "五国之间继续谈判。",
+        "between 也可以用于三个及以上明确对象。"
+      ],
+      [
+        "与 among 区分",
+        "Anxiety spread among the students.",
+        "焦虑在学生群体中蔓延。",
+        "among 把成员当整体群体。"
+      ]
+    ],
+    "into": [
+      [
+        "进入内部",
+        "She walked into the room.",
+        "她走进房间。",
+        "与 in 的静态位置意义对比。"
+      ],
+      [
+        "状态变化",
+        "Water turns into ice.",
+        "水变成冰。",
+        "把变化理解为进入新状态。"
+      ],
+      [
+        "分类",
+        "Divide the class into groups.",
+        "把班级分成小组。",
+        "结果形成新的分组。"
+      ]
+    ],
+    "about": [
+      [
+        "抽象：主题与内容",
+        "We talked about the proposal.",
+        "我们讨论了这项提案。",
+        "围绕某一议题展开讨论、思考或写作。"
+      ],
+      [
+        "数量：大致范围",
+        "About forty people attended the seminar.",
+        "大约四十人参加了研讨会。",
+        "表示接近某个数值，不强调精确边界。"
+      ],
+      [
+        "空间：四处分布",
+        "Books were scattered about the study.",
+        "书房里到处散落着书。",
+        "在某一区域内不规则地分布或活动。"
+      ]
+    ],
+    "above": [
+      [
+        "空间：高于某基准",
+        "The cabin sits above the timberline.",
+        "小屋位于林木线之上。",
+        "强调垂直高度高于参照物，不要求正上方或接触。"
+      ],
+      [
+        "刻度：超过标准",
+        "Inflation stayed above three percent.",
+        "通胀率维持在百分之三以上。",
+        "用于温度、分数、平均线等抽象标尺。"
+      ],
+      [
+        "抽象：超越与优先",
+        "Integrity stands above short-term profit.",
+        "诚信高于短期利益。",
+        "表示在价值、地位或品格上超出某一层面。"
+      ]
+    ],
+    "below": [
+      [
+        "空间：低于某水平",
+        "The pipes run below the floorboards.",
+        "管道铺设在地板下方。",
+        "侧重水平面或基准线之下，对应 above。"
+      ],
+      [
+        "刻度：低于标准值",
+        "Temperatures dropped below zero overnight.",
+        "夜间气温降至零度以下。",
+        "常用于气温、海平面、平均分等数值比较。"
+      ],
+      [
+        "等级：低于某层级",
+        "Subtitles appear below the main heading.",
+        "副标题位于主标题下方。",
+        "可指版面顺序、职级或标准等级靠下。"
+      ]
+    ],
+    "behind": [
+      [
+        "空间：在背面或后方",
+        "The garden lies behind the brick wall.",
+        "花园在砖墙后面。",
+        "参照物挡在前面，形成视线或位置上的先后。"
+      ],
+      [
+        "进度：落后于计划",
+        "Construction is two weeks behind schedule.",
+        "工程进度比计划落后了两周。",
+        "把时间进度想象成向前推进的队列。"
+      ],
+      [
+        "抽象：背后原因与支持",
+        "Several foundations are behind the research.",
+        "多家基金会在背后支持这项研究。",
+        "引申为推动某事的幕后力量或真实动因。"
+      ]
+    ],
+    "beside": [
+      [
+        "空间：紧挨身旁",
+        "She set her notebook beside the lamp.",
+        "她把笔记本放在台灯旁边。",
+        "强调近距离并排，注意与 besides（此外）区分。"
+      ],
+      [
+        "比较：放在一起对照",
+        "Beside his earlier drafts, this version feels crisp.",
+        "与他早期的草稿相比，这一版显得很利落。",
+        "把两件事物并置时自然引出对比含义。"
+      ],
+      [
+        "习语：偏离与失控",
+        "That detail is beside the point.",
+        "那个细节偏离了重点。",
+        "固定表达 beside the point / beside oneself 需整体记忆。"
+      ]
+    ],
+    "near": [
+      [
+        "空间：距离较近",
+        "The clinic is near the subway exit.",
+        "诊所在地铁口附近。",
+        "不要求紧贴，只强调在步行或视线可及的近处。"
+      ],
+      [
+        "时间：临近节点",
+        "Tension rose near the end of the debate.",
+        "辩论临近尾声时气氛变得紧张。",
+        "把时间点看作即将抵达的位置。"
+      ],
+      [
+        "程度：接近某状态",
+        "The orchestra came near perfection tonight.",
+        "乐团今晚的演奏近乎完美。",
+        "用于表达接近某种结果或极限状态。"
+      ]
+    ],
+    "among": [
+      [
+        "空间：身处群体之中",
+        "Wildflowers grew among the tall grasses.",
+        "野花长在高草丛中。",
+        "通常用于三者及以上或模糊成片的集合内部。"
+      ],
+      [
+        "分配：在成员间共享",
+        "The workload was divided fairly among four editors.",
+        "工作量在四位编辑之间公平分配。",
+        "表示资源、责任在群体内部流转。"
+      ],
+      [
+        "范围：属于其中之一",
+        "She ranks among the most cited linguists.",
+        "她位列被引用最多的语言学家之列。",
+        "用来界定某人或某物所属的群体范围。"
+      ]
+    ],
+    "through": [
+      [
+        "空间：从内部穿过",
+        "The train sped through the mountain tunnel.",
+        "火车疾驰穿过山洞。",
+        "强调进入立体空间并从另一端穿出。"
+      ],
+      [
+        "时间：贯穿全程",
+        "He worked steadily through the winter.",
+        "整个冬天他都在稳步工作。",
+        "表示从头到尾持续经历某一时间段。"
+      ],
+      [
+        "方式：经由与凭借",
+        "We located the manuscript through a local archive.",
+        "我们通过当地档案馆找到了手稿。",
+        "引申为达成目标的渠道、媒介或原因。"
+      ]
+    ],
+    "across": [
+      [
+        "空间：横跨平面",
+        "A wooden footbridge stretches across the stream.",
+        "一座木制人行桥横跨小溪。",
+        "强调在二维表面从一侧到另一侧，对比 through。"
+      ],
+      [
+        "位置：在另一侧",
+        "The bookstore is right across the avenue.",
+        "书店就在马路对面。",
+        "用于指出参照物对面的方位。"
+      ],
+      [
+        "覆盖：遍及某范围",
+        "The policy applies across all regional offices.",
+        "该政策适用于所有地区办事处。",
+        "引申为覆盖整个组织、行业或年龄层。"
+      ]
+    ],
+    "along": [
+      [
+        "空间：顺着线状延伸",
+        "Lanterns hung along the canal.",
+        "运河沿岸挂着灯笼。",
+        "搭配道路、河流、海岸线等线状地形。"
+      ],
+      [
+        "过程：沿着某进程",
+        "They refined the design along the way.",
+        "他们在推进过程中不断完善设计。",
+        "把做事过程视作前进的路径。"
+      ],
+      [
+        "抽象：顺应与一致",
+        "The proposal moved along familiar lines.",
+        "这项提案大体沿用了熟悉的思路。",
+        "常见搭配 along these lines / along with。"
+      ]
+    ],
+    "around": [
+      [
+        "空间：环绕外围",
+        "Chairs were arranged around the conference table.",
+        "椅子围着会议桌摆放。",
+        "描绘围绕中心点形成的圈状空间。"
+      ],
+      [
+        "活动：在某区域转悠",
+        "We spent the afternoon walking around the old quarter.",
+        "我们一下午都在老城区漫步。",
+        "表示在某范围内不固定方向地移动。"
+      ],
+      [
+        "数值：大约左右",
+        "The flight takes around six hours.",
+        "这趟航班大约需要六小时。",
+        "口语和书面语中均常用于估算时间或数量。"
+      ]
+    ],
+    "onto": [
+      [
+        "方向：移动到表面上",
+        "The cat leaped onto the windowsill.",
+        "猫一跃跳上了窗台。",
+        "比 on 更强调“从别处移到表面”的动态过程。"
+      ],
+      [
+        "转移：转至新载体",
+        "Copy the final archive onto an external drive.",
+        "把最终归档复制到外置硬盘上。",
+        "常用于数据、责任或焦点向新对象转移。"
+      ],
+      [
+        "抽象：察觉线索",
+        "Investigators were quickly onto the discrepancy.",
+        "调查人员很快察觉到了这处出入。",
+        "口语表达 be onto something 表示“发现眉目”。"
+      ]
+    ],
+    "off": [
+      [
+        "空间：脱离表面",
+        "A gust of wind blew the notes off the desk.",
+        "一阵风把笔记从桌上吹落。",
+        "与 on 相对，核心画面是“离开接触面”。"
+      ],
+      [
+        "位置：离开主干或海岸",
+        "They anchored a mile off the coast.",
+        "他们在离岸一英里处抛锚。",
+        "表示与主路、海岸或基准线保持一小段距离。"
+      ],
+      [
+        "抽象：偏离与减免",
+        "The speaker wandered off the main topic.",
+        "演讲者偏离了主题。",
+        "可引申为偏离正题、暂停工作或价格折扣。"
+      ]
+    ],
+    "out of": [
+      [
+        "方向：从内部出来",
+        "She stepped out of the elevator into the lobby.",
+        "她走出电梯来到大堂。",
+        "与 into 相对，强调由内向外的移动。"
+      ],
+      [
+        "状态：脱离或耗尽",
+        "The clinic ran out of vaccine doses by noon.",
+        "诊所到中午就用光了疫苗。",
+        "高频结构 out of stock / out of danger / out of reach。"
+      ],
+      [
+        "原因：出于某种动机",
+        "He asked out of genuine curiosity.",
+        "他这么问是出于真诚的好奇。",
+        "表示行为发源于某种情绪、原料或比例（nine out of ten）。"
+      ]
+    ],
+    "against": [
+      [
+        "空间：紧靠承托",
+        "Lean the ladder firmly against the wall.",
+        "把梯子稳稳靠在墙上。",
+        "两个物体相互抵住并产生反作用力。"
+      ],
+      [
+        "立场：反对与对抗",
+        "Most residents voted against the zoning change.",
+        "多数居民投票反对分区变更。",
+        "由物理阻力引申为观点、规则或竞争上的对立。"
+      ],
+      [
+        "对比：以某背景衬托",
+        "The white sail stood out against the dark sea.",
+        "白帆在深色海面的映衬下格外醒目。",
+        "也用于衡量基准（measured against prior results）。"
+      ]
+    ],
+    "within": [
+      [
+        "空间：限定范围之内",
+        "All facilities lie within walking distance.",
+        "所有设施都在步行可达范围内。",
+        "比 in 更强调不越过明确边界。"
+      ],
+      [
+        "时间：不超过某时限",
+        "You will receive a reply within 48 hours.",
+        "你将在 48 小时内收到回复。",
+        "表示截至期限前完成，不超出上限。"
+      ],
+      [
+        "能力：在限度之内",
+        "The renovation stayed within our annual budget.",
+        "翻修费用控制在年度预算之内。",
+        "常搭配 within reach / within reason / within budget。"
+      ]
+    ],
+    "without": [
+      [
+        "缺失：不具备某物",
+        "Do not submit the report without verified citations.",
+        "不要在没有核实引文的情况下提交报告。",
+        "最直接表示条件、工具或伴随物的缺席。"
+      ],
+      [
+        "方式：未做某事（接动名词）",
+        "She solved the puzzle without checking the hints.",
+        "她没看提示就解开了谜题。",
+        "后接 -ing 结构，简洁替代“在没有……的情况下”。"
+      ],
+      [
+        "假设：若非某因素",
+        "Without early rainfall, the harvest would have failed.",
+        "如果没有早雨，今年的收成就会颗粒无收。",
+        "常与虚拟语气连用，引出隐含条件。"
+      ]
+    ],
+    "until": [
+      [
+        "时间：持续到某节点",
+        "The reading room stays open until midnight.",
+        "阅览室一直开放到午夜。",
+        "动作或状态延续到终点才停止，区别于 by。"
+      ],
+      [
+        "否定：直到……才",
+        "We did not publish the findings until the peer review ended.",
+        "直到同行评审结束，我们才发表研究结果。",
+        "not ... until 是英文极高频的时间转折结构。"
+      ],
+      [
+        "顺序：推迟至某刻",
+        "Hold your questions until the end of the briefing.",
+        "请把问题留到简报结束后提出。",
+        "常与 wait、stay、postpone、delay 等延续动词搭配。"
+      ]
+    ],
+    "before": [
+      [
+        "时间：早于某刻",
+        "Review the checklist before boarding.",
+        "登机前请核对清单。",
+        "表示时间先后，可接名词或 -ing 短语。"
+      ],
+      [
+        "空间：在……面前",
+        "The witness testified before the committee.",
+        "证人在委员会面前作证。",
+        "正式书面语中常指在权威机构或众人面前。"
+      ],
+      [
+        "优先：先于某事",
+        "Safety always comes before speed.",
+        "安全永远排在速度之前。",
+        "表达排序或重要性上的优先次序。"
+      ]
+    ],
+    "after": [
+      [
+        "时间：晚于某刻",
+        "We revised the draft after the workshop.",
+        "研讨会后我们修改了初稿。",
+        "表示事件发生顺序，对比 before。"
+      ],
+      [
+        "追随：紧跟或追求",
+        "The journalist went after the primary source.",
+        "记者追查第一手信源。",
+        "引申为追赶、照料（look after）或追求目标。"
+      ],
+      [
+        "依照：仿照或命名",
+        "The telescope is named after an astronomer.",
+        "这台望远镜以一位天文学家的名字命名。",
+        "固定搭配 named after / modeled after。"
+      ]
+    ],
+    "throughout": [
+      [
+        "时间：自始至终",
+        "She remained calm throughout the negotiation.",
+        "整个谈判过程中她始终保持冷静。",
+        "比 during 更强调“从头到尾无间断”。"
+      ],
+      [
+        "空间：遍布各处",
+        "Bilingual signs are posted throughout the museum.",
+        "博物馆各处都设有双语标识。",
+        "强调覆盖整个空间的每一个角落。"
+      ],
+      [
+        "文本：贯穿全篇",
+        "That motif recurs throughout the novel.",
+        "这一母题贯穿整部小说。",
+        "用于作品、演讲或研究报告中的整体一致性。"
+      ]
+    ],
+    "despite": [
+      [
+        "让步：不顾困难",
+        "They finished the trail despite the heavy rain.",
+        "尽管下着大雨，他们还是走完了步道。",
+        "介词词性，直接接名词或动名词，不可加 of。"
+      ],
+      [
+        "对比：与预期相反",
+        "Despite its compact size, the speaker delivers rich bass.",
+        "尽管体积小巧，这款音箱的低音依然饱满。",
+        "突出事实与常理推断之间的反差。"
+      ],
+      [
+        "结构：despite the fact that",
+        "Despite the fact that funds were tight, quality never slipped.",
+        "尽管资金紧张，质量却从未下降。",
+        "需要接完整从句时用 despite the fact that 或改用 although。"
+      ]
+    ],
+    "beyond": [
+      [
+        "空间：在更远处",
+        "Snowy peaks rose beyond the valley.",
+        "山谷彼端矗立着雪峰。",
+        "越过可见界线或已知地点的更远区域。"
+      ],
+      [
+        "能力：超出限度",
+        "The repair is beyond my technical expertise.",
+        "这项维修超出了我的技术能力。",
+        "高频结构 beyond control / beyond doubt / beyond repair。"
+      ],
+      [
+        "延伸：除……之外",
+        "The grant covers travel beyond basic tuition.",
+        "这笔资助除基本学费外还涵盖差旅费。",
+        "在学术写作中常用于引出更深一层的维度。"
+      ]
+    ],
+    "towards": [
+      [
+        "方向：朝向目标",
+        "We walked towards the harbor at dusk.",
+        "黄昏时我们朝港口走去。",
+        "强调行进方向，不保证最终到达；美式常拼作 toward。"
+      ],
+      [
+        "态度：对待某人某事",
+        "Her attitude towards feedback is remarkably open.",
+        "她对待反馈的态度非常开放。",
+        "名词 attitude / approach / policy 后常用 towards。"
+      ],
+      [
+        "进展：趋向与资助",
+        "Every contribution goes towards the scholarship fund.",
+        "每一笔捐款都将用于奖学金项目。",
+        "表示资源流向或朝某一阶段推进。"
+      ]
+    ],
+    "via": [
+      [
+        "路线：途经某地",
+        "The overnight train travels to Zurich via Basel.",
+        "夜班火车经由巴塞尔前往苏黎世。",
+        "简洁说明中转节点。"
+      ],
+      [
+        "媒介：通过某种渠道",
+        "Please send the signed form via email.",
+        "请通过电子邮件发送签署好的表格。",
+        "常用于通信方式、平台或技术接口。"
+      ],
+      [
+        "机制：借由某途径",
+        "Plants absorb nitrogen via their root systems.",
+        "植物通过根系吸收氮元素。",
+        "在科技与学术说明中表示作用路径。"
+      ]
+    ],
+    "per": [
+      [
+        "比率：每一单位",
+        "The printer outputs thirty pages per minute.",
+        "这台打印机每分钟输出三十页。",
+        "后接单数可数名词，不加冠词（per hour / per capita）。"
+      ],
+      [
+        "分配：按人或按件",
+        "Admission is twelve dollars per visitor.",
+        "门票每位游客十二美元。",
+        "用于报价、配额与统计指标。"
+      ],
+      [
+        "依据：按照（较正式）",
+        "The shipment was packed as per your instructions.",
+        "货物已按您的指示打包。",
+        "商务信函常见 as per / per our agreement。"
+      ]
+    ],
+    "as": [
+      [
+        "身份：作为某角色",
+        "She serves as chief archivist for the museum.",
+        "她担任博物馆的首席档案员。",
+        "强调真实身份或职务，区别于表示相似的 like。"
+      ],
+      [
+        "功能：充当某用途",
+        "The old warehouse now doubles as a studio.",
+        "这座旧仓库如今兼作工作室。",
+        "说明物体在特定语境中发挥的实际作用。"
+      ],
+      [
+        "时间与阶段：在某时期",
+        "As a student, he translated short essays.",
+        "学生时代他曾翻译过短篇散文。",
+        "简洁交代某人处于特定人生阶段。"
+      ]
+    ],
+    "like": [
+      [
+        "相似：像……一样",
+        "The fabric feels like brushed cotton.",
+        "这种面料摸起来像磨毛棉。",
+        "侧重外观、声音或特征的相似，并非真实身份。"
+      ],
+      [
+        "举例：例如",
+        "Root crops like carrots and beets store well.",
+        "胡萝卜、甜菜等根茎作物很耐储存。",
+        "口语和一般说明文中常用来自然举例。"
+      ],
+      [
+        "典型：符合某人风格",
+        "It is just like her to double-check every footnote.",
+        "逐条核对脚注真符合她的风格。",
+        "结构 like sb. to do 表示“很像某人的作风”。"
+      ]
+    ],
+    "according to": [
+      [
+        "信源：据某人或某报告",
+        "According to the census, urban transit use rose.",
+        "根据人口普查，城市公共交通使用率上升了。",
+        "引用外部资料或他人观点，不用于 according to me。"
+      ],
+      [
+        "标准：依照某规则",
+        "Entries are sorted according to publication date.",
+        "词条按出版日期排序。",
+        "表示分类、评分或分配所遵循的依据。"
+      ],
+      [
+        "比例：视情况而定",
+        "Fees vary according to household income.",
+        "费用根据家庭收入有所不同。",
+        "强调随某一变量同步变化。"
+      ]
+    ],
+    "because of": [
+      [
+        "直接原因：由于某事",
+        "The ferry was canceled because of dense fog.",
+        "由于大雾，渡轮取消了。",
+        "复合介词，后接名词短语；接完整从句用 because。"
+      ],
+      [
+        "人物影响：因为某人",
+        "We discovered the café because of her recommendation.",
+        "因为她的推荐，我们发现了这家咖啡馆。",
+        "可引出促成结果的关键人物或事件。"
+      ],
+      [
+        "语域辨析：中性通用",
+        "Sales dipped because of supply delays.",
+        "由于供应延误，销量出现下滑。",
+        "比 owing to 更口语自然，可放在句首或句中。"
+      ]
+    ],
+    "in spite of": [
+      [
+        "让步：尽管存在阻碍",
+        "They kept the library open in spite of budget cuts.",
+        "尽管预算削减，他们仍维持图书馆开放。",
+        "与 despite 同义，后接名词或动名词。"
+      ],
+      [
+        "反差：出乎意料",
+        "In spite of his quiet manner, he led the debate.",
+        "尽管他举止温和，却主导了整场辩论。",
+        "用于强化前后事实的对照张力。"
+      ],
+      [
+        "固定表达：in spite of oneself",
+        "She smiled in spite of herself.",
+        "她不由自主地笑了起来。",
+        "表示“克制不住、不由自主地”。"
+      ]
+    ],
+    "due to": [
+      [
+        "系表原因：归因于",
+        "The power outage was due to a fallen line.",
+        "停电是由电线倒塌引起的。",
+        "传统书面语法最推荐跟在 be 动词后作表语。"
+      ],
+      [
+        "客观解释：用于公告与报告",
+        "Flights are delayed due to severe crosswinds.",
+        "受强侧风影响，航班延误。",
+        "现代英语中也广泛用于名词短语和正式通告。"
+      ],
+      [
+        "区别：到期与应付",
+        "The final manuscript is due to the editor on Friday.",
+        "终稿需于周五前交至编辑。",
+        "注意形容词 due 还有“到期、应得”之意，勿混为一谈。"
+      ]
+    ],
+    "instead of": [
+      [
+        "替代对象：而非……",
+        "Use olive oil instead of butter in this sauce.",
+        "做这款酱汁时用橄榄油代替黄油。",
+        "后接名词、代词或动名词，对比副词 instead。"
+      ],
+      [
+        "替代动作：instead of doing",
+        "He walked home instead of calling a cab.",
+        "他没有叫车，而是走路回了家。",
+        "简洁表达“没有做 A 而做了 B”。"
+      ],
+      [
+        "语篇强调：突出选择",
+        "Instead of cutting staff, the firm retrained them.",
+        "公司没有裁员，而是对员工进行了再培训。",
+        "置于句首时能鲜明突出决策对比。"
+      ]
+    ],
+    "on behalf of": [
+      [
+        "代表立场：代表某人或组织",
+        "She accepted the award on behalf of the entire lab.",
+        "她代表整个实验室领取了奖项。",
+        "正式场合表示代理发言、签署或领奖。"
+      ],
+      [
+        "维护利益：为了某方利益",
+        "Advocates spoke on behalf of rural patients.",
+        "倡导者为乡村患者发声。",
+        "可引申为站在某群体立场争取权益。"
+      ],
+      [
+        "商务书信：高频落款",
+        "On behalf of the editorial board, thank you for reviewing.",
+        "谨代表编委会感谢您的审稿。",
+        "常见于致辞、声明与正式邮件。"
+      ]
+    ],
+    "in terms of": [
+      [
+        "限定维度：就……而言",
+        "The two models differ sharply in terms of battery life.",
+        "这两款机型在续航方面差异显著。",
+        "用来精准框定比较或评价的单一维度。"
+      ],
+      [
+        "量化换算：折合为",
+        "In terms of real purchasing power, wages barely moved.",
+        "按实际购买力计算，工资几乎没有增长。",
+        "常用于经济、数据与学术分析中的视角转换。"
+      ],
+      [
+        "写作提醒：避免空泛堆砌",
+        "Measure success in terms of retention, not clicks.",
+        "应以留存率而非点击量来衡量成效。",
+        "后接具体指标时最有力，避免无意义口头禅。"
+      ]
+    ],
+    "in addition to": [
+      [
+        "补充累加：除了……还有",
+        "In addition to French, she reads classical Latin.",
+        "除了法语，她还能阅读古典拉丁语。",
+        "相当于 besides，包含前者在内再追加一项。"
+      ],
+      [
+        "动名词搭配：除了做某事",
+        "In addition to teaching, he edits a quarterly journal.",
+        "除了教学，他还主编一份季刊。",
+        "注意 to 是介词，后面动词必须用 -ing 形式。"
+      ],
+      [
+        "对比辨析：区别于 except",
+        "In addition to the main text, three appendices are included.",
+        "除正文外，还附有三份附录。",
+        "in addition to 表示“加法”，except 表示“减法”。"
+      ]
+    ]
+  }
+}

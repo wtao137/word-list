@@ -1,0 +1,115 @@
+<section class="hidden" id="roots-page">
+  <div class="lex-section-bar">
+    <div role="navigation" aria-label="构词导航" class="root-trail" id="root-trail"></div>
+    <div class="root-head-actions">
+      <span class="root-head-count" id="roots-count">—</span>
+      <details class="lex-info-disclosure" id="root-method">
+        <summary>构词说明</summary>
+        <div class="lex-info-body">
+          <p>词根不等于相同的字母；前缀常改变方向或否定意义，后缀常改变词性。仅展示词库内已核对的构词实例。</p>
+        </div>
+      </details>
+      <button type="button" class="lex-tab-accent root-quiz-toggle" id="root-quiz-toggle" aria-pressed="false">构词速测</button>
+    </div>
+  </div>
+
+  <div id="root-browse-pane">
+    <div aria-label="选择构词类型" class="root-types" id="root-types"></div>
+
+    <div data-surface="panel" class="lex-query-tools" data-lex-search="root">
+      <span class="lex-query-count sr-only" id="lex-count-root">未设置条件</span>
+      <div class="root-filterbar" id="root-filterbar">
+        <label class="lex-search-field root-find">
+          <svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.25"></circle>
+            <path d="m15 15 5.2 5.2"></path>
+          </svg>
+          <input aria-label="搜索词根" autocomplete="off" id="root-search" placeholder="搜索词根、含义或单词" type="search"/>
+        </label>
+        <label class="root-lang lex-stacked-select">
+          <span class="lex-field-caption">构词类型</span>
+          <select id="root-type">
+            <option value="all">全部类型</option>
+            <option value="root">词根</option>
+            <option value="prefix">前缀</option>
+            <option value="suffix">后缀</option>
+          </select>
+        </label>
+        <label class="root-lang lex-stacked-select">
+          <span class="lex-field-caption">词源语言</span>
+          <select id="root-language">
+            <option value="all">全部语言</option>
+            <option value="latin">拉丁语</option>
+            <option value="greek">希腊语</option>
+            <option value="other">其他</option>
+          </select>
+        </label>
+      </div>
+      <div aria-label="当前搜索条件" class="lex-query-summary" id="lex-search-summary-root"></div>
+    </div>
+
+    <div class="root-list-heading" id="root-list-heading">
+      <h3 id="root-list-title">全部构词家族</h3>
+      <span id="root-list-count" role="status"></span>
+    </div>
+
+    <div class="root-index grid min-w-0 gap-3" id="root-index"></div>
+
+    <article class="root-detail hidden" id="root-detail">
+      <div class="root-detail-header">
+        <div>
+          <span class="root-kicker" id="root-kind">词根</span>
+          <h3 id="root-detail-label" tabindex="-1">—</h3>
+          <p id="root-detail-meaning"></p>
+        </div>
+        <button aria-label="返回词根列表" class="root-close lex-icon-center lex-dismiss-action" id="root-close" title="返回词根列表" type="button">
+          <svg aria-hidden="true" class="lex-ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+        </button>
+      </div>
+      <div class="root-detail-summary">
+        <span id="root-detail-count" role="status"></span>
+        <span>点击词条查看详情</span>
+      </div>
+      <div class="root-lesson" id="root-lesson"></div>
+      <div class="root-detail-actions">
+        <button class="root-primary-action" id="root-study" type="button">练习这一词族</button>
+        <button class="root-secondary-action" id="root-explore" type="button">在词汇探索中浏览</button>
+      </div>
+      <div class="root-member-heading">
+        <strong>收录单词</strong>
+        <label class="lex-search-field lex-member-search">
+          <svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.25"></circle>
+            <path d="m15 15 5.2 5.2"></path>
+          </svg>
+          <input aria-label="搜索本词族单词" autocomplete="off" id="root-member-search" placeholder="搜索本词族单词或释义" type="search"/>
+        </label>
+      </div>
+      <div aria-label="当前词族搜索条件" class="lex-query-summary" id="lex-search-summary-root-members"></div>
+      <div class="root-members" id="root-members"></div>
+      <div class="root-study-cases" id="root-study-cases"></div>
+    </article>
+  </div>
+
+  <div id="root-quiz-pane" class="hidden">
+    <div class="lex-quiz-shell">
+      <div class="lex-quiz-head">
+        <div>
+          <h3>词根词缀速测</h3>
+          <p class="lex-quiz-sub">涵盖全部 201 组词根、前缀与后缀。按键 <kbd>1</kbd>–<kbd>4</kbd> 作答，<kbd>Enter</kbd> 下一题。</p>
+        </div>
+        <div class="lex-quiz-controls">
+          <select id="root-quiz-scope" aria-label="构词速测范围">
+            <option value="all">全部（201 组）</option>
+            <option value="root">仅词根</option>
+            <option value="prefix">仅前缀</option>
+            <option value="suffix">仅后缀</option>
+          </select>
+          <button type="button" class="prep-quiet" id="root-quiz-restart">新一组题</button>
+          <button type="button" class="prep-quiet" id="root-quiz-back">返回浏览</button>
+        </div>
+      </div>
+      <div id="root-quiz-body" class="lex-quiz-body"></div>
+    </div>
+  </div>
+</section>

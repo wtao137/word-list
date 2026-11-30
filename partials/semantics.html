@@ -1,0 +1,102 @@
+<section class="hidden" id="semantics-page">
+  <div class="lex-section-bar">
+    <div class="atlas-metrics" id="atlas-metrics"></div>
+    <span class="sem-count" id="semantic-count" role="status">—</span>
+  </div>
+
+  <div data-surface="panel" class="lex-query-tools" data-lex-search="atlas">
+    <span class="lex-query-count sr-only" id="lex-count-atlas">未设置条件</span>
+    <div class="atlas-toolbar">
+      <label class="lex-search-field atlas-find">
+        <svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25"></circle><path d="m15 15 5.2 5.2"></path></svg>
+        <input aria-label="语义地图搜索" autocomplete="off" id="atlas-search" placeholder="搜索领域、概念或英语单词" type="search"/>
+      </label>
+      <button class="atlas-back atlas-home hidden" id="atlas-home" type="button"><svg aria-hidden="true" class="lex-ico" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"></path></svg> 全部领域</button>
+      <label class="atlas-toggle lex-option-toggle"><input id="atlas-show-candidates" type="checkbox"/><span>包含扩展词</span></label>
+    </div>
+    <div aria-label="当前搜索条件" class="lex-query-summary" id="lex-search-summary-atlas"></div>
+  </div>
+
+  <div id="atlas-intro" hidden></div>
+  <div aria-live="polite" class="atlas-trail" id="atlas-trail"></div>
+  <div class="atlas-domains grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3" id="atlas-domains"></div>
+  <div class="atlas-topics hidden grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3" id="atlas-topics"></div>
+  <div class="atlas-topic-detail hidden" id="atlas-topic-detail"></div>
+
+  <details class="atlas-curated" id="course-network-index">
+    <summary><span class="atlas-curated-text"><strong>课程语义网络</strong><small>核心义项、句法框架与语境延伸</small></span><span class="atlas-curated-count">119 组</span></summary>
+    <div class="atlas-curated-content">
+      <div class="grid gap-2 mb-3">
+        <label class="lex-search-field"><svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25"></circle><path d="m15 15 5.2 5.2"></path></svg><input id="network-index-search" aria-controls="network-index-list" aria-describedby="network-index-count" type="search" placeholder="搜索词汇、概念或搭配" aria-label="搜索课程语义网络" autocomplete="off"/></label>
+        <div class="flex flex-wrap items-center justify-between gap-2"><span class="text-sub text-sm" id="network-index-count" role="status"></span><button type="button" id="network-index-clear" class="lex-return-action hidden" hidden>清除关键词</button></div>
+      </div>
+      <label class="flex items-center gap-2 text-sm text-sub mb-3"><input type="checkbox" id="network-index-unfinished" aria-controls="network-index-list"/>仅显示未全部答对</label>
+      <div id="network-index-list" class="grid gap-2 sm:grid-cols-2"></div>
+      <button type="button" class="lex-return-action hidden" id="network-index-reset-progress" hidden>取消进度筛选</button>
+    </div>
+  </details>
+
+  <details class="atlas-curated" id="atlas-curated" open="">
+    <summary aria-label="展开或收起精选语义关系与辨析笔记"><span aria-hidden="true" class="atlas-curated-icon"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.3"></circle><circle cx="19" cy="7" r="2.3"></circle><circle cx="12" cy="18" r="2.3"></circle><path d="m7 7 10 0M6 8l5 8m7-7-5 7"></path></svg></span><span class="atlas-curated-text"><strong>精选语义关系与辨析笔记</strong><small>近义词与对照词的微妙差别</small></span><span class="atlas-curated-count">50 组</span></summary>
+    <div class="atlas-curated-content">
+      <div data-surface="panel" class="lex-query-tools" data-lex-search="semantic">
+        <span class="lex-query-count sr-only" id="lex-count-semantic">未设置条件</span>
+        <div class="sem-filterbar">
+          <label class="lex-search-field sem-search-shell"><svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25"></circle><path d="m15 15 5.2 5.2"></path></svg><input aria-label="搜索语义组" autocomplete="off" id="semantic-search" aria-controls="semantic-index" placeholder="搜索主题、单词或中文释义" type="search"/></label>
+          <label class="sem-select"><select aria-label="主题领域" id="semantic-category"><option value="all">全部主题</option></select></label>
+          <label class="sem-select"><select aria-label="关联类型" id="semantic-type"><option value="all">全部关系</option><option value="similar">近义聚合</option><option value="contrast">对照词</option><option value="topic">专题关联</option></select></label>
+        </div>
+        <div aria-label="当前搜索条件" class="lex-query-summary" id="lex-search-summary-semantic"></div>
+      </div>
+      <div class="sem-index" id="semantic-index"></div>
+      <article aria-live="polite" class="sem-detail hidden" id="semantic-detail">
+        <div class="sem-detail-head">
+          <div><span class="sem-detail-tag" id="semantic-detail-type"></span><h3 id="semantic-detail-title" tabindex="-1">—</h3><p class="sem-detail-en" id="semantic-detail-en"></p></div>
+          <button class="sem-back lex-return-action" id="semantic-close" type="button"><svg aria-hidden="true" class="lex-ico" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"></path></svg> 返回精选关系</button>
+        </div>
+        <div class="sem-detail-summary" id="semantic-detail-count"></div>
+        <div class="semantic-lesson" id="semantic-lesson"></div>
+        <div class="sem-members" id="semantic-members"></div>
+      </article>
+    </div>
+  </details>
+
+  <div class="atlas-comparisons">
+    <div data-surface="panel" class="lex-query-tools" data-lex-search="contrast">
+      <span class="lex-query-count sr-only" id="lex-count-contrast">未设置条件</span>
+      <div class="atlas-comp-header">
+        <div><h3>易混淆词辨析</h3></div>
+        <label class="lex-search-field contrast-search"><svg class="lex-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25"></circle><path d="m15 15 5.2 5.2"></path></svg><input aria-label="搜索易混淆词" id="contrast-search" placeholder="搜索辨析词与释义" type="search"/></label>
+      </div>
+      <div aria-label="当前搜索条件" class="lex-query-summary" id="lex-search-summary-contrast"></div>
+    </div>
+    <div class="comparison-filter-row">
+      <button type="button" class="lex-return-action" id="contrast-headwords" aria-pressed="false">仅匹配词头</button>
+      <button type="button" class="lex-return-action" id="contrast-practice-only" aria-pressed="false">仅含练习</button>
+      <button type="button" class="lex-return-action" id="contrast-missed-only" aria-pressed="false">仅待巩固</button>
+    </div>
+    <p class="comparison-learning-summary text-sub text-sm" id="contrast-learning-summary"></p>
+    <section class="comparison-mixed atlas-pair" id="comparison-mixed" aria-labelledby="comparison-mixed-heading">
+      <div class="comparison-mixed-head">
+        <div>
+          <h4 id="comparison-mixed-heading">跨专题混合训练</h4>
+          <p class="text-sub text-sm">每轮最多 12 题，独立于下方搜索筛选。</p>
+        </div>
+        <button type="button" class="lex-return-action comparison-mixed-exit" data-choice-action="close" hidden>结束练习</button>
+      </div>
+      <div class="comparison-mixed-controls comparison-choice-actions">
+        <button type="button" class="action" data-mixed-mode="all" disabled>随机混合</button>
+        <button type="button" class="lex-return-action" data-mixed-mode="new" disabled>仅未练</button>
+        <button type="button" class="lex-return-action" data-mixed-mode="missed" disabled>待巩固</button>
+      </div>
+      <div class="comparison-practice" hidden></div>
+    </section>
+    <div class="contrast-count" id="contrast-count" role="status" tabindex="-1"></div>
+    <div class="atlas-pairs grid grid-cols-1 md:grid-cols-2 gap-3" id="atlas-pairs"></div>
+    <div id="contrast-pagination" class="contrast-pagination" aria-label="辨析分页" hidden>
+      <button class="contrast-more" id="contrast-prev" type="button">上一页</button>
+      <span id="contrast-page"></span>
+      <button class="contrast-more" id="contrast-more" type="button">下一页</button>
+    </div>
+  </div>
+</section>
