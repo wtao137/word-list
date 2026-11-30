@@ -1,0 +1,22 @@
+/* Lexicon Studio · Layered CSS Architecture (Zero !important Cascade)
+   Order of precedence (lowest -> highest):
+   legacy -> utilities -> tokens -> app -> overrides */
+
+@layer legacy, utilities, tokens, app, overrides;
+
+@import url('./base/core.css') layer(legacy);
+@import url('./base/explore.css') layer(legacy);
+@import url('./base/study.css') layer(legacy);
+@import url('./base/state.css') layer(legacy);
+@import url('./utilities.css') layer(utilities);
+@import url('./tokens.css') layer(tokens);
+@import url('./layout.css') layer(app);
+@import url('./components.css') layer(app);
+@import url('./sections.css') layer(app);
+
+@layer overrides {
+  .hidden,
+  [hidden] {
+    display: none;
+  }
+}

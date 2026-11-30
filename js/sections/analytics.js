@@ -1,38 +1,23 @@
-// Vocabulary Analytics section: D × F heatmap, scatter plot, Pearson/Spearman correlation
+// Vocabulary Analytics section: Personal mastery KPIs, Exam coverage, F1–F10 mastery, and interactive D × F matrix
 
-function pearson(xs, ys) {
-  const n = xs.length;
-  if (n < 2) return NaN;
-  const mx = xs.reduce((a, b) => a + b, 0) / n;
-  const my = ys.reduce((a, b) => a + b, 0) / n;
-  let num = 0;
-  let dx = 0;
-  let dy = 0;
-  for (let i = 0; i < n; i++) {
-    const a = xs[i] - mx;
-    const b = ys[i] - my;
-    num += a * b;
-    dx += a * a;
-    dy += b * b;
-  }
-  return dx && dy ? num / Math.sqrt(dx * dy) : NaN;
-}
+const EXAM_LISTS = [
+  { key: 'core', label: '托福精选', sub: '学术核心', match: w => !!w.core, action: { origin: 'core' } },
+  { key: 'va', label: 'Verbal Advantage', sub: 'Level 1–10', match: w => !!w.va, action: { origin: 'va' } },
+  { key: '中', label: '中考词汇', sub: '初中阶段', match: w => (w.examTags || []).includes('中'), action: { group: 'cn-junior' } },
+  { key: '高', label: '高考词汇', sub: '高中阶段', match: w => (w.examTags || []).includes('高'), action: { group: 'cn-high' } },
+  { key: '四', label: 'CET-4 四级', sub: '大学基础', match: w => (w.examTags || []).includes('四'), action: { group: 'cet4' } },
+  { key: '六', label: 'CET-6 六级', sub: '大学进阶', match: w => (w.examTags || []).includes('六'), action: { group: 'cet6' } },
+  { key: '研', label: '考研英语', sub: '研究生入学', match: w => (w.examTags || []).includes('研'), action: { group: 'postgrad' } },
+  { key: '托', label: 'TOEFL 托福', sub: '北美学术', match: w => (w.examTags || []).includes('托'), action: { group: 'toefl' } },
+  { key: '雅', label: 'IELTS 雅思', sub: '国际学术', match: w => (w.examTags || []).includes('雅'), action: { group: 'ielts' } },
+  { key: '宝', label: 'GRE 词汇', sub: '高阶学术', match: w => (w.examTags || []).includes('宝'), action: { group: 'gre' } }
+];
 
-function rankValues(vals) {
-  const pairs = vals.map((v, i) => [v, i]).sort((a, b) => a[0] - b[0]);
-  const ranks = new Array(vals.length);
-  for (let i = 0; i < pairs.length; ) {
-    let j = i;
-    while (j + 1 < pairs.length && pairs[j + 1][0] === pairs[i][0]) j++;
-    const avg = (i + j) / 2 + 1;
-    for (let k = i; k <= j; k++) ranks[pairs[k][1]] = avg;
-    i = j + 1;
-  }
-  return ranks;
-}
+const FREQ_NAMES = ['极高频', '很高频', '高频', '较高频', '中高频', '中频', '中低频', '较低频', '低频', '罕见'];
 
 function heatmapInk(c, palette) {
   const [a, b] = palette;
+  if (!a || !b || a[0] !== '#' || b[0] !== '#') return '#111827';
   const rgb = x => [1, 3, 5].map(i => parseInt(x.slice(i, i + 2), 16));
   const t = Math.round(12 + c * 83) / 100;
   const x = rgb(a);
@@ -46,19 +31,12 @@ function heatmapInk(c, palette) {
   return lum > 0.1791288 ? '#111827' : '#ffffff';
 }
 
-function correlationDirection(r) {
-  if (!Number.isFinite(r)) return '当前范围的数据不足或等级没有变化，无法计算相关系数。';
-  if (Math.abs(r) < 0.0005) return '当前范围的线性相关接近零。';
-  return r > 0 ? '当前范围内，D 与 F 等级呈正线性相关。' : '当前范围内，D 与 F 等级呈负线性相关。';
-}
-
-export function createAnalyticsSection({ words, $, fmt }) {
+export function createAnalyticsSection({ words, EDITORIAL, getP, $, fmt, onFilterExam, onFilterFreq }) {
   const analysisWordCache = new Map();
-  let scatterRendered;
-  let analysisRenderedKey;
+  let listenersBound = false;
 
   function getAnalysisWords() {
-    const s = $('analysis-scope').value;
+    const s = $('analysis-scope')?.value || 'all';
     if (!analysisWordCache.has(s)) {
       analysisWordCache.set(
         s,
@@ -68,96 +46,80 @@ export function createAnalyticsSection({ words, $, fmt }) {
     return analysisWordCache.get(s);
   }
 
-  function drawScatter(data) {
-    const el = $('correlation-scatter');
-    if (!el) return;
-    const css = el.getBoundingClientRect();
-    const width = Math.max(300, css.width || 500);
-    const height = Math.max(240, css.height || 320);
-    const ratio = Math.min(2, window.devicePixelRatio || 1);
-    const themeColors = getComputedStyle(document.documentElement);
-    const colors = ['--lx-sub', '--lx-rule-strong', '--lx-blue'].map(k => themeColors.getPropertyValue(k).trim());
-    const key = JSON.stringify([width, height, ratio, ...colors]);
-    if (
-      scatterRendered?.data === data &&
-      scatterRendered.key === key &&
-      el.width === Math.round(width * ratio) &&
-      el.height === Math.round(height * ratio)
-    ) {
-      return;
-    }
-    el.width = Math.round(width * ratio);
-    el.height = Math.round(height * ratio);
-    const ctx = el.getContext('2d');
-    if (!ctx) return;
-    ctx.scale(ratio, ratio);
-    ctx.clearRect(0, 0, width, height);
-    const x0 = 45;
-    const y0 = 10;
-    const W = width - 58;
-    const H = height - 51;
-    ctx.font = '11px Inter, system-ui, sans-serif';
-    ctx.lineWidth = 1;
-    ctx.fillStyle = colors[0];
-    ctx.strokeStyle = colors[1];
-    for (let d = 1; d <= 10; d++) {
-      const y = y0 + (H * (10 - d)) / 9;
-      ctx.beginPath();
-      ctx.moveTo(x0, y);
-      ctx.lineTo(x0 + W, y);
-      ctx.stroke();
-      ctx.fillText('D' + d, 6, y + 4);
-    }
-    const sup = { 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶' };
-    for (let t = 0; t <= 6; t++) {
-      const x = x0 + (W * t) / 6;
-      ctx.beginPath();
-      ctx.moveTo(x, y0);
-      ctx.lineTo(x, y0 + H);
-      ctx.stroke();
-      ctx.fillText(t ? '10' + sup[t] : '1', x - 7, y0 + H + 18);
-    }
-    const valid = data.filter(w => w.freqPages > 0);
-    const sample = valid.length > 8000 ? valid.filter((_, i) => i % Math.ceil(valid.length / 8000) === 0) : valid;
-    ctx.save();
-    ctx.globalAlpha = 0.22;
-    ctx.fillStyle = colors[2];
-    for (const w of sample) {
-      const x = x0 + (Math.max(0, Math.min(6, Math.log10(w.freqPages))) / 6) * W;
-      const y = y0 + (H * (10 - w.level)) / 9;
-      const jitter = ((((w.word.length * 37 + w.word.charCodeAt(0) * 7) % 37) - 18) / 18) * 3;
-      ctx.beginPath();
-      ctx.arc(x, y + jitter, 2.2, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    ctx.restore();
-    scatterRendered = { data, key };
+  function bindInteractiveHandlers() {
+    if (listenersBound) return;
+    listenersBound = true;
+    $('exam-coverage-list')?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-exam-key]');
+      if (!btn || !onFilterExam) return;
+      const spec = EXAM_LISTS.find(x => x.key === btn.dataset.examKey);
+      if (spec) onFilterExam(spec.action);
+    });
+    $('average-difficulty')?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-freq-band]');
+      if (!btn || !onFilterFreq) return;
+      onFilterFreq(btn.dataset.freqBand);
+    });
   }
 
   function renderAnalysis() {
+    bindInteractiveHandlers();
     const a = getAnalysisWords();
+    const pairs = EDITORIAL?.pairs || {};
+    const now = Date.now();
     const style = getComputedStyle(document.documentElement);
     const palette = [style.getPropertyValue('--learn-chart-3').trim(), style.getPropertyValue('--learn-inset').trim()];
-    const key = JSON.stringify([$('analysis-scope').value, ...palette]);
-    if (key === analysisRenderedKey) {
-      drawScatter(a);
-      return;
+
+    let mastered = 0;
+    let dueCount = 0;
+    let starred = 0;
+    let curatedCount = 0;
+    let coreFreqTotal = 0;
+    let coreFreqMastered = 0;
+
+    for (const w of a) {
+      const p = getP(w.word);
+      const isMastered = p.stage >= 2;
+      if (isMastered) mastered++;
+      if (p.star) starred++;
+      if (p.seen && (!Number.isFinite(Number(p.next)) || Number(p.next || 0) <= now)) dueCount++;
+      if (pairs[w.word]) curatedCount++;
+      if (w.freqLevel && w.freqLevel <= 3) {
+        coreFreqTotal++;
+        if (isMastered) coreFreqMastered++;
+      }
     }
-    const valid = a.filter(w => w.freqLevel > 0 && w.freqPages > 0);
-    const ds = valid.map(w => w.level);
-    const fs = valid.map(w => w.freqLevel);
-    const logs = valid.map(w => Math.log10(w.freqPages));
-    const r = pearson(ds, fs);
-    const rLog = pearson(ds, logs);
-    const rho = pearson(rankValues(ds), rankValues(fs));
-    const fmtR = n => (Number.isFinite(n) ? n.toFixed(3) : '—');
+
+    const masteryPct = a.length ? ((mastered / a.length) * 100).toFixed(1) : '0.0';
+    const coreFreqPct = coreFreqTotal ? ((coreFreqMastered / coreFreqTotal) * 100).toFixed(1) : '0.0';
 
     $('analysis-metrics').innerHTML =
-      `<div class="analysis-kpi"><span class="kpi-label">纳入词汇</span><span class="kpi-value">${fmt(a.length)}</span><span class="kpi-sub">其中 ${fmt(valid.length)} 条有可用频率</span></div>` +
-      `<div class="analysis-kpi"><span class="kpi-label">Pearson · D 与 F</span><span class="kpi-value">${fmtR(r)}</span><span class="kpi-sub">十级序数变量的线性相关</span></div>` +
-      `<div class="analysis-kpi"><span class="kpi-label">Spearman · D 与 F</span><span class="kpi-value">${fmtR(rho)}</span><span class="kpi-sub">并列等级使用平均秩</span></div>` +
-      `<div class="analysis-kpi"><span class="kpi-label">Pearson · D 与 log₁₀(N)</span><span class="kpi-value">${fmtR(rLog)}</span><span class="kpi-sub">N = 平均出现间隔页数</span></div>`;
+      `<div class="analysis-kpi"><span class="kpi-label">纳入词汇</span><span class="kpi-value">${fmt(a.length)}</span><span class="kpi-sub">含英中精释 ${fmt(curatedCount)} 词</span></div>` +
+      `<div class="analysis-kpi"><span class="kpi-label">已掌握（阶段 ≥ 2）</span><span class="kpi-value">${fmt(mastered)}</span><span class="kpi-sub">占当前范围 ${masteryPct}%</span></div>` +
+      `<div class="analysis-kpi"><span class="kpi-label">高频核心（F1–F3）</span><span class="kpi-value">${coreFreqPct}%</span><span class="kpi-sub">${fmt(coreFreqMastered)} / ${fmt(coreFreqTotal)} 词已掌握</span></div>` +
+      `<div class="analysis-kpi"><span class="kpi-label">待复习 / 我的收藏</span><span class="kpi-value">${fmt(dueCount)} / ${fmt(starred)}</span><span class="kpi-sub">当前范围到期与星标词</span></div>`;
 
+    // Exam & Goal coverage bars
+    const examHost = $('exam-coverage-list');
+    if (examHost) {
+      examHost.innerHTML = EXAM_LISTS.map(ex => {
+        const list = words.filter(ex.match);
+        if (!list.length) return '';
+        let known = 0;
+        for (const w of list) if (getP(w.word).stage >= 2) known++;
+        const pct = (known / list.length) * 100;
+        return (
+          `<button type="button" class="exam-cov-row" data-exam-key="${ex.key}">` +
+          `<span class="exam-cov-name"><strong>${ex.label}</strong><small>${ex.sub}</small></span>` +
+          `<span class="exam-cov-track"><span class="exam-cov-fill" style="width:${pct.toFixed(1)}%"></span></span>` +
+          `<span class="exam-cov-stat">${fmt(known)} / ${fmt(list.length)}<em>${pct.toFixed(1)}%</em></span>` +
+          `</button>`
+        );
+      }).join('');
+    }
+
+    // D × F Interactive Heatmap
+    const valid = a.filter(w => w.freqLevel > 0 && w.freqPages > 0);
     const counts = Array.from({ length: 10 }, () => Array(10).fill(0));
     for (const w of valid) counts[w.level - 1][w.freqLevel - 1]++;
     const max = Math.max(1, ...counts.flat());
@@ -189,44 +151,44 @@ export function createAnalyticsSection({ words, $, fmt }) {
         }
       }
     }
-    $('heatmap-note').textContent = `最多的组合：${best ? 'D' + bx + ' × F' + by + '（' + fmt(best) + ' 词）' : '无可用频率数据'}。无词频数据的 ${fmt(a.length - valid.length)} 词未纳入热力图与相关系数。`;
+    $('heatmap-note').textContent = `最集中区域：${best ? 'D' + bx + ' × F' + by + '（' + fmt(best) + ' 词）' : '暂无频率数据'}。点击任意非空格子可立即跳转筛选该区间词汇。`;
 
-    let avg = '';
+    // F1–F10 Mastery Distribution
+    let freqHTML = '';
     for (let f = 1; f <= 10; f++) {
       const arr = valid.filter(w => w.freqLevel === f);
-      const v = arr.length ? arr.reduce((s, w) => s + w.level, 0) / arr.length : 0;
-      avg += `<div class="average-row"><strong>F${f}</strong><div class="average-track"><div class="average-fill" style="width:${((v / 10) * 100).toFixed(2)}%"></div></div><strong>${v ? v.toFixed(2) : '—'}</strong><span class="average-count">${fmt(arr.length)} 词</span></div>`;
+      let known = 0;
+      for (const w of arr) if (getP(w.word).stage >= 2) known++;
+      const pct = arr.length ? (known / arr.length) * 100 : 0;
+      freqHTML +=
+        `<button type="button" class="freq-band-row" data-freq-band="${f}" title="浏览 F${f} ${FREQ_NAMES[f - 1]}词汇">` +
+        `<span class="freq-band-tag">F${f}</span>` +
+        `<span class="freq-band-name">${FREQ_NAMES[f - 1]}</span>` +
+        `<span class="average-track"><span class="average-fill" style="width:${pct.toFixed(1)}%"></span></span>` +
+        `<span class="average-count">${fmt(known)} / ${fmt(arr.length)}</span>` +
+        `</button>`;
     }
-    $('average-difficulty').innerHTML = avg;
+    $('average-difficulty').innerHTML = freqHTML;
 
+    // Corpus Source Summary
     const groups = [
       ['托福精选', a.filter(w => w.core)],
       ['Verbal Advantage', a.filter(w => !w.core && w.va)],
       ['阅读拓展', a.filter(w => !w.core && !w.va)]
     ];
     $('group-comparison').innerHTML =
-      '<div class="group-row group-head"><span>类别</span><span>词数</span><span>平均 D</span><span>平均 F</span></div>' +
+      '<div class="group-row group-head"><span>类别</span><span>词数</span><span>精释数</span><span>平均难度</span></div>' +
       groups
-        .map(
-          ([name, g]) =>
-            `<div class="group-row"><strong>${name}</strong><span>${fmt(g.length)}</span><span>${g.length ? (g.reduce((s, w) => s + w.level, 0) / g.length).toFixed(2) : '—'}</span><span>${g.some(w => w.freqLevel) ? (g.reduce((s, w) => s + (w.freqLevel || 0), 0) / g.filter(w => w.freqLevel).length).toFixed(2) : '—'}</span></div>`
-        )
+        .map(([name, g]) => {
+          const curN = g.filter(w => pairs[w.word]).length;
+          const avgD = g.length ? 'D' + (g.reduce((s, w) => s + w.level, 0) / g.length).toFixed(1) : '—';
+          return `<div class="group-row"><strong>${name}</strong><span>${fmt(g.length)}</span><span>${fmt(curN)}</span><span>${avgD}</span></div>`;
+        })
         .join('');
-
-    $('correlation-interpretation').innerHTML =
-      `<p><strong>Pearson r = ${fmtR(r)}</strong>：${correlationDirection(r)} F 的数字越大表示阅读出现越少。</p>` +
-      `<p><strong>但必须谨慎解读：</strong>本词库的 D 分数由阅读间隔 N 和词长推算得来，而 F 分数也由相同的 N 推算。因此正相关在算法上已经部分预设；它不能证明学习难度由低频导致，也不能代表所有英语词的统计规律。</p>` +
-      `<p><strong>如何使用：</strong>把热力图当作词库结构图，用散点图识别个别偏离一般趋势的词；切换“分析范围”可比较托福精选、原书关键词和阅读拓展。相关系数只是描述当前采样范围，不是托福考试概率。</p>`;
-
-    analysisRenderedKey = key;
-    drawScatter(a);
-    $('scatter-note').textContent =
-      '横坐标采用 log₁₀(N) 以避免极低频词挤压高频段；散点太多时做确定性等间距抽样，计算相关仍使用全部有效词。';
   }
 
   return {
     getAnalysisWords,
-    drawScatter,
     renderAnalysis
   };
 }

@@ -256,7 +256,7 @@ body {
 .wrap {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 0 clamp(16px, 3vw, 32px) 56px !important;
+  padding: 0 clamp(16px, 3vw, 32px) 56px;
 }
 
 /* Strictly eliminate legacy negative horizontal margins / 100vw hacks so menu icon NEVER clips off-screen */
@@ -265,12 +265,12 @@ header.top,
   position: sticky;
   top: 0;
   z-index: var(--z-sticky);
-  width: auto !important;
-  max-width: 100% !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-  margin-inline: 0 !important;
-  padding: 10px 0 !important;
+  width: auto;
+  max-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+  margin-inline: 0;
+  padding: 10px 0;
   min-height: 52px;
   background: var(--topbar-surface);
   backdrop-filter: blur(14px);
@@ -411,7 +411,7 @@ header.top,
 .pwa-install {
   height: 32px;
   padding: 0 10px;
-  border-radius: var(--r-control) !important;
+  border-radius: var(--r-control);
   border: 1px solid var(--lx-rule);
   background: var(--card);
   color: var(--lx-sub);
@@ -483,18 +483,23 @@ header.top,
   color: var(--ink);
 }
 
-/* ── Streamlined Page Header (Clean Sans Hierarchy, Zero Clutter) ───────── */
+/* ── Streamlined Page Header & Uniform Top Breathing Room ───────────────── */
+
+.wrap > section:not(#library),
+#lex-sections-mount > section {
+  padding-top: var(--sp-5);
+}
 
 .hero {
-  padding: 16px 0 12px !important;
-  margin-bottom: 16px;
+  padding: var(--sp-5) 0 var(--sp-3);
+  margin-bottom: var(--sp-4);
   border-bottom: 1px solid var(--lx-rule);
 }
 
 .v47-edition,
 .hero .eyebrow,
 .lex45-start {
-  display: none !important;
+  display: none;
 }
 
 .hero h1 {
@@ -617,7 +622,7 @@ header.top,
     gap: 6px;
     height: 32px;
     padding: 0 10px;
-    border-radius: var(--r-control) !important;
+    border-radius: var(--r-control);
     border: 1px solid var(--lx-control-border);
     background: var(--card);
     color: var(--ink);
@@ -654,7 +659,7 @@ header.top,
     right: 12px;
     width: 32px;
     height: 32px;
-    border-radius: var(--r-control) !important;
+    border-radius: var(--r-control);
     border: 1px solid var(--lx-rule);
     background: var(--card);
     color: var(--ink);
@@ -714,7 +719,7 @@ header.top,
   }
 
   .theme-toggle button svg {
-    display: block !important;
+    display: block;
     width: 14px;
     height: 14px;
   }
@@ -732,7 +737,7 @@ header.top,
   }
 
   .hero {
-    padding: 12px 0 10px !important;
+    padding: 12px 0 10px;
     margin-bottom: 12px;
   }
 

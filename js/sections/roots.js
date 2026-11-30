@@ -597,12 +597,12 @@ export function createRootsSection({
       .sort((a, b) => (rootKind(a) === 'root' ? 0 : rootKind(a) === 'prefix' ? 1 : 2) - (rootKind(b) === 'root' ? 0 : rootKind(b) === 'prefix' ? 1 : 2))
       .slice(0, 5)
       .map(r => {
-        const related = r.words
+        const related = (rootMembers.get(r.id) || r.words || [])
           .filter(x => x !== w.word && lookup.has(x))
           .sort((a, b) => (lookup.get(a).frequencyOrder || 1e9) - (lookup.get(b).frequencyOrder || 1e9))
-          .slice(0, 8);
+          .slice(0, 10);
         return (
-          `<div class="etym-family"><div class="etym-root"><button type="button" class="root-link etym-root-mark" data-open-root="${escapeHTML(r.id)}" title="查看 ${escapeHTML(r.id)} 的所有同根词">${escapeHTML(r.id)}</button>` +
+          `<div class="etym-family"><div class="etym-root"><button type="button" class="root-link etym-root-mark" data-open-root="${escapeHTML(r.id)}" title="查看 ${escapeHTML(r.id)} 的所有同根词">${escapeHTML(rootPretty(r))}</button>` +
           `<span><strong>${escapeHTML(r.label)}</strong><small>${escapeHTML(r.meaning)}</small></span></div>` +
           `${
             related.length
@@ -610,7 +610,7 @@ export function createRootsSection({
                   .map(
                     x =>
                       `<button type="button" data-related-word="${escapeHTML(x)}" title="浏览 ${escapeHTML(x)}"><span>${escapeHTML(x)}</span><small>${escapeHTML(
-                        (lookup.get(x).zhBrief || lookup.get(x).zh || '').split('\n')[0].slice(0, 38)
+                        (EDITORIAL.pairs[x]?.[1] || lookup.get(x).zhBrief || lookup.get(x).zh || '').split('\n')[0].slice(0, 38)
                       )}</small></button>`
                   )
                   .join('')}</div>`
@@ -621,14 +621,14 @@ export function createRootsSection({
       .join('');
     const c = MORPH_CASES[w.word];
     const caseDetail = c
-      ? `<div class="morph-study"><div class="morph-study-head">词形拆解 · MORPHOLOGY</div><div class="morph-study-parts">${c.segments
+      ? `<div class="morph-study"><div class="morph-study-head">词形拆解</div><div class="morph-study-parts">${c.segments
           .split(' + ')
           .map(part => `<span>${escapeHTML(part)}</span>`)
           .join('<b>+</b>')}</div><p>${escapeHTML(c.origin)}</p><div class="morph-study-tip"><strong>词义与用法</strong>${escapeHTML(c.note)}</div></div>`
       : '';
     if (!hint && !families && !caseDetail) return '';
     return (
-      `<section class="etym-panel"><div class="minor-title etym-panel-title">词源与词族 <span>ORIGINS & CONNECTIONS</span></div>` +
+      `<section class="etym-panel"><div class="minor-title etym-panel-title">词源与同根词族</div>` +
       `${caseDetail}${
         hint
           ? c

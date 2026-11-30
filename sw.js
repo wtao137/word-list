@@ -1,7 +1,7 @@
 /* Lexicon v430: versioned, offline-first shell; no external network responses cached. */
 'use strict';
 const CACHE_PREFIX = 'lexicon-cache-v2-scope:' + encodeURIComponent(self.registration.scope) + ':';
-const CACHE = CACHE_PREFIX + 'v431-studio';
+const CACHE = CACHE_PREFIX + 'v432-studio';
 const CORE = [
   './',
   './manifest.webmanifest',
@@ -10,6 +10,7 @@ const CORE = [
   './icons/icon-512.png',
   './icons/icon-192-maskable.png',
   './icons/icon-512-maskable.png',
+  './css/studio.css',
   './css/tokens.css',
   './css/utilities.css',
   './css/base/core.css',
