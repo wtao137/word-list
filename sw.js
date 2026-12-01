@@ -1,7 +1,7 @@
 /* Lexicon v430: versioned, offline-first shell; no external network responses cached. */
 'use strict';
 const CACHE_PREFIX = 'lexicon-cache-v2-scope:' + encodeURIComponent(self.registration.scope) + ':';
-const CACHE = CACHE_PREFIX + 'v436-studio';
+const CACHE = CACHE_PREFIX + 'v437-studio';
 const CORE = [
   './',
   './manifest.webmanifest',
@@ -36,27 +36,14 @@ const CORE = [
   './js/sections/prepositions.js',
   './js/sections/report.js',
   './js/sections/roots.js',
-  './partials/dialect.html',
-  './partials/prepositions.html',
-  './partials/learner.html',
-  './partials/roots.html',
-  './partials/semantics.html',
-  './partials/collections.html',
-  './partials/reading.html',
-  './partials/senses.html',
-  './partials/review.html',
-  './partials/practice.html',
-  './partials/analytics.html',
-  './partials/report.html',
-  './data/words-v28.json.gz',
-  './data/curated-bilingual-v424.json',
-  './data/regional-differences-v28.json',
-  './data/prepositions.json',
-  './data/learner-content.json',
-  './data/morphology.json',
-  './data/semantics.json',
-  './data/editorial-supplements.json',
-  './data/sense-relations.json'
+  './data/shards/words-0.bin.gz',
+  './data/shards/words-1.bin.gz',
+  './data/shards/words-2.bin.gz',
+  './data/shards/words-3.bin.gz',
+  './data/shards/core-editorial.bin.gz',
+  './data/shards/reading-a.bin.gz',
+  './data/shards/reading-b.bin.gz',
+  './data/shards/studio-sections.bin.gz'
 ];
 
 self.addEventListener('install', event => {

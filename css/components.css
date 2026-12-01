@@ -79,35 +79,100 @@ select:not(.lex-native-select) {
   left: 12px;
 }
 
-/* ── Boot & Error States ────────────────────────────────────────────────── */
+/* ── Editorial Boot Loader & Shimmer Skeletons ──────────────────────────── */
 
 .lex-boot-state {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  padding: 48px 20px;
+  gap: var(--sp-3);
+  padding: 24px 20px;
   border-radius: var(--r-panel);
-  border: 1px dashed var(--lx-rule-strong);
-  background: var(--card);
+  border: 1px solid var(--z2-border);
+  background: var(--z2-bg);
+  box-shadow: var(--z2-shadow);
   color: var(--lx-sub);
   text-align: center;
 }
 
+.lex-boot-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--ink);
+}
+
 .lex-boot-spinner {
-  width: 24px;
-  height: 24px;
+  width: 16px;
+  height: 16px;
   border-radius: 50%;
-  border: 2.5px solid var(--lx-rule-strong);
+  border: 2px solid var(--lx-rule-strong);
   border-top-color: var(--accent);
-  animation: lex-spin 0.8s linear infinite;
+  animation: lex-spin 0.75s linear infinite;
+}
+
+.lex-boot-track {
+  width: min(320px, 100%);
+  height: 5px;
+  border-radius: 999px;
+  background: var(--z0-bg);
+  box-shadow: var(--z0-shadow);
+  overflow: hidden;
+}
+
+#lex-boot-bar {
+  display: block;
+  width: 12%;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: width 180ms var(--lx-motion-ease);
 }
 
 @keyframes lex-spin {
   to {
     transform: rotate(360deg);
   }
+}
+
+@keyframes lex-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.lex-skeleton-entry {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr) 128px;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 16px;
+  border-radius: var(--r-panel);
+  border: 1px solid var(--z2-border);
+  background: var(--z2-bg);
+  box-shadow: var(--z2-shadow);
+}
+
+.lex-skeleton-entry > span {
+  display: block;
+  height: 14px;
+  border-radius: var(--r-chip);
+  background: linear-gradient(90deg, var(--z0-bg) 25%, var(--lx-quiet) 50%, var(--z0-bg) 75%);
+  background-size: 200% 100%;
+  animation: lex-shimmer 1.5s ease-in-out infinite;
+}
+
+.lex-skeleton-entry .sk-head {
+  height: 20px;
+  width: 72%;
+}
+
+.lex-skeleton-entry .sk-act {
+  height: 28px;
+  width: 100%;
+  border-radius: var(--r-control);
 }
 
 .lex-boot-error {
@@ -1028,10 +1093,11 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   padding: 0 var(--sp-2);
   border-radius: var(--r-control);
   border: 1px solid var(--lx-control-border);
-  background: var(--lx-icon-surface);
+  background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
   color: var(--lx-icon-ink);
   cursor: pointer;
-  transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
 }
 
 .square[data-speak] {
@@ -1051,15 +1117,24 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   color: var(--accent-strong);
 }
 
+.square.speaking {
+  border-color: var(--accent);
+  background: var(--accent-light);
+  color: var(--accent-strong);
+  box-shadow: var(--lx-outline);
+}
+
 .square.on {
   background: var(--gold-bg);
   border-color: transparent;
+  box-shadow: none;
   color: var(--gold);
 }
 
 .square.learned {
   background: var(--learn-positive-bg);
   border-color: transparent;
+  box-shadow: none;
   color: var(--learn-positive-ink);
 }
 
@@ -1089,10 +1164,11 @@ html[data-theme="dark"] .lang-toggle input:checked + .lang-track {
   height: var(--h-ctrl-sm);
   border-radius: var(--r-control);
   border: 1px solid var(--lx-control-border);
-  background: var(--card);
+  background: var(--z2-bg);
+  box-shadow: var(--z-ctrl-shadow);
   color: var(--lx-sub);
   cursor: pointer;
-  transition: transform 160ms ease, border-color 140ms ease, background 140ms ease;
+  transition: transform 160ms ease, border-color 140ms ease, background 140ms ease, box-shadow 140ms ease;
 }
 
 .expand-toggle svg {

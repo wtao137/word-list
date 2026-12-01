@@ -17,6 +17,16 @@ body {
   overflow-x: clip;
 }
 
+::selection {
+  background: var(--accent-light);
+  color: var(--accent-strong);
+}
+
+[data-theme="dark"] ::selection {
+  background: rgba(110, 183, 204, 0.28);
+  color: var(--ink);
+}
+
 /* Unified scrollbars matching Light & Dark themes */
 * {
   scrollbar-width: thin;
@@ -74,12 +84,13 @@ body {
   line-height: 1;
   letter-spacing: -0.02em;
   flex-shrink: 0;
-  box-shadow: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 1px 3px rgba(26, 86, 104, 0.28);
 }
 
 [data-theme="dark"] .brand-logo {
   background: var(--accent);
   color: #0b1929;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.30), 0 2px 6px rgba(0, 0, 0, 0.36);
 }
 
 .brand-title {

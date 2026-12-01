@@ -24,6 +24,16 @@
   <script>
     (function(){try{var t=localStorage.getItem('lexicon-theme-v6')||'system';document.documentElement.dataset.theme=t==='dark'||t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}catch(e){document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}})();
   </script>
+  <link rel="modulepreload" href="./js/app.js"/>
+  <link rel="modulepreload" href="./js/core/data.js"/>
+  <link rel="preload" href="./data/shards/words-0.bin.gz" as="fetch" crossorigin/>
+  <link rel="preload" href="./data/shards/words-1.bin.gz" as="fetch" crossorigin/>
+  <link rel="preload" href="./data/shards/words-2.bin.gz" as="fetch" crossorigin/>
+  <link rel="preload" href="./data/shards/words-3.bin.gz" as="fetch" crossorigin/>
+  <link rel="preload" href="./data/shards/core-editorial.bin.gz" as="fetch" crossorigin/>
+  <link rel="preload" href="./data/shards/reading-a.bin.gz" as="fetch" crossorigin/>
+  <link rel="preload" href="./data/shards/reading-b.bin.gz" as="fetch" crossorigin/>
+  <link rel="preload" href="./data/shards/studio-sections.bin.gz" as="fetch" crossorigin/>
   <link rel="stylesheet" href="./css/studio.css"/>
 </head>
 <body>
@@ -121,7 +131,7 @@
       </nav>
 
       <div class="sidebar-end">
-        <div class="lex50-footer-sub">Lexicon · v430</div>
+        <div class="lex50-footer-sub">Lexicon · v437</div>
       </div>
     </aside>
 
@@ -347,9 +357,15 @@
 
           <div class="entries grid min-w-0 gap-2" id="entries">
             <div class="lex-boot-state" id="lex-boot-state" role="status" aria-live="polite">
-              <div class="lex-boot-spinner" aria-hidden="true"></div>
-              <p>正在准备离线词库与学习模块…</p>
+              <div class="lex-boot-head">
+                <span class="lex-boot-spinner" aria-hidden="true"></span>
+                <span id="lex-boot-text">正在并发加载离线词库分片…</span>
+              </div>
+              <div class="lex-boot-track" aria-hidden="true"><span id="lex-boot-bar"></span></div>
             </div>
+            <div class="lex-skeleton-entry" aria-hidden="true"><span class="sk-head"></span><span class="sk-body"></span><span class="sk-act"></span></div>
+            <div class="lex-skeleton-entry" aria-hidden="true"><span class="sk-head"></span><span class="sk-body"></span><span class="sk-act"></span></div>
+            <div class="lex-skeleton-entry" aria-hidden="true"><span class="sk-head"></span><span class="sk-body"></span><span class="sk-act"></span></div>
           </div>
           <span id="lex46-copy-status" class="lex46-copy-status" role="status" aria-live="polite"></span>
           <nav aria-label="词汇分页" class="pagination" id="pagination"></nav>
@@ -371,8 +387,6 @@
 
   <div class="toast hidden" id="toast" role="status"></div>
   <input accept=".json" hidden="" id="progress-file" type="file"/>
-  <script id="word-data" type="application/octet-stream" data-src="./data/words-v28.json.gz"></script>
-  <script id="editorial-data" type="application/json" data-src="./data/curated-bilingual-v424.json"></script>
 
   <div id="semantic-preview" class="semantic-preview hidden" role="dialog" aria-modal="true" aria-labelledby="semantic-preview-path">
     <div class="semantic-preview-backdrop" data-close-preview="1"></div>

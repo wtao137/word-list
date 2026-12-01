@@ -18,9 +18,10 @@ import { createAnalyticsSection } from './sections/analytics.js';
 'use strict';
 const $ = id => document.getElementById(id);
 
-await mountPartials($('lex-sections-mount'));
 initPWA();
 
+const bootBar = $('lex-boot-bar');
+const bootText = $('lex-boot-text');
 const {
   words,
   editorial: EDITORIAL,
@@ -30,8 +31,14 @@ const {
   morphology: MORPHOLOGY_DATA,
   semantics: SEMANTICS_DATA,
   editorialSupplements: EDITORIAL_SUPPS,
-  senseRelations: SENSE_REL_DATA
-} = await loadAllData();
+  senseRelations: SENSE_REL_DATA,
+  partials: BUNDLED_PARTIALS
+} = await loadAllData((loaded, total) => {
+  if (bootBar) bootBar.style.width = `${Math.round((loaded / total) * 100)}%`;
+  if (bootText) bootText.textContent = `正在加载离线词库分片 (${loaded} / ${total})…`;
+});
+
+await mountPartials($('lex-sections-mount'), BUNDLED_PARTIALS);
 
 if (!EDITORIAL || EDITORIAL.version !== 'v424' || !EDITORIAL.pairs || !EDITORIAL.usage_examples || !Array.isArray(EDITORIAL.contrast_guides) || Object.keys(EDITORIAL.pairs).length < 3500) {
   throw new Error('双语词义数据未完整加载');
