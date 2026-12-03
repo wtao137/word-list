@@ -1,7 +1,7 @@
 /* Lexicon v430: versioned, offline-first shell; no external network responses cached. */
 'use strict';
 const CACHE_PREFIX = 'lexicon-cache-v2-scope:' + encodeURIComponent(self.registration.scope) + ':';
-const CACHE = CACHE_PREFIX + 'v437-studio';
+const CACHE = CACHE_PREFIX + 'v438-studio';
 const CORE = [
   './',
   './manifest.webmanifest',
